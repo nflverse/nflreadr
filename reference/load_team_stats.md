@@ -55,8 +55,8 @@ try({
   load_team_stats()
 })
 #> ── nflverse team stats: week level ─────────────────────────────────────────────
-#> ℹ Data updated: 2026-09-17 09:04:18 UTC
-#> # A tibble: 32 × 138
+#> ℹ Data updated: 2026-11-28 10:02:01 UTC
+#> # A tibble: 336 × 138
 #>    season  week team  season_type game_id     opponent_team completions attempts
 #>     <int> <int> <chr> <chr>       <chr>       <chr>               <int>    <int>
 #>  1   2026     1 ARI   REG         2026_01_AR… LAC                    27       37
@@ -69,7 +69,7 @@ try({
 #>  8   2026     1 CLE   REG         2026_01_CL… JAX                    16       22
 #>  9   2026     1 DAL   REG         2026_01_DA… NYG                    22       34
 #> 10   2026     1 DEN   REG         2026_01_DE… KC                     17       28
-#> # ℹ 22 more rows
+#> # ℹ 326 more rows
 #> # ℹ 130 more variables: passing_yards <int>, passing_tds <int>,
 #> #   passing_interceptions <int>, sacks_suffered <int>, sack_yards_lost <int>,
 #> #   sack_fumbles <int>, sack_fumbles_lost <int>, passing_air_yards <int>,
