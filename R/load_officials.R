@@ -1,6 +1,6 @@
 #' Load Officials
 #'
-#' @description Loads data on which officials are assigned to oversee a specific game. Data available from 2015 onwards.
+#' @description Loads data on which officials are assigned to oversee a specific game. Data available from 2001 onwards, extracted from the NFL's official game reports.
 #'
 #' @param seasons a numeric vector specifying what seasons to return, if `TRUE` returns all available data
 #' @param file_type One of `c("rds", "csv", "parquet")`. Can also be set globally with
@@ -16,6 +16,8 @@
 #'
 #' @return A tibble with one row per game per official.
 #'
+#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_officials.html> for a web version of the dictionary
+#' @seealso [`dictionary_officials`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflreadr> and it will be triaged appropriately.
 #'
 #' @export
@@ -31,7 +33,7 @@ load_officials <- function(
   if (!isTRUE(seasons)) {
     stopifnot(
       is.numeric(seasons),
-      all(seasons >= 2015),
+      all(seasons >= 2001),
       all(seasons <= nflreadr::most_recent_season())
     )
   }

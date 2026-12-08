@@ -135,6 +135,14 @@
 #' @seealso <https://nflreadr.nflverse.com/articles/dictionary_trades.html>
 "dictionary_trades"
 
+#' Data Dictionary: Officials
+#'
+#' A dataframe containing the data dictionary for [`load_officials()`]
+#'
+#' @seealso `vignette("Data Dictionary - Officials")`
+#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_officials.html>
+"dictionary_officials"
+
 #' Data Dictionary: Contracts
 #'
 #' A dataframe containing the data dictionary for [`load_contracts()`]

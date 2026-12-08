@@ -330,6 +330,7 @@ test_that("load_officials", {
 
   expect_s3_class(officials, "nflverse_data")
   expect_gt(nrow(officials), 10000)
+  expect_equal(unique(load_officials(2001)$season), 2001)
 })
 
 test_that("load_ftn_charting", {

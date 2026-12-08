@@ -19,7 +19,7 @@ load_officials(
 A tibble with one row per game per official.
 }
 \description{
-Loads data on which officials are assigned to oversee a specific game. Data available from 2015 onwards.
+Loads data on which officials are assigned to oversee a specific game. Data available from 2001 onwards, extracted from the NFL's official game reports.
 }
 \examples{
 \dontshow{.for_cran()}
@@ -31,5 +31,9 @@ try({ # prevents cran errors
 
 }
 \seealso{
+\url{https://nflreadr.nflverse.com/articles/dictionary_officials.html} for a web version of the dictionary
+
+\code{\link{dictionary_officials}} for the data dictionary as bundled within the package
+
 Issues with this data should be filed here: \url{https://github.com/nflverse/nflreadr} and it will be triaged appropriately.
 }

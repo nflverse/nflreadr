@@ -4,6 +4,7 @@
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and expanded the `read_thrown` value definitions in the `load_ftn_charting()` data dictionary. (#216)
 - `load_injuries()` no longer rejects an upcoming season during the practice week before the season opener. (#320)
+- `load_officials()` data is now extracted from the NFL's official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), `game_id` is now the nflverse game ID, `game_key` is gone, and the new `official_id` (e.g. `"OFF0001"`) identifies one spelling of a name. `season_type` is `"REG"` or `"POST"`. Replay officials and video operators are included. Added the data dictionary `dictionary_officials`.
 
 # nflreadr 1.5.1
 
