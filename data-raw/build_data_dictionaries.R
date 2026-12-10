@@ -72,6 +72,10 @@ dictionary_trades <- read.csv("data-raw/dictionary_trades.csv") |>
   dplyr::mutate_all(stringr::str_squish)
 usethis::use_data(dictionary_trades, overwrite = TRUE)
 
+dictionary_officials <- read.csv("data-raw/dictionary_officials.csv") |>
+  dplyr::mutate_all(stringr::str_squish)
+usethis::use_data(dictionary_officials, overwrite = TRUE)
+
 dictionary_contracts <- read.csv("data-raw/dictionary_contracts.csv") |>
   dplyr::mutate_all(stringr::str_squish)
 usethis::use_data(dictionary_contracts, overwrite = TRUE)
