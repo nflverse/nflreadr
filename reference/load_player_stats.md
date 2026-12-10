@@ -60,8 +60,8 @@ try({
   load_player_stats()
 })
 #> ── nflverse player stats: week level ───────────────────────────────────────────
-#> ℹ Data updated: 2026-11-28 10:01:58 UTC
-#> # A tibble: 11,684 × 150
+#> ℹ Data updated: 2026-12-10 10:02:12 UTC
+#> # A tibble: 13,386 × 150
 #>    player_id  player_name player_display_name position position_group
 #>    <chr>      <chr>       <chr>               <chr>    <chr>         
 #>  1 00-0023459 A.Rodgers   Aaron Rodgers       QB       QB            
@@ -74,7 +74,7 @@ try({
 #>  8 00-0029607 D.Davis     Demario Davis       OLB      LB            
 #>  9 00-0029692 B.Anger     Bryan Anger         P        SPEC          
 #> 10 00-0029714 A.DePaola   Andrew DePaola      LS       SPEC          
-#> # ℹ 11,674 more rows
+#> # ℹ 13,376 more rows
 #> # ℹ 145 more variables: headshot_url <chr>, season <int>, week <int>,
 #> #   season_type <chr>, game_id <chr>, team <chr>, opponent_team <chr>,
 #> #   completions <int>, attempts <int>, passing_yards <int>, passing_tds <int>,

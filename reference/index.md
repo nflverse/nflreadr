@@ -86,6 +86,8 @@ You can also access the web versions from the top of this page!
   : Data Dictionary: Injuries
 - [`dictionary_nextgen_stats`](https://nflreadr.nflverse.com/reference/dictionary_nextgen_stats.md)
   : Data Dictionary: Next Gen Stats
+- [`dictionary_officials`](https://nflreadr.nflverse.com/reference/dictionary_officials.md)
+  : Data Dictionary: Officials
 - [`dictionary_participation`](https://nflreadr.nflverse.com/reference/dictionary_participation.md)
   : Data Dictionary: Participation
 - [`dictionary_pbp`](https://nflreadr.nflverse.com/reference/dictionary_pbp.md)

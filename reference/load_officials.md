@@ -1,7 +1,8 @@
 # Load Officials
 
 Loads data on which officials are assigned to oversee a specific game.
-Data available from 2015 onwards.
+Data available from 2001 onwards, extracted from the NFL's official game
+reports.
 
 ## Usage
 
@@ -30,6 +31,12 @@ A tibble with one row per game per official.
 
 ## See also
 
+<https://nflreadr.nflverse.com/articles/dictionary_officials.html> for a
+web version of the dictionary
+
+[`dictionary_officials`](https://nflreadr.nflverse.com/reference/dictionary_officials.md)
+for the data dictionary as bundled within the package
+
 Issues with this data should be filed here:
 <https://github.com/nflverse/nflreadr> and it will be triaged
 appropriately.
@@ -42,21 +49,21 @@ try({ # prevents cran errors
   load_officials()
 })
 #> ── nflverse officials ──────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-09-02 11:48:26 UTC
-#> # A tibble: 22,012 × 9
-#>    game_id    game_key official_name  position  jersey_number official_id season
-#>    <chr>      <chr>    <chr>          <chr>             <int> <chr>        <int>
-#>  1 2015091000 56503    Brad Freeman   Field Ju…            88 25            2015
-#>  2 2015091000 56503    Kent Payne     Head Lin…            79 28            2015
-#>  3 2015091000 56503    Terrence Miles Back Jud…           111 139           2015
-#>  4 2015091000 56503    Tim Podraza    Line Jud…            47 123           2015
-#>  5 2015091000 56503    Scott Novak    Side Jud…             1 94            2015
-#>  6 2015091000 56503    Undrey Wash    Umpire               96 134           2015
-#>  7 2015091000 56503    Carl Cheffers  Referee              51 3             2015
-#>  8 2015091300 56505    Lee Dyer       Back Jud…            27 72            2015
-#>  9 2015091300 56505    Steve Zimmer   Field Ju…            33 116           2015
-#> 10 2015091300 56505    Mark Hittner   Head Lin…            28 118           2015
-#> # ℹ 22,002 more rows
-#> # ℹ 2 more variables: season_type <chr>, week <int>
+#> ℹ Data updated: 2026-12-10 07:01:25 UTC
+#> # A tibble: 55,047 × 8
+#>    game_id   official_name position jersey_number official_id season season_type
+#>    <chr>     <chr>         <chr>            <int> <chr>        <int> <chr>      
+#>  1 2001_01_… Bill Etzler   Referee             NA OFF0001       2001 REG        
+#>  2 2001_01_… Wes Fritz     Umpire              NA OFF0002       2001 REG        
+#>  3 2001_01_… Lynn Lawhon   Head Li…            NA OFF0003       2001 REG        
+#>  4 2001_01_… Larry Morrow  Line Ju…            NA OFF0004       2001 REG        
+#>  5 2001_01_… Milt Hagans   Side Ju…            NA OFF0005       2001 REG        
+#>  6 2001_01_… Steve Fredri… Field J…            NA OFF0006       2001 REG        
+#>  7 2001_01_… William Heid… Back Ju…            NA OFF0007       2001 REG        
+#>  8 2001_01_… Dick Creed    Replay …            NA OFF0008       2001 REG        
+#>  9 2001_01_… Al Hynes      Referee             45 OFF0009       2001 REG        
+#> 10 2001_01_… Mike Semches… Umpire             122 OFF0010       2001 REG        
+#> # ℹ 55,037 more rows
+#> # ℹ 1 more variable: week <int>
 # }
 ```

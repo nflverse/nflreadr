@@ -17,6 +17,14 @@
   no longer rejects an upcoming season during the practice week before
   the season opener.
   ([\#320](https://github.com/nflverse/nflreadr/issues/320))
+- [`load_officials()`](https://nflreadr.nflverse.com/reference/load_officials.md)
+  data is now extracted from the NFL’s official game reports because the
+  previous source is gone. It covers 2001 onwards (before: 2015),
+  `game_id` is now the nflverse game ID, `game_key` is gone, and the new
+  `official_id` (e.g. `"OFF0001"`) identifies one spelling of a name.
+  `season_type` is `"REG"` or `"POST"`. Replay officials and video
+  operators are included. Added the data dictionary
+  `dictionary_officials`.
 
 ## nflreadr 1.5.1
 

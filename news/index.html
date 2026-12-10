@@ -54,6 +54,8 @@
 <li>Added the missing <code>n_defense_box</code> column and expanded the <code>read_thrown</code> value definitions in the <code><a href="../reference/load_ftn_charting.html">load_ftn_charting()</a></code> data dictionary. (<a href="https://github.com/nflverse/nflreadr/issues/216" class="external-link">#216</a>)</li>
 <li>
 <code><a href="../reference/load_injuries.html">load_injuries()</a></code> no longer rejects an upcoming season during the practice week before the season opener. (<a href="https://github.com/nflverse/nflreadr/issues/320" class="external-link">#320</a>)</li>
+<li>
+<code><a href="../reference/load_officials.html">load_officials()</a></code> data is now extracted from the NFL’s official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), <code>game_id</code> is now the nflverse game ID, <code>game_key</code> is gone, and the new <code>official_id</code> (e.g. <code>"OFF0001"</code>) identifies one spelling of a name. <code>season_type</code> is <code>"REG"</code> or <code>"POST"</code>. Replay officials and video operators are included. Added the data dictionary <code>dictionary_officials</code>.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.5.1" id="nflreadr-151">nflreadr 1.5.1<a class="anchor" aria-label="anchor" href="#nflreadr-151"></a></h2><p class="text-muted">CRAN release: 2026-04-13</p>

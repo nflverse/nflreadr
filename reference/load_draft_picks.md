@@ -46,7 +46,7 @@ try({ # prevents cran errors
   load_draft_picks()
 })
 #> ── nflverse Draft Picks, via Pro Football Reference ────────────────────────────
-#> ℹ Data updated: 2026-11-25 15:09:38 UTC
+#> ℹ Data updated: 2026-12-09 19:06:35 UTC
 #> # A tibble: 12,927 × 36
 #>    season round  pick team  gsis_id  pfr_player_id cfb_player_id pfr_player_name
 #>     <int> <int> <int> <chr> <chr>    <chr>         <chr>         <chr>          

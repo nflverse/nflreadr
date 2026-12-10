@@ -38,8 +38,8 @@ try({ # prevents cran errors
 load_ff_rankings()
 })
 #> ── nflverse FP expert rankings ─────────────────────────────────────────────────
-#> ℹ Data updated: 2026-11-28 11:34:11 UTC
-#> # A tibble: 6,175 × 25
+#> ℹ Data updated: 2026-12-10 14:04:12 UTC
+#> # A tibble: 5,482 × 25
 #>    fp_page   page_type ecr_type player id    pos   team    ecr    sd  best worst
 #>    <chr>     <chr>     <chr>    <chr>  <chr> <chr> <chr> <dbl> <dbl> <dbl> <dbl>
 #>  1 /nfl/ran… dynasty-… dp       Kyle … 23494 DB    BAL    1.67  1.49     1     5
@@ -52,7 +52,7 @@ load_ff_rankings()
 #>  8 /nfl/ran… dynasty-… dp       Kam C… 19459 DB    LAR   12.7   9.25     3    25
 #>  9 /nfl/ran… dynasty-… dp       Talan… 22817 DB    DEN   13.2   2.85    10    19
 #> 10 /nfl/ran… dynasty-… dp       Antoi… 19266 DB    TB    13.8  11.0      6    37
-#> # ℹ 6,165 more rows
+#> # ℹ 5,472 more rows
 #> # ℹ 14 more variables: sportsdata_id <chr>, player_filename <chr>,
 #> #   yahoo_id <chr>, cbs_id <chr>, player_owned_avg <dbl>,
 #> #   player_owned_espn <dbl>, player_owned_yahoo <dbl>, player_image_url <chr>,

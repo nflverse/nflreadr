@@ -25,6 +25,8 @@
 - [Data Dictionary - Next Gen
   Stats](https://nflreadr.nflverse.com/articles/dictionary_nextgen_stats.md):
 - [Data Dictionary -
+  Officials](https://nflreadr.nflverse.com/articles/dictionary_officials.md):
+- [Data Dictionary -
   Participation](https://nflreadr.nflverse.com/articles/dictionary_participation.md):
 - [Data Dictionary -
   PBP](https://nflreadr.nflverse.com/articles/dictionary_pbp.md):

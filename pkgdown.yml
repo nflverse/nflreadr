@@ -13,6 +13,7 @@ articles:
   dictionary_ftn_charting: dictionary_ftn_charting.html
   dictionary_injuries: dictionary_injuries.html
   dictionary_nextgen_stats: dictionary_nextgen_stats.html
+  dictionary_officials: dictionary_officials.html
   dictionary_participation: dictionary_participation.html
   dictionary_pbp: dictionary_pbp.html
   dictionary_pfr_passing: dictionary_pfr_passing.html
@@ -26,7 +27,7 @@ articles:
   dictionary_trades: dictionary_trades.html
   exporting_nflreadr: exporting_nflreadr.html
   articles/nflverse_data_schedule: nflverse_data_schedule.html
-last_built: 2026-11-28T11:33Z
+last_built: 2026-12-10T14:03Z
 urls:
   reference: https://nflreadr.nflverse.com/reference
   article: https://nflreadr.nflverse.com/articles

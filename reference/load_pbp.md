@@ -52,7 +52,7 @@ try({ # prevents cran errors
   load_pbp(2019:2020)
 })
 #> ── nflverse play by play data ──────────────────────────────────────────────────
-#> ℹ Data updated: 2026-11-25 08:21:41 UTC
+#> ℹ Data updated: 2026-11-28 19:11:17 UTC
 #> # A tibble: 94,965 × 372
 #>    play_id game_id     old_game_id home_team away_team season_type  week posteam
 #>      <dbl> <chr>       <chr>       <chr>     <chr>     <chr>       <int> <chr>  

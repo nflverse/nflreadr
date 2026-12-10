@@ -59,8 +59,8 @@ try({ # prevents cran errors
   load_pfr_advstats()
 })
 #> ── nflverse advanced pass weekly stats via PFR ─────────────────────────────────
-#> ℹ Data updated: 2026-11-26 12:02:26 UTC
-#> # A tibble: 382 × 24
+#> ℹ Data updated: 2026-12-10 12:00:57 UTC
+#> # A tibble: 453 × 24
 #>    game_id     pfr_game_id season  week game_type team  opponent pfr_player_name
 #>    <chr>       <chr>        <int> <int> <chr>     <chr> <chr>    <chr>          
 #>  1 2026_01_NE… 202609090s…   2026     1 REG       SEA   NE       Drew Lock      
@@ -73,7 +73,7 @@ try({ # prevents cran errors
 #>  8 2026_01_CH… 202609130c…   2026     1 REG       CAR   CHI      Kenny Pickett  
 #>  9 2026_01_CH… 202609130c…   2026     1 REG       CHI   CAR      Caleb Williams 
 #> 10 2026_01_TB… 202609130c…   2026     1 REG       CIN   TB       Joe Burrow     
-#> # ℹ 372 more rows
+#> # ℹ 443 more rows
 #> # ℹ 16 more variables: pfr_player_id <chr>, passing_drops <dbl>,
 #> #   passing_drop_pct <dbl>, receiving_drop <dbl>, receiving_drop_pct <dbl>,
 #> #   passing_bad_throws <dbl>, passing_bad_throw_pct <dbl>, times_sacked <dbl>,
