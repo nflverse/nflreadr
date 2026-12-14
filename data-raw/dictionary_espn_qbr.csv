@@ -1,11 +1,15 @@
 field,data_type,description
 season,numeric,4 digit number indicating to which season(s) the specified timeframe belongs to.
-season_type,character,REG or POST indicating if the game belongs to regular or post season.
-game_week,numeric,Season week
-team_abb,character,Abbreviation of Team of Player
-player_id,numeric,ESPN Player ID
+season_type,character,Regular or Playoffs indicating if the QBR belongs to the regular season or the playoffs.
+game_id,character,Week level only. ESPN game ID.
+nflverse_game_id,character,"Week level only. nflverse game ID, e.g. 2024_01_BAL_KC. Matches game_id in load_schedules()."
+game_week,numeric/character,"Week level: week of the regular season, or round of the playoffs (1 Wild Card, 2 Divisional Round, 3 Conference Championships, 4 Super Bowl). Season level: Season Total."
+week_text,character,"Week level only. ESPN's name of the week, e.g. Week 1 or Wild Card."
+team_abb,character,"Abbreviation of the player's team in that game (week level) or of the team he had the most QB plays for in that season type (season level), in nflverse abbreviations. If the week level has no game of the player in that season type, ESPN's current team of the player."
+player_id,character,ESPN Player ID
+gsis_id,character,"GSIS ID of the player (the nflverse player ID, e.g. gsis_id in load_players()). Missing if the nflverse players data has no ESPN ID for the player."
 name_short,character,"Short name of player (First Initial, Last Name)"
-rank,numeric,QBR Rank in specified timeframe
+rank,numeric,"Rank of the qualified quarterbacks by qbr_total in that week (week level) or season type (season level). Ties get the average rank. Missing for quarterbacks who didn't qualify."
 qbr_total,numeric,"Adjusted Total QBR, which adjusts quarterback play on 0-100 scale adjusted for strength of opposing defenses played."
 pts_added,numeric,Number of points contributed by a quarterback above the average level QB
 qb_plays,numeric,Total dropbacks for the quarterback (excludes handoffs)
@@ -20,5 +24,10 @@ name_first,character,First Name of Quarterback
 name_last,character,Last Name of Quarterback
 name_display,character,Full Name of Quarterback
 headshot_href,character,Link to ESPN Headshot of Player
-team,character,Full Team Name of Player
-qualified,character,True/False indicator of whether or not player meets minimum play requirement
+team,character,"Nickname of the team in team_abb, e.g. Chiefs."
+opp_id,character,Week level only. ESPN team ID of the opponent.
+opp_abb,character,"Week level only. Abbreviation of the opponent, in nflverse abbreviations."
+opp_team,character,"Week level only. ESPN's full name of the opponent, e.g. Kansas City Chiefs."
+opp_name,character,"Week level only. ESPN's nickname of the opponent, e.g. Chiefs."
+week_num,numeric,"Week level only. ESPN's week number. Equals game_week, except for the Super Bowl since the 2009 season, which ESPN counts as week 5 because of the Pro Bowl."
+qualified,logical,"TRUE if the quarterback met the minimum number of plays to qualify for ESPN's QBR leaderboard of that week (week level) or season type (season level), FALSE otherwise."
