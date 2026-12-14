@@ -15,7 +15,7 @@
 #'
 #' @seealso <https://nflreadr.nflverse.com/articles/dictionary_espn_qbr.html> for a web version of the dictionary
 #' @seealso [`dictionary_espn_qbr`] for the data dictionary as bundled within the package
-#' @seealso Issues with this data should be filed here: <https://github.com/nflverse/espnscrapeR-data>
+#' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-qbr>
 #'
 #' @export
 load_espn_qbr <- function(
@@ -44,7 +44,7 @@ load_espn_qbr <- function(
     url,
     seasons = seasons,
     nflverse = TRUE,
-    nflverse_type = "QBR (via ESPN/espnscrapeR)"
+    nflverse_type = "ESPN QBR"
   )
   return(out)
 }

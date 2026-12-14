@@ -53,7 +53,8 @@ lapply(c("passing", "rushing", "receiving"), \(.x) {
   data.table::rbindlist(use.names = TRUE, fill = T) |>
   dict_check(dictionary_nextgen_stats)
 
-load_espn_qbr() |>
+# the week level has all columns of the season level
+load_espn_qbr(summary_type = "week") |>
   dict_check(dictionary_espn_qbr)
 
 load_combine() |>
