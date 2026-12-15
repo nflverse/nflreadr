@@ -91,9 +91,14 @@ devtools::check()
 
 While developing, run only the tests of the R files you change
 (`devtools::test_active_file()`, or `devtools::test(filter = ...)` for
-several files). Most loaders are tested in
-`tests/testthat/test-nflverse.R`. Run the full suite with
-`devtools::test()` before you push (see Git).
+several files). Run the full suite with `devtools::test()` before you
+push (see Git). The suite runs in parallel when the environment variable
+`TESTTHAT_PARALLEL=true` is set, as on CI; set it locally too (e.g. with
+[`Sys.setenv()`](https://rdrr.io/r/base/Sys.setenv.html) in a project
+`.Rprofile`), because the network-bound suite takes over a minute
+serially. Don’t use `Config/testthat/parallel` in `DESCRIPTION` instead:
+it would also apply on CRAN, where the CPU time of the worker processes
+can trigger the CPU time to elapsed NOTE.
 
 ### Running R
 
@@ -128,8 +133,8 @@ desirability:
 
 - Tests for `R/{name}.R` go in `tests/testthat/test-{name}.R`.
 - New behavior needs a test only if no existing test would fail when it
-  breaks. Check first: the loaders are tested in `test-nflverse.R` and
-  `test-ffverse.R`, other functions of `R/{name}.R` in `test-{name}.R`.
+  breaks. Check first: the functions of `R/{name}.R` are tested in
+  `test-{name}.R`.
 - Extend an existing test of the same function before adding a new one,
   and put a new test next to similar ones. Write one test per behavior,
   not one per edge case or bug fix.

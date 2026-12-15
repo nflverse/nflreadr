@@ -96,7 +96,7 @@
 <span></span>
 <span><span class="co"># Run complete R CMD check</span></span>
 <span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">check</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<p>While developing, run only the tests of the R files you change (<code>devtools::test_active_file()</code>, or <code>devtools::test(filter = ...)</code> for several files). Most loaders are tested in <code>tests/testthat/test-nflverse.R</code>. Run the full suite with <code>devtools::test()</code> before you push (see Git).</p>
+<p>While developing, run only the tests of the R files you change (<code>devtools::test_active_file()</code>, or <code>devtools::test(filter = ...)</code> for several files). Run the full suite with <code>devtools::test()</code> before you push (see Git). The suite runs in parallel when the environment variable <code>TESTTHAT_PARALLEL=true</code> is set, as on CI; set it locally too (e.g. with <code><a href="https://rdrr.io/r/base/Sys.setenv.html" class="external-link">Sys.setenv()</a></code> in a project <code>.Rprofile</code>), because the network-bound suite takes over a minute serially. Don’t use <code>Config/testthat/parallel</code> in <code>DESCRIPTION</code> instead: it would also apply on CRAN, where the CPU time of the worker processes can trigger the CPU time to elapsed NOTE.</p>
 </div>
 <div class="section level3">
 <h3 id="running-r">Running R<a class="anchor" aria-label="anchor" href="#running-r"></a></h3>
@@ -116,7 +116,7 @@
 <div class="section level3">
 <h3 id="test-style">Test style<a class="anchor" aria-label="anchor" href="#test-style"></a></h3>
 <ul><li>Tests for <code>R/{name}.R</code> go in <code>tests/testthat/test-{name}.R</code>.</li>
-<li>New behavior needs a test only if no existing test would fail when it breaks. Check first: the loaders are tested in <code>test-nflverse.R</code> and <code>test-ffverse.R</code>, other functions of <code>R/{name}.R</code> in <code>test-{name}.R</code>.</li>
+<li>New behavior needs a test only if no existing test would fail when it breaks. Check first: the functions of <code>R/{name}.R</code> are tested in <code>test-{name}.R</code>.</li>
 <li>Extend an existing test of the same function before adding a new one, and put a new test next to similar ones. Write one test per behavior, not one per edge case or bug fix.</li>
 <li>Don’t compute the expected value with the formula of the code under test (the test passes even if the formula is wrong). Use known values or properties (ordering, bounds, invariants).</li>
 <li>Strive to keep your tests minimal with few comments.</li>
