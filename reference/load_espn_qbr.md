@@ -49,7 +49,7 @@ Issues with this data should be filed here:
 # \donttest{
     load_espn_qbr(2020)
 #> ── nflverse ESPN QBR ───────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-14 20:24:52 UTC
+#> ℹ Data updated: 2026-12-15 12:01:04 UTC
 #> # A tibble: 160 × 24
 #>    season season_type game_week    team_abb player_id gsis_id   name_short  rank
 #>     <int> <chr>       <chr>        <chr>    <chr>     <chr>     <chr>      <dbl>

@@ -31,20 +31,20 @@ try( # avoids cran failures, can skip in normal usage
 nflverse_releases()
 )
 #> ── nflverse release listing ────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-15 07:59:40 UTC
+#> ℹ Data updated: 2026-12-15 18:38:49 UTC
 #> # A tibble: 25 × 8
 #>    release_name   release_description timestamp   rds parquet   csv csv_gz   zip
 #>    <chr>          <chr>               <chr>     <int>   <int> <int>  <int> <int>
 #>  1 schedules      "NFL game/schedule… 2026-12-…     1       1     1      1     0
-#>  2 rosters        "Roster data, acce… 2026-12-…   107     107   107     29     0
-#>  3 weekly_rosters "Week-level roster… 2026-12-…    25      25    25     25     0
-#>  4 nextgen_stats  "NFL Next Gen Stat… 2026-12-…    30       3     0     30     0
-#>  5 contracts      "OverTheCap contra… 2026-12-…     2       1     0      0     0
-#>  6 depth_charts   "Depth chart data,… 2026-12-…    26      26    26      3     0
-#>  7 officials      "Officials assigne… 2026-12-…     1       1     1      1     0
+#>  2 pfr_advstats   "PFR Adv Stats dat… 2026-12-…    76      40    40     16     0
+#>  3 ftn_charting   "Charting data pro… 2026-12-…     5       5     5      0     0
+#>  4 rosters        "Roster data, acce… 2026-12-…   107     107   107     29     0
+#>  5 weekly_rosters "Week-level roster… 2026-12-…    25      25    25     25     0
+#>  6 officials      "Officials assigne… 2026-12-…     1       1     1      1     0
+#>  7 depth_charts   "Depth chart data,… 2026-12-…    26      26    26      3     0
 #>  8 injuries       "Injuries data, ac… 2026-12-…    18      18    18      4     0
-#>  9 players_compo… "Component files f… 2026-12-…     2       2     2      2     0
-#> 10 pfr_advstats   "PFR Adv Stats dat… 2026-12-…    76      40    40     16     0
+#>  9 espn_data      "ESPN Stats"        2026-12-…     2       2     2      2     0
+#> 10 snap_counts    "Snap counts data,… 2026-12-…    30      30    31     30     0
 #> # ℹ 15 more rows
 # }
 ```

@@ -47,8 +47,8 @@ Issues with this data should be filed here:
   load_snap_counts()
   })
 #> ── nflverse snap counts ────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-14 12:01:30 UTC
-#> # A tibble: 19,322 × 16
+#> ℹ Data updated: 2026-12-15 12:01:06 UTC
+#> # A tibble: 19,416 × 16
 #>    game_id      pfr_game_id season game_type  week player pfr_player_id position
 #>    <chr>        <chr>        <int> <chr>     <int> <chr>  <chr>         <chr>   
 #>  1 2026_01_ARI… 202609130s…   2026 REG           1 Cole … StraCo01      G       
@@ -61,7 +61,7 @@ Issues with this data should be filed here:
 #>  8 2026_01_ARI… 202609130s…   2026 REG           1 Kayod… AwosKa00      G       
 #>  9 2026_01_ARI… 202609130s…   2026 REG           1 Omari… HampOm00      RB      
 #> 10 2026_01_ARI… 202609130s…   2026 REG           1 Charl… KolaCh00      TE      
-#> # ℹ 19,312 more rows
+#> # ℹ 19,406 more rows
 #> # ℹ 8 more variables: team <chr>, opponent <chr>, offense_snaps <dbl>,
 #> #   offense_pct <dbl>, defense_snaps <dbl>, defense_pct <dbl>, st_snaps <dbl>,
 #> #   st_pct <dbl>

@@ -58,7 +58,7 @@ progressr::with_progress(read_rosters())
 #> ✔ Loading... [5ms]
 #> 
 #> ℹ Loading...
-#> ✔ Loading... [4ms]
+#> ✔ Loading... [5ms]
 #> 
 #> Error in read_rosters() : argument "urls" is missing, with no default
 # }
