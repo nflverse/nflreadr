@@ -10,3 +10,9 @@ test_that("load_rosters", {
   expect_gt(nrow(rosters), 2000)
   expect_gt(nrow(rosters_years), 5000)
 })
+
+test_that("load_rosters(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_rosters(seasons = TRUE), first = 1920)
+})

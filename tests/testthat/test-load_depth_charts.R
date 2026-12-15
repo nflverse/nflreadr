@@ -9,3 +9,9 @@ test_that("load_depth_charts", {
   expect_s3_class(depth_charts_years, "nflverse_data")
   expect_gt(nrow(depth_charts_years), 60000)
 })
+
+test_that("load_depth_charts(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_depth_charts(seasons = TRUE), first = 2001)
+})
