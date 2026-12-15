@@ -38,7 +38,7 @@ test_that("nflverse_releases() summarises the assets of each release", {
     nflverse_pb_releases = \(...) {
       data.frame(
         tag_name = c("pbp", "players"),
-        release_body = c("Play by play data\r\n", "Player data")
+        release_body = c("Play by play \r\n\r\ndata\r\n", "Player data")
       )
     },
     nflverse_pb_list = \(...) {
