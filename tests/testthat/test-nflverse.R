@@ -36,21 +36,18 @@ test_that("load_player_stats", {
 
   ps <- load_player_stats()
   ps_2020 <- load_player_stats(2020)
-  ps_csv <- load_player_stats(2020, file_type = "csv")
-  ps_all <- load_player_stats(seasons = TRUE)
+  ps_csv <- load_player_stats(2020, summary_level = "reg", file_type = "csv")
   ps_reg <- load_player_stats(2020, summary_level = "reg")
   ps_regpost <- load_player_stats(2020, summary_level = "reg+post")
 
   expect_s3_class(ps, "nflverse_data")
   expect_s3_class(ps_2020, "nflverse_data")
   expect_s3_class(ps_csv, "nflverse_data")
-  expect_s3_class(ps_all, "nflverse_data")
   expect_s3_class(ps_reg, "nflverse_data")
   expect_s3_class(ps_regpost, "nflverse_data")
 
   expect_gt(nrow(ps_2020), 17000)
-  expect_gt(nrow(ps_csv), 17000)
-  expect_gt(nrow(ps_all), 400000)
+  expect_gt(nrow(ps_csv), 1900)
   expect_gt(nrow(ps_reg), 1900)
   expect_gt(nrow(ps_regpost), 1900)
 })
@@ -61,23 +58,27 @@ test_that("load_team_stats", {
 
   ts <- load_team_stats()
   ts_2020 <- load_team_stats(2020)
-  ts_csv <- load_team_stats(2020, file_type = "csv")
-  ts_all <- load_team_stats(seasons = TRUE)
+  ts_csv <- load_team_stats(2020, summary_level = "reg", file_type = "csv")
   ts_reg <- load_team_stats(2020, summary_level = "reg")
   ts_regpost <- load_team_stats(2020, summary_level = "reg+post")
 
   expect_s3_class(ts, "nflverse_data")
   expect_s3_class(ts_2020, "nflverse_data")
   expect_s3_class(ts_csv, "nflverse_data")
-  expect_s3_class(ts_all, "nflverse_data")
   expect_s3_class(ts_reg, "nflverse_data")
   expect_s3_class(ts_regpost, "nflverse_data")
 
   expect_gt(nrow(ts_2020), 500)
-  expect_gt(nrow(ts_csv), 500)
-  expect_gt(nrow(ts_all), 13000)
+  expect_equal(nrow(ts_csv), 32)
   expect_equal(nrow(ts_reg), 32)
   expect_equal(nrow(ts_regpost), 32)
+})
+
+test_that("load_player_stats(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_player_stats(seasons = TRUE), first = 1999)
+  expect_all_seasons(load_team_stats(seasons = TRUE), first = 1999)
 })
 
 test_that("load_schedules", {
@@ -189,14 +190,16 @@ test_that("load_injuries", {
 
   injuries <- load_injuries()
   injuries_years <- load_injuries(seasons = 2019:2020)
-  # no injury data 2025+
-  injuries_all <- load_injuries(seasons = 2009:2024)
 
   expect_s3_class(injuries, "nflverse_data")
   expect_s3_class(injuries_years, "nflverse_data")
-  expect_s3_class(injuries_all, "nflverse_data")
   expect_gt(nrow(injuries_years), 8000)
-  expect_gt(nrow(injuries_all), 60000)
+})
+
+test_that("load_injuries(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_injuries(seasons = TRUE), first = 2009)
 })
 
 test_that("load_espn_qbr", {
@@ -276,7 +279,7 @@ test_that("load_pfr_advstats", {
   expect_error(load_pfr_advstats("2020"))
 
   pass <- load_pfr_advstats(seasons = 2020, stat_type = "pass")
-  rush <- load_pfr_advstats(seasons = TRUE, stat_type = "rush")
+  rush <- load_pfr_advstats(seasons = 2019:2020, stat_type = "rush")
   def <- load_pfr_advstats(
     seasons = TRUE,
     stat_type = "def",
@@ -285,9 +288,20 @@ test_that("load_pfr_advstats", {
 
   expect_s3_class(pass, "nflverse_data")
   expect_s3_class(rush, "nflverse_data")
+  expect_s3_class(def, "nflverse_data")
 
   expect_gt(nrow(pass), 600)
-  expect_gt(nrow(rush), 5000)
+  expect_gt(nrow(rush), 4000)
+  expect_gt(nrow(def), 8000)
+})
+
+test_that("load_pfr_advstats(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(
+    load_pfr_advstats(seasons = TRUE, stat_type = "rush"),
+    first = 2018
+  )
 })
 
 test_that("load_snap_counts", {

@@ -26,7 +26,7 @@ test_that("load_ff_opportunity", {
   skip_if_offline("github.com")
   skip_on_cran()
 
-  ff_opps_week <- load_ff_opportunity(seasons = TRUE)
+  ff_opps_week <- load_ff_opportunity(seasons = 2021)
   ff_opps_pbp <- load_ff_opportunity(
     seasons = 2021,
     stat_type = "pbp_pass",
@@ -34,7 +34,13 @@ test_that("load_ff_opportunity", {
   )
 
   expect_s3_class(ff_opps_week, "tbl_df")
-  expect_gt(nrow(ff_opps_week), 80000)
+  expect_gt(nrow(ff_opps_week), 5000)
   expect_s3_class(ff_opps_pbp, "tbl_df")
   expect_gt(nrow(ff_opps_pbp), 19000)
+})
+
+test_that("load_ff_opportunity(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_ff_opportunity(seasons = TRUE), first = 2006)
 })
