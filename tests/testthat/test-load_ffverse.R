@@ -1,4 +1,4 @@
-test_that("load_ff_rankings", {
+test_that("load_ff_playerids", {
   skip_if_offline("github.com")
   skip_on_cran()
 
