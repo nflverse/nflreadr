@@ -42,7 +42,7 @@ clean_team_abbrs <- function(
 
   a <- unname(m[toupper(abbr)])
 
-  if (any(is.na(a)) && getOption("nflreadr.verbose", default = interactive())) {
+  if (anyNA(a) && getOption("nflreadr.verbose", default = interactive())) {
     cli::cli_warn(
       "Abbreviations not found in `nflreadr::team_abbr_mapping`: {paste(utils::head(abbr[is.na(a)], 10), collapse = ', ')}"
     )
@@ -93,7 +93,7 @@ clean_player_names <- function(
     is.character(player_name),
     is.logical(c(lowercase, convert_lastfirst, use_name_database)),
     length(c(lowercase, convert_lastfirst, use_name_database)) == 3,
-    !any(is.na(c(lowercase, convert_lastfirst, use_name_database)))
+    !anyNA(c(lowercase, convert_lastfirst, use_name_database))
   )
 
   n <- player_name

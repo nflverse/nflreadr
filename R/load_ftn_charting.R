@@ -52,9 +52,7 @@ load_ftn_charting <- function(
   out <- load_from_url(
     urls,
     nflverse = TRUE,
-    nflverse_type = glue::glue(
-      "FTN Charting Data - please attribute to 'ftndata.com via nflverse'"
-    )
+    nflverse_type = "FTN Charting Data - please attribute to 'ftndata.com via nflverse'"
   )
   return(out)
 }
