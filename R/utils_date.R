@@ -83,7 +83,7 @@ get_current_week <- function(use_date = FALSE, ...) {
       season == most_recent_season(...)
     ]
 
-    if (all(!is.na(current_season$result))) {
+    if (!anyNA(current_season$result)) {
       return(max(current_season$week, na.rm = TRUE))
     }
 
