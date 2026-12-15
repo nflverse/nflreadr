@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9002</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9003</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -58,6 +58,8 @@
 <code><a href="../reference/load_espn_qbr.html">load_espn_qbr()</a></code> data is now built by <a href="https://github.com/nflverse/nflverse-qbr" class="external-link">nflverse-qbr</a>, which replaces espnscrapeR-data. It keeps all rows and columns and adds <code>nflverse_game_id</code> (week level) and <code>gsis_id</code>. <code>team_abb</code>, <code>team</code> and <code>opp_abb</code> are now the nflverse team of that game (week level) or the team with the most QB plays (season level) instead of ESPN’s current team of the player, and the week level includes quarterbacks who didn’t qualify (<code>qualified</code> is <code>FALSE</code>, <code>rank</code> is missing). Refreshed the <code>dictionary_espn_qbr</code> data dictionary to cover all columns of both levels. Issues with the data now go to nflverse-qbr, and the data prints as “nflverse ESPN QBR”.</li>
 <li>
 <code><a href="../reference/load_officials.html">load_officials()</a></code> data is now extracted from the NFL’s official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), <code>game_id</code> is now the nflverse game ID, <code>game_key</code> is gone, and the new <code>official_id</code> (e.g. <code>"OFF0001"</code>) identifies one spelling of a name. <code>season_type</code> is <code>"REG"</code> or <code>"POST"</code>. Replay officials and video operators are included. Added the data dictionary <code>dictionary_officials</code>.</li>
+<li>
+<code><a href="../reference/nflverse_releases.html">nflverse_releases()</a></code> now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.5.1" id="nflreadr-151">nflreadr 1.5.1<a class="anchor" aria-label="anchor" href="#nflreadr-151"></a></h2><p class="text-muted">CRAN release: 2026-04-13</p>

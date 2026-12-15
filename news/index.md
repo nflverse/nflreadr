@@ -37,6 +37,10 @@
   `season_type` is `"REG"` or `"POST"`. Replay officials and video
   operators are included. Added the data dictionary
   `dictionary_officials`.
+- [`nflverse_releases()`](https://nflreadr.nflverse.com/reference/nflverse_releases.md)
+  now puts a space where a release description has line breaks instead
+  of joining the words around them, and offers to install gh if it is
+  missing instead of failing with an unclear error.
 
 ## nflreadr 1.5.1
 
