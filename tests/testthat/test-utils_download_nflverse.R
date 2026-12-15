@@ -2,7 +2,7 @@ test_that("nflverse_download downloads files", {
   skip_on_cran()
   skip_if_offline("github.com")
 
-  temp_dir <- tempdir(check = TRUE)
+  temp_dir <- withr::local_tempdir()
 
   expect_error(
     expect_warning(
@@ -24,8 +24,9 @@ test_that("nflverse_download downloads files", {
     .token = Sys.getenv("NFLVERSE_GH_TOKEN", unset = gh::gh_token())
   )
 
-  expect_true(
-    length(list.files(temp_dir, recursive = TRUE)) >= 2
+  expect_setequal(
+    list.files(temp_dir, recursive = TRUE),
+    c("combine/combine.parquet", "contracts/historical_contracts.parquet")
   )
 })
 
