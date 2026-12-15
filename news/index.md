@@ -41,6 +41,10 @@
   now puts a space where a release description has line breaks instead
   of joining the words around them, and offers to install gh if it is
   missing instead of failing with an unclear error.
+- [`nflverse_sitrep()`](https://nflreadr.nflverse.com/reference/sitrep.md)
+  and
+  [`ffverse_sitrep()`](https://nflreadr.nflverse.com/reference/sitrep.md)
+  no longer print empty brackets after packages that aren’t installed.
 
 ## nflreadr 1.5.1
 

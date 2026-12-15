@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9003</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9004</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -60,6 +60,8 @@
 <code><a href="../reference/load_officials.html">load_officials()</a></code> data is now extracted from the NFL’s official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), <code>game_id</code> is now the nflverse game ID, <code>game_key</code> is gone, and the new <code>official_id</code> (e.g. <code>"OFF0001"</code>) identifies one spelling of a name. <code>season_type</code> is <code>"REG"</code> or <code>"POST"</code>. Replay officials and video operators are included. Added the data dictionary <code>dictionary_officials</code>.</li>
 <li>
 <code><a href="../reference/nflverse_releases.html">nflverse_releases()</a></code> now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.</li>
+<li>
+<code><a href="../reference/sitrep.html">nflverse_sitrep()</a></code> and <code><a href="../reference/sitrep.html">ffverse_sitrep()</a></code> no longer print empty brackets after packages that aren’t installed.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.5.1" id="nflreadr-151">nflreadr 1.5.1<a class="anchor" aria-label="anchor" href="#nflreadr-151"></a></h2><p class="text-muted">CRAN release: 2026-04-13</p>
