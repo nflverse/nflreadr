@@ -1,3 +1,10 @@
 [lint]
 exclude = ["data-raw/", "tests/"]
 default-exclude = true
+
+[lint.unused_function]
+# not called by package code: `.ignore_unused_imports()` only declares
+# imports, usethis::use_release_issue() calls `release_bullets()`.
+# (`# jarl-ignore` comments for them are removed by `jarl check --fix`,
+# etiennebacher/jarl#662)
+skipped-functions = ["^\\.ignore_unused_imports$", "^release_bullets$"]

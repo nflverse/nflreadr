@@ -27,7 +27,6 @@ rbindlist_with_attrs <- function(dflist) {
   out
 }
 
-# jarl-ignore unused_function: never called, only declares imports for R CMD check
 .ignore_unused_imports <- function() {
   curl::curl_fetch_memory
   methods::setOldClass
@@ -100,7 +99,6 @@ nflverse_thanks <- function() {
 }
 
 # additional release issue bullets for usethis::use_release_issue()
-# jarl-ignore unused_function: called by usethis::use_release_issue()
 release_bullets <- function() {
   c(
     '`devtools::check_mac_release()`',
