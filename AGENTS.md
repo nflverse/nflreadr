@@ -51,7 +51,7 @@ pkgdown::check_pkgdown() # check website
 devtools::check()
 ```
 
-While developing, run only the tests of the R files you change (`devtools::test_active_file()`, or `devtools::test(filter = ...)` for several files). Run the full suite with `devtools::test()` before you push (see Git).
+While developing, run only the tests of the R files you change (`devtools::test_active_file()`, or `devtools::test(filter = ...)` for several files). Run the full suite with `devtools::test()` before you push (see Git). The suite runs in parallel when the environment variable `TESTTHAT_PARALLEL=true` is set, as on CI; set it locally too (e.g. with `Sys.setenv()` in a project `.Rprofile`), because the network-bound suite takes over a minute serially. Don't use `Config/testthat/parallel` in `DESCRIPTION` instead: it would also apply on CRAN, where the CPU time of the worker processes can trigger the CPU time to elapsed NOTE.
 
 ### Running R
 

@@ -47,7 +47,7 @@ Suggests:
 VignetteBuilder:
     knitr
 Config/testthat/edition: 3
-Config/testthat/start-first: utils_download_nflverse, load_stats, load_ffverse, load_pbp
+Config/testthat/start-first: load_pbp, load_stats, load_participation, utils_sitrep
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
