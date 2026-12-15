@@ -16,7 +16,7 @@ test_that("load_schedules", {
     "retractable",
     NA_character_
   )
-  expect_true(all(schedules$roof %in% valid_roof_values))
+  expect_in(schedules$roof, valid_roof_values)
 
   expect_snapshot(load_schedules("2020"), error = TRUE)
 

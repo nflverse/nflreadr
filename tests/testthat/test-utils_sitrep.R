@@ -16,11 +16,9 @@ test_that("sitrep works", {
 
   xyz_sitrep <- .sitrep("xyz", recursive = FALSE)
 
-  expect_true(
-    all(
-      lengths(xyz_sitrep[c("installed", "dependencies", "package_options")]) ==
-        0
-    )
+  expect_all_equal(
+    lengths(xyz_sitrep[c("installed", "dependencies", "package_options")]),
+    0L
   )
 
   expect_output(
