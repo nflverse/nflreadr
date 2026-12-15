@@ -334,7 +334,8 @@ print.nflverse_sitrep <- function(x, ...) {
   stopifnot(length(packages) == length(versions))
 
   if (length(packages) <= 2) {
-    cli::cat_bullet(glue::glue("{format(packages)} ({format(versions)})"))
+    versions <- ifelse(versions != "", paste0(" (", versions, ")"), "")
+    cli::cat_bullet(trimws(paste0(format(packages), format(versions)), "right"))
     return(invisible())
   }
 
