@@ -24,6 +24,8 @@ load_depth_charts <- function(
   seasons = most_recent_season(roster = TRUE),
   file_type = getOption("nflreadr.prefer", default = "rds")
 ) {
+  file_type <- rlang::arg_match0(file_type, c("rds", "csv", "parquet"))
+
   if (isTRUE(seasons)) {
     seasons <- 2001:most_recent_season(roster = TRUE)
   }
@@ -34,7 +36,7 @@ load_depth_charts <- function(
   )
 
   urls <- glue::glue(
-    "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_{seasons}.rds"
+    "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_{seasons}.{file_type}"
   )
   out <- load_from_url(urls, seasons = seasons, nflverse = TRUE)
   return(out)

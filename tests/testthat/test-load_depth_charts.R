@@ -9,3 +9,17 @@ test_that("load_depth_charts", {
   expect_s3_class(depth_charts_years, "nflverse_data")
   expect_gt(nrow(depth_charts_years), 60000)
 })
+
+test_that("load_depth_charts() requests the given file_type", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_match(
+    load_depth_charts(2020, file_type = "parquet"),
+    "depth_charts_2020[.]parquet$"
+  )
+  expect_match(
+    load_depth_charts(2020, file_type = "csv"),
+    "depth_charts_2020[.]csv$"
+  )
+  expect_snapshot(load_depth_charts(2020, file_type = "xls"), error = TRUE)
+})
