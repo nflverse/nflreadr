@@ -173,7 +173,7 @@ parquet_from_url <- function(url) {
 
   if (inherits(content, "try-error")) {
     cli::cli_warn(
-      "Failed to parse file with {.fun arrow::read_parquet()} from {.url {url}}"
+      "Failed to parse file with {.fun arrow::read_parquet} from {.url {url}}"
     )
     return(data.table::data.table())
   }

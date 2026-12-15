@@ -8,6 +8,7 @@
 - `load_officials()` data is now extracted from the NFL's official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), `game_id` is now the nflverse game ID, `game_key` is gone, and the new `official_id` (e.g. `"OFF0001"`) identifies one spelling of a name. `season_type` is `"REG"` or `"POST"`. Replay officials and video operators are included. Added the data dictionary `dictionary_officials`.
 - `nflverse_releases()` now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.
 - `nflverse_sitrep()` and `ffverse_sitrep()` no longer print empty brackets after packages that aren't installed.
+- `parquet_from_url()` no longer shows `arrow::read_parquet()()` with doubled brackets in its warning about a file it can't parse.
 
 # nflreadr 1.5.1
 

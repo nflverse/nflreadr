@@ -21,3 +21,39 @@ test_that("from_url fails nicely", {
     regexp = "deprecated in nflreadr 1.6.0"
   )
 })
+
+test_that("raw_from_url() and parquet_from_url() warn on failure", {
+  skip_if_not_installed("arrow")
+  dir <- normalizePath(withr::local_tempdir(), winslash = "/")
+  writeLines("not parquet", file.path(dir, "broken.parquet"))
+  file_url <- \(file) {
+    paste0("file://", if (!startsWith(dir, "/")) "/", dir, "/", file)
+  }
+  hide_dir <- \(lines) gsub(dir, "<tempdir>", lines, fixed = TRUE)
+
+  expect_snapshot(
+    {
+      raw <- raw_from_url(file_url("missing.rds"))
+      missing <- parquet_from_url(file_url("missing.parquet"))
+      broken <- parquet_from_url(file_url("broken.parquet"))
+    },
+    transform = hide_dir
+  )
+  expect_s3_class(raw, "try-error")
+  expect_s3_class(missing, "data.table")
+  expect_equal(nrow(missing), 0)
+  expect_s3_class(broken, "data.table")
+  expect_equal(nrow(broken), 0)
+})
+
+test_that("cache_message() informs only if both options allow it", {
+  withr::local_options(
+    nflreadr.verbose = TRUE,
+    nflreadr.cache_warning = TRUE,
+    rlib_message_verbosity = "verbose"
+  )
+  expect_snapshot(cache_message())
+
+  withr::local_options(nflreadr.cache_warning = FALSE)
+  expect_no_message(cache_message())
+})
