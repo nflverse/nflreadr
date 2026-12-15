@@ -81,113 +81,29 @@
     
 <p><code>nflreadr</code> provides a wide range of NFL related data. This
 is powered by an extensive, automated data infrastructure. This article
-provides information on update and availability schedules, as this is a
-pressing question for many nflverse users, especially right before the
-start of a season.</p>
+explains when new data becomes available, as this is a pressing question
+for many nflverse users, especially right before the start of a
+season.</p>
 <div class="section level2">
-<h2 id="automation-status">Automation Status<a class="anchor" aria-label="anchor" href="#automation-status"></a>
+<h2 id="when-does-my-data-update">When does my data update?<a class="anchor" aria-label="anchor" href="#when-does-my-data-update"></a>
 </h2>
-<p>The following table reports on the status and last update times of
-nflverse data pipelines.</p>
-<table class="table">
-<colgroup>
-<col width="14%">
-<col width="18%">
-<col width="66%">
-</colgroup>
-<thead><tr class="header">
-<th align="left">Data</th>
-<th align="left">Status</th>
-<th align="left">Last Updated</th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td align="left">pbp_raw</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-pbp-internal/release_raw_pbp.yaml?label=raw_pbp_status&amp;style=flat-square" alt="pbp_raw"></a></td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/last-commit/nflverse/nflverse-pbp-internal?label=Raw%20PBP%20Updated&amp;style=flat-square" alt="raw pbp data"></a></td>
-</tr>
-<tr class="even">
-<td align="left">pbp</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-pbp/update_data.yaml?label=pbp_status&amp;style=flat-square" alt="pbp and ps"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/pbp" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_pbp&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/pbp/timestamp.json" alt="pbp"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">stats_player</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-pbp/update_data.yaml?label=player_stats_status&amp;style=flat-square" alt="pbp and stats"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/stats_player" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_player_stats&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/stats_player/timestamp.json" alt="stats_player"></a></td>
-</tr>
-<tr class="even">
-<td align="left">stats_team</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-pbp/update_data.yaml?label=team_stats_status&amp;style=flat-square" alt="pbp and stats"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/stats_team" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_team_stats&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/stats_team/timestamp.json" alt="stats_team"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">rosters</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-rosters/update_rosters.yaml?label=rosters_status&amp;style=flat-square" alt="rosters"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/rosters" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_rosters&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/rosters/timestamp.json" alt="rosters"></a></td>
-</tr>
-<tr class="even">
-<td align="left">players</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-players/update_players.yaml?label=players_status&amp;style=flat-square" alt="players"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/players" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_players&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/players/timestamp.json" alt="players"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">snap_counts</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/pfr_scrapR/update_snap_counts.yaml?label=snaps_status&amp;style=flat-square" alt="snap_counts"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/snap_counts" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_snap_counts&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/snap_counts/timestamp.json" alt="snap_counts"></a></td>
-</tr>
-<tr class="even">
-<td align="left">draft_picks</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/pfr_scrapR/update_draft_picks.yaml?label=draft_status&amp;style=flat-square" alt="snap_counts"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/draft_picks" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_draft_picks&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/draft_picks/timestamp.json" alt="draft_picks"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">pfr_advstats</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/pfr_scrapR/update_advanced_stats.yaml?label=advstats_status&amp;style=flat-square" alt="adv_stats"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/pfr_advstats" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_pfr_advstats&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/timestamp.json" alt="pfr_advstats"></a></td>
-</tr>
-<tr class="even">
-<td align="left">nextgen_stats</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/ngs-data/update_ngs.yaml?label=ngs_status&amp;style=flat-square" alt="ngs"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/nextgen_stats" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_nextgen_stats&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/timestamp.json" alt="nextgen_stats"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">injuries</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-rosters/update_injuries.yaml?label=injuries_status&amp;style=flat-square" alt="injuries"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/injuries" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_injuries&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/injuries/timestamp.json" alt="injuries"></a></td>
-</tr>
-<tr class="even">
-<td align="left">depth_charts</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nflverse-rosters/update_depth_charts.yaml?label=depth_charts_status&amp;style=flat-square" alt="depthcharts"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/depth_charts" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_depth_charts&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/depth_charts/timestamp.json" alt="depth_charts"></a></td>
-</tr>
-<tr class="odd">
-<td align="left">combine</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/pfr_scrapR/update_combine.yaml?label=combine_status&amp;style=flat-square" alt="combine"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/combine" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_combine&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/combine/timestamp.json" alt="combine"></a></td>
-</tr>
-<tr class="even">
-<td align="left">nfl4th</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/nfl4th/update_precompute.yaml?label=nfl4th_precompute&amp;style=flat-square" alt="nfl4th"></a></td>
-<td align="left"></td>
-</tr>
-<tr class="odd">
-<td align="left">ffverse player IDs</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/dynastyprocess/data/weekly-playerids.yml?label=ff_playerids&amp;style=flat-square" alt="weekly-playerids"></a></td>
-<td align="left"></td>
-</tr>
-<tr class="even">
-<td align="left">ffverse rankings</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/dynastyprocess/data/weekly-fantasypros.yml?label=rankings&amp;style=flat-square" alt="weekly-fantasypros"></a></td>
-<td align="left"></td>
-</tr>
-<tr class="odd">
-<td align="left">contracts</td>
-<td align="left"><a href=""><img src="https://img.shields.io/github/actions/workflow/status/nflverse/rotc/update_otc.yaml?label=contracts&amp;style=flat-square" alt="contracts"></a></td>
-<td align="left"><a href="https://github.com/nflverse/nflverse-data/releases/tag/contracts" class="external-link"><img src="https://img.shields.io/badge/dynamic/json?color=blue&amp;label=load_contracts&amp;query=last_updated&amp;style=flat-square&amp;url=https://github.com/nflverse/nflverse-data/releases/download/contracts/timestamp.json" alt="contracts"></a></td>
-</tr>
-</tbody>
-</table>
+<p>The update schedule of every nflverse data workflow is on the
+<strong><a href="https://status.nflverse.com/#schedule" class="external-link">nflverse status
+page</a></strong>. It is built from the schedule that actually starts
+the workflows, so it is always up to date. For each dataset, it
+shows:</p>
+<ul>
+<li>every time the workflow runs, in your own time zone (or New York
+time or UTC),</li>
+<li>when it runs next, and how long a run usually takes,</li>
+<li>when it ran last, and whether that run worked.</li>
+</ul>
+<p>Use the filter to find a dataset, for example <a href="https://status.nflverse.com/?q=injuries#schedule" class="external-link uri">https://status.nflverse.com/?q=injuries#schedule</a>. The <a href="https://status.nflverse.com/#releases" class="external-link">Data releases</a> section
+of the same page shows when each release last received new files.</p>
+<p>A scheduled run does not always bring new data: the workflows only
+upload what changed, and many of them depend on when the original source
+publishes its data. The sections below explain what the schedule can’t
+tell you.</p>
 </div>
 <div class="section level2">
 <h2 id="nflverse-play-by-play-data">nflverse Play-by-Play Data<a class="anchor" aria-label="anchor" href="#nflverse-play-by-play-data"></a>
@@ -197,9 +113,8 @@ nflverse data pipelines.</p>
 <li>We recommend using <code><a href="../reference/load_pbp.html">nflreadr::load_pbp()</a></code> or
 <code>nflfastR::load_pbp()</code> as the primary method of retrieving
 pbp data. This uses our automated data infrastructure to download clean
-data, and <a href="https://github.com/nflverse/nflverse-pbp/blob/866020fdf54bee79ea11b6cf69168d438dd26dea/.github/workflows/update_data.yaml#L3-L13" class="external-link">we
-update this</a> on a nightly basis after each game day (and additionally
-at specific points on game days) during the season.</li>
+data, which we update after each game window during the season (see the
+<a href="https://status.nflverse.com/?q=play-by-play#schedule" class="external-link">schedule</a>).</li>
 <li>If this is not quick enough,
 <code>nflfastR::build_nflfastR_pbp()</code> parses raw pbp json files we
 save, <strong>usually available within 15 minutes after a game has
@@ -220,10 +135,8 @@ data we have.</p>
 </h2>
 <p><a href="https://nflreadr.nflverse.com/reference/load_player_stats.html">Player
 stats</a> and <a href="https://nflreadr.nflverse.com/reference/load_team_stats.html">Team
-stats</a> are computed on the <a href="https://github.com/nflverse/nflverse-pbp/blob/866020fdf54bee79ea11b6cf69168d438dd26dea/.github/workflows/update_data.yaml#L3-L13" class="external-link">same
-schedule as play-by-play data</a>, i.e. on a nightly basis after each
-game day (and additionally at specific points on game days) during the
-season.</p>
+stats</a> are computed by the same workflow as play-by-play data, so
+they update at the same times.</p>
 <p>At the moment, it is not possible to speed up this process with a
 function in nflfastR. Even <code>nflfastR::calculate_stats</code>
 requires automated data. If this is too slow for you, please contact us
@@ -233,10 +146,10 @@ If there is high demand, this may be adjusted.</p>
 <div class="section level2">
 <h2 id="nflverse-ftn-charting-data">nflverse-FTN Charting Data<a class="anchor" aria-label="anchor" href="#nflverse-ftn-charting-data"></a>
 </h2>
-<p><a href="https://nflreadr.nflverse.com/reference/load_ftn_charting.html">ftn
-charting data</a> updates every day at 0, 6, 12, 18 UTC during the
-season. The actual availability of new data depends on the update
-schedule of FTN.</p>
+<p><a href="https://nflreadr.nflverse.com/reference/load_ftn_charting.html">FTN
+charting data</a> updates several times a day during the season. The
+actual availability of new data depends on the update schedule of
+FTN.</p>
 </div>
 <div class="section level2">
 <h2 id="nflverse-participation-data">nflverse Participation Data<a class="anchor" aria-label="anchor" href="#nflverse-participation-data"></a>
@@ -252,54 +165,40 @@ does not update during the season!</p>
 <h2 id="nflverse-gameschedule-data">nflverse Game/Schedule Data<a class="anchor" aria-label="anchor" href="#nflverse-gameschedule-data"></a>
 </h2>
 <p><a href="https://nflreadr.nflverse.com/reference/load_schedules.html">Game/Schedule
-data</a> updates very 5 minutes during the season.</p>
+data</a> is updated whenever the underlying games file changes, which
+happens every few minutes on game days. That’s why it doesn’t appear in
+the schedule on the status page.</p>
 </div>
 <div class="section level2">
-<h2 id="nflverse-roster-data">nflverse Roster Data<a class="anchor" aria-label="anchor" href="#nflverse-roster-data"></a>
+<h2 id="nflverse-roster-depth-chart-and-injury-data">nflverse Roster, Depth Chart and Injury Data<a class="anchor" aria-label="anchor" href="#nflverse-roster-depth-chart-and-injury-data"></a>
 </h2>
-<p><a href="https://nflreadr.nflverse.com/reference/load_rosters.html">Roster
-data</a> updates every day at 7AM UTC.</p>
+<p><a href="https://nflreadr.nflverse.com/reference/load_rosters.html">Rosters</a>,
+<a href="https://nflreadr.nflverse.com/articles/dictionary_depth_charts.html">Depth
+Charts</a> and <a href="https://nflreadr.nflverse.com/articles/dictionary_injuries.html">Injuries</a>
+are updated by the same daily workflow. Rosters and depth charts update
+throughout the year, injuries only during the season.</p>
+<p>Please note that the depth chart data source has changed after the
+2024 season. From 2025 onwards, depth charts are not assigned a week.
+Instead, each update provides a new ISO8601-formatted timestamp that
+users can assign to any point in time during the season. Each update is
+appended to the existing data with a new timestamp.</p>
 </div>
 <div class="section level2">
 <h2 id="player-level-weekly-nfl-next-gen-stats">Player Level Weekly NFL Next Gen Stats<a class="anchor" aria-label="anchor" href="#player-level-weekly-nfl-next-gen-stats"></a>
 </h2>
 <p>Player level <a href="https://nflreadr.nflverse.com/reference/load_nextgen_stats.html">weekly
-stats</a> provided by NFL Next Gen Stats update every night (in the
-range of 3 am - 5 am ET) during the season. The actual availability of
-new data depends on the update schedule of NGS.</p>
+stats</a> provided by NFL Next Gen Stats update every night during the
+season. The actual availability of new data depends on the update
+schedule of NGS.</p>
 </div>
 <div class="section level2">
-<h2 id="pfr-snap-count-data">PFR Snap Count Data<a class="anchor" aria-label="anchor" href="#pfr-snap-count-data"></a>
+<h2 id="pfr-snap-counts-and-advanced-stats">PFR Snap Counts and Advanced Stats<a class="anchor" aria-label="anchor" href="#pfr-snap-counts-and-advanced-stats"></a>
 </h2>
 <p><a href="https://nflreadr.nflverse.com/reference/load_snap_counts.html">Snap
-Count data</a> updates every day at 0, 6, 12, 18 UTC during the season.
-The actual availability of new data depends on the update schedule of
-PFR.</p>
-</div>
-<div class="section level2">
-<h2 id="pfr-advanced-stats">PFR Advanced Stats<a class="anchor" aria-label="anchor" href="#pfr-advanced-stats"></a>
-</h2>
-<p><a href="https://nflreadr.nflverse.com/reference/load_pfr_advstats.html">PFR
-Advanced Stats</a> updates every day at 0, 6, 12, 18 UTC during the
-season. The actual availability of new data depends on the update
-schedule of PFR.</p>
-</div>
-<div class="section level2">
-<h2 id="depth-chart-data">Depth Chart Data<a class="anchor" aria-label="anchor" href="#depth-chart-data"></a>
-</h2>
-<p><a href="https://nflreadr.nflverse.com/articles/dictionary_depth_charts.html">Depth
-Charts</a> update every day at 7AM UTC throughout the year.</p>
-<p>Please note that the data source has changed after the 2024 season.
-From 2025 onwards, depth charts are not assigned a week. Instead, each
-update provides a new ISO8601-formatted timestamp that users can assign
-to any point in time during the season. Each update is appended to the
-existing data with a new timestamp.</p>
-</div>
-<div class="section level2">
-<h2 id="injury-data">Injury Data<a class="anchor" aria-label="anchor" href="#injury-data"></a>
-</h2>
-<p><a href="https://nflreadr.nflverse.com/articles/dictionary_injuries.html">Injury
-Data</a> updates every day at 7AM UTC throughout the season.</p>
+Count data</a> and <a href="https://nflreadr.nflverse.com/reference/load_pfr_advstats.html">PFR
+Advanced Stats</a> update several times a day during the season and in
+the first half of February. The actual availability of new data depends
+on the update schedule of PFR.</p>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>
