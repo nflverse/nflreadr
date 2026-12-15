@@ -63,8 +63,8 @@ join_coalesce <- function(
   check_keys <- c(
     "Join `by` keys in x are not unique" = nrow(x) != nrow(unique(x[keys_x])),
     "Join `by` keys in y are not unique" = nrow(y) != nrow(unique(y[keys_y])),
-    "Join `by` keys in x have NAs" = any(is.na(x[keys_x])),
-    "Join `by` keys in y have NAs" = any(is.na(y[keys_y]))
+    "Join `by` keys in x have NAs" = anyNA(x[keys_x]),
+    "Join `by` keys in y have NAs" = anyNA(y[keys_y])
   )
 
   if (any(check_keys)) {

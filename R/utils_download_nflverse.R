@@ -55,7 +55,7 @@ nflverse_download <- function(
     .token = .token
   )
 
-  if (!isTRUE(releases) && any(!releases %in% all_releases$tag_name)) {
+  if (!isTRUE(releases) && !all(releases %in% all_releases$tag_name)) {
     missing <- releases[!releases %in% all_releases$tag_name]
     cli::cli_warn(
       "Could not find {.val {missing}} in nflverse-data releases. Skipping."
@@ -111,7 +111,7 @@ nflverse_download <- function(
     fs::dir_create(download_list$path)
   }
 
-  if (any(!releases %in% download_list$tag)) {
+  if (!all(releases %in% download_list$tag)) {
     missing <- releases[!releases %in% download_list$tag]
     cli::cli_warn(
       "Could not find files of type {.val {file_type}} for the following {cli::qty(missing)} release{?s}: {.val {missing}}. Please try another file type."

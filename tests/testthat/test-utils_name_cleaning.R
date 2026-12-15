@@ -48,7 +48,21 @@ test_that("cleaning team abbreviations", {
   )
   expect_equal(
     new_abbr_drop,
-    c(NA, "LA", "PIT", "ARI", "LV", "CLE", "ARI", "SF", "SF", "LAC", "LV", "LA", "ARI")
+    c(
+      NA,
+      "LA",
+      "PIT",
+      "ARI",
+      "LV",
+      "CLE",
+      "ARI",
+      "SF",
+      "SF",
+      "LAC",
+      "LV",
+      "LA",
+      "ARI"
+    )
   )
   expect_equal(
     old_abbr,

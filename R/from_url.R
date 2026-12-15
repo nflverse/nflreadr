@@ -207,7 +207,8 @@ parquet_from_url <- function(url) {
 #' }
 qs_from_url <- function(url) {
   lifecycle::deprecate_stop(
-    "1.6.0", "qs_from_url()",
+    "1.6.0",
+    "qs_from_url()",
     details = "Please use one of the other `*_from_url()` functions."
   )
 }
