@@ -22,3 +22,4 @@
 ^[.]?jarl[.]toml$
 ^\.claude$
 ^AGENTS\.md$
+^\.Rprofile$

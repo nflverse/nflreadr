@@ -12,18 +12,12 @@ test_that("join coalesce function works", {
   )
 
   # Keys include NAs and trigger a warning
-  expect_warning(
+  expect_snapshot({
     left1 <- join_coalesce(x, y, by = c("id1" = "id2"))
-  )
-  expect_warning(
     left2 <- join_coalesce(x, y, by.x = "id1", by.y = "id2")
-  )
-  expect_warning(
     inner1 <- join_coalesce(x, y, by = c("id1" = "id2"), type = "inner")
-  )
-  expect_warning(
     full1 <- join_coalesce(x, y, by = c("id1" = "id2"), type = "full")
-  )
+  })
 
   expect_equal(left1, left2) # both join-by methods work the same
   expect_equal(sum(is.na(left1$a)), 1) # one NA on left join

@@ -1,5 +1,5 @@
 test_that("cleaning team abbreviations", {
-  o <- options(nflreadr.verbose = TRUE)
+  withr::local_options(nflreadr.verbose = TRUE)
 
   expected_warning <- "Abbreviations not found in `nflreadr::team_abbr_mapping`: PIE"
 
@@ -82,7 +82,6 @@ test_that("cleaning team abbreviations", {
       "ARI"
     )
   )
-  options(o)
 })
 
 test_that("cleaning player names", {
@@ -163,14 +162,7 @@ test_that("cleaning home and away columns", {
   c <- clean_homeaway(s, invert = c("result", "spread_line"))
 
   expect_equal(nrow(c), nrow(s) * 2)
-  expect(
-    all(!grepl(x = names(c), pattern = "^home_")),
-    "Error: `home_` was found in `names(c)`"
-  )
-  expect(
-    all(!grepl(x = names(c), pattern = "_home$")),
-    "Error: `_home` was found in `names(c)`"
-  )
-  expect_true("neutral" %in% c$location)
+  expect_no_match(names(c), "^home_|_home$")
+  expect_contains(c$location, "neutral")
   expect_identical(class(c), class(s))
 })

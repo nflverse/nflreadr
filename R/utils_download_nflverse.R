@@ -49,7 +49,7 @@ nflverse_download <- function(
     is.logical(use_hive)
   )
 
-  all_releases <- piggyback::pb_releases(
+  all_releases <- nflverse_pb_releases(
     repo = "nflverse/nflverse-data",
     verbose = FALSE,
     .token = .token
@@ -73,7 +73,7 @@ nflverse_download <- function(
 
   fs::dir_create(file.path(folder_path, releases))
 
-  file_list <- piggyback::pb_list(
+  file_list <- nflverse_pb_list(
     repo = "nflverse/nflverse-data",
     tag = releases,
     .token = .token
@@ -180,11 +180,11 @@ nflverse_releases <- function(.token = "default") {
     # gh is a suggested dependency and not necessarily installed
     .token <- gh::gh_token()
   }
-  releases <- piggyback::pb_releases(
+  releases <- nflverse_pb_releases(
     repo = "nflverse/nflverse-data",
     .token = .token
   )
-  assets <- piggyback::pb_list(repo = "nflverse/nflverse-data", .token = .token)
+  assets <- nflverse_pb_list(repo = "nflverse/nflverse-data", .token = .token)
   data.table::setDT(assets)
 
   # define variables to prevent NSE check NOTE
@@ -213,3 +213,8 @@ nflverse_releases <- function(.token = "default") {
 
   return(out)
 }
+
+# Wrappers of the piggyback functions that list releases and assets, so that
+# tests can mock them with `local_mocked_bindings()`.
+nflverse_pb_releases <- function(...) piggyback::pb_releases(...)
+nflverse_pb_list <- function(...) piggyback::pb_list(...)
