@@ -6,6 +6,7 @@
 - `load_injuries()` no longer rejects an upcoming season during the practice week before the season opener. (#320)
 - `load_espn_qbr()` data is now built by [nflverse-qbr](https://github.com/nflverse/nflverse-qbr), which replaces espnscrapeR-data. It keeps all rows and columns and adds `nflverse_game_id` (week level) and `gsis_id`. `team_abb`, `team` and `opp_abb` are now the nflverse team of that game (week level) or the team with the most QB plays (season level) instead of ESPN's current team of the player, and the week level includes quarterbacks who didn't qualify (`qualified` is `FALSE`, `rank` is missing). Refreshed the `dictionary_espn_qbr` data dictionary to cover all columns of both levels. Issues with the data now go to nflverse-qbr, and the data prints as "nflverse ESPN QBR".
 - `load_officials()` data is now extracted from the NFL's official game reports because the previous source is gone. It covers 2001 onwards (before: 2015), `game_id` is now the nflverse game ID, `game_key` is gone, and the new `official_id` (e.g. `"OFF0001"`) identifies one spelling of a name. `season_type` is `"REG"` or `"POST"`. Replay officials and video operators are included. Added the data dictionary `dictionary_officials`.
+- `nflverse_releases()` now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.
 - `nflverse_sitrep()` and `ffverse_sitrep()` no longer print empty brackets after packages that aren't installed.
 
 # nflreadr 1.5.1
