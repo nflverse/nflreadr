@@ -148,10 +148,10 @@ ffverse_sitrep <- function(
     "https://cloud.r-project.org",
     "https://cran.rstudio.com"
   )
-  cran_pkgs <- data.table::as.data.table(utils::available.packages(
+  cran_pkgs <- data.table::as.data.table(sitrep_available_packages(
     repos = cran_repos
   ))[Package %in% packages, list(package = Package, cran = Version)]
-  dev_pkgs <- data.table::as.data.table(utils::available.packages(
+  dev_pkgs <- data.table::as.data.table(sitrep_available_packages(
     repos = dev_repos
   ))[Package %in% packages, list(package = Package, dev = Version)]
 
@@ -202,6 +202,12 @@ ffverse_sitrep <- function(
   ]
 
   return(as.data.frame(inst))
+}
+
+# Wrapper of `utils::available.packages()`, so that tests can mock it with
+# `local_mocked_bindings()`.
+sitrep_available_packages <- function(repos) {
+  utils::available.packages(repos = repos)
 }
 
 #' Show options for installed packages
@@ -328,7 +334,8 @@ print.nflverse_sitrep <- function(x, ...) {
   stopifnot(length(packages) == length(versions))
 
   if (length(packages) <= 2) {
-    cli::cat_bullet(glue::glue("{format(packages)} ({format(versions)})"))
+    versions <- ifelse(versions != "", paste0(" (", versions, ")"), "")
+    cli::cat_bullet(trimws(paste0(format(packages), format(versions)), "right"))
     return(invisible())
   }
 
