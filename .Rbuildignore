@@ -18,3 +18,7 @@
 ^dev$
 ^vignettes/articles$
 .git-blame-ignore-revs
+^[.]?air[.]toml$
+^[.]?jarl[.]toml$
+^\.claude$
+^AGENTS\.md$
