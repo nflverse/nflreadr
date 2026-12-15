@@ -174,7 +174,7 @@ nflverse_download <- function(
 #'   other relevant release information.
 #' @export
 nflverse_releases <- function(.token = "default") {
-  rlang::check_installed("piggyback (>= 0.1.2)", "gh")
+  rlang::check_installed(c("piggyback (>= 0.1.2)", "gh"))
   if (.token == "default") {
     # we don't set the default .token arg to gh::gh_token because
     # gh is a suggested dependency and not necessarily installed
@@ -206,7 +206,11 @@ nflverse_releases <- function(.token = "default") {
 
   out <- data.table::data.table(
     release_name = releases$tag_name,
-    release_description = gsub("[\r\n]", "", releases$release_body)
+    release_description = trimws(gsub(
+      "\\s*[\r\n]+\\s*",
+      " ",
+      releases$release_body
+    ))
   )[release_summary, on = c("release_name" = "tag")]
 
   out <- make_nflverse_data(out, "release listing")
