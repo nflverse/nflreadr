@@ -18,7 +18,7 @@ test_that("load_schedules", {
   )
   expect_true(all(schedules$roof %in% valid_roof_values))
 
-  expect_error(load_schedules("2020"))
+  expect_snapshot(load_schedules("2020"), error = TRUE)
 
   sched_2020 <- load_schedules(2020)
 

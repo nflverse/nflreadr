@@ -11,5 +11,5 @@ test_that("load_draft_picks", {
   expect_gt(nrow(picks), 10000)
   expect_lt(nrow(picks_2020), 260)
 
-  expect_error(load_draft_picks("2020"))
+  expect_snapshot(load_draft_picks("2020"), error = TRUE)
 })

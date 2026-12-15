@@ -2,7 +2,7 @@ test_that("load_pfr_passing", {
   skip_on_cran()
   skip_if_offline("github.com")
 
-  expect_warning(passing <- load_pfr_passing())
+  expect_snapshot(passing <- load_pfr_passing())
 
   expect_s3_class(passing, "nflverse_data")
   expect_gt(nrow(passing), 200)
@@ -12,7 +12,7 @@ test_that("load_pfr_advstats", {
   skip_on_cran()
   skip_if_offline("github.com")
 
-  expect_error(load_pfr_advstats("2020"))
+  expect_snapshot(load_pfr_advstats("2020"), error = TRUE)
 
   pass <- load_pfr_advstats(seasons = 2020, stat_type = "pass")
   rush <- load_pfr_advstats(seasons = 2019:2020, stat_type = "rush")

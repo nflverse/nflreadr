@@ -11,5 +11,5 @@ test_that("load_combine", {
   expect_gt(nrow(combine), 7000)
   expect_gte(nrow(combine_2020), 337)
 
-  expect_error(load_combine("2020"))
+  expect_snapshot(load_combine("2020"), error = TRUE)
 })
