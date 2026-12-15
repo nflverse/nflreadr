@@ -137,3 +137,8 @@ compute_labor_day <- function(year) {
   labor_day <- range[numeric_wdays == 1][1]
   labor_day
 }
+
+# Lets tests mock `Sys.Date()` with `local_mocked_bindings()`. Calls of
+# `Sys.Date()` still find base's function, because R skips non-function
+# bindings when it looks up a function.
+Sys.Date <- NULL
