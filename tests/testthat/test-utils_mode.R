@@ -1,10 +1,6 @@
 test_that("mode works", {
-  # I am sure cran will break my seed somehow
-  skip_on_cran()
-  withr::local_seed(20230928)
-
   # test numerical values
-  vector_numeric <- sample(1:5, 15, TRUE)
+  vector_numeric <- c(1L, 3L, 5L, 3L, 2L, 3L, 1L)
   mode_numeric <- stat_mode(vector_numeric)
   expect_identical(mode_numeric, 3L)
 
@@ -16,7 +12,7 @@ test_that("mode works", {
   expect_identical(mode_numeric_na_removed, 3)
 
   # test character values
-  vector_character <- sample(LETTERS[1:5], 15, TRUE)
+  vector_character <- c("A", "D", "B", "D", "C", "D", "A")
   mode_character <- stat_mode(vector_character)
   expect_identical(mode_character, "D")
 
