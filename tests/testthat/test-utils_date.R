@@ -1,9 +1,4 @@
 test_that("latest week methods are equivalent", {
-  skip_if(
-    packageVersion('nflreadr') == '1.3.2',
-    "Skip date check for v1.3.2 because of 2022 Bengals/Bills game problems."
-  )
-
   skip_on_cran()
   skip_if_offline("github.com")
   # This test fails during the season on Tuesdays and Wednesdays
