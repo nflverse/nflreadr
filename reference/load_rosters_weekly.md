@@ -43,7 +43,7 @@ try({ # prevents cran errors
   load_rosters_weekly(2020)
 })
 #> ── nflverse weekly roster data ─────────────────────────────────────────────────
-#> ℹ Data updated: 2023-09-13 01:04:04 UTC
+#> ℹ Data updated: 2026-12-11 13:06:04 UTC
 #> # A tibble: 44,130 × 36
 #>    season team  position depth_chart_position jersey_number status full_name    
 #>     <int> <chr> <chr>    <chr>                        <int> <chr>  <chr>        

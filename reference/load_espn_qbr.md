@@ -41,32 +41,32 @@ web version of the dictionary
 for the data dictionary as bundled within the package
 
 Issues with this data should be filed here:
-<https://github.com/nflverse/espnscrapeR-data>
+<https://github.com/nflverse/nflverse-qbr>
 
 ## Examples
 
 ``` r
 # \donttest{
     load_espn_qbr(2020)
-#> ── nflverse QBR (via ESPN/espnscrapeR) ─────────────────────────────────────────
-#> ℹ Data updated: 2026-12-10 00:03:59 UTC
-#> # A tibble: 84 × 23
-#>    season season_type game_week    team_abb player_id name_short  rank qbr_total
-#>     <int> <chr>       <chr>        <chr>    <chr>     <chr>      <dbl>     <dbl>
-#>  1   2020 Regular     Season Total GB       8439      A. Rodgers     1      79.8
-#>  2   2020 Regular     Season Total KC       3139477   P. Mahomes     2      78.1
-#>  3   2020 Regular     Season Total BUF      3918298   J. Allen       3      76.6
-#>  4   2020 Regular     Season Total TEN      14876     R. Tanneh…     4      72.6
-#>  5   2020 Regular     Season Total MIA      8664      R. Fitzpa…     5      70.9
-#>  6   2020 Regular     Season Total NO       2580      D. Brees       6      68.3
-#>  7   2020 Regular     Season Total BAL      3916387   L. Jackson     7      67.3
-#>  8   2020 Regular     Season Total SEA      14881     R. Wilson      8      67.1
-#>  9   2020 Regular     Season Total TB       2330      T. Brady       9      66  
-#> 10   2020 Regular     Season Total CLE      3052587   B. Mayfie…    10      65.5
-#> # ℹ 74 more rows
-#> # ℹ 15 more variables: pts_added <dbl>, qb_plays <dbl>, epa_total <dbl>,
-#> #   pass <dbl>, run <dbl>, exp_sack <dbl>, penalty <dbl>, qbr_raw <dbl>,
-#> #   sack <dbl>, name_first <chr>, name_last <chr>, name_display <chr>,
-#> #   headshot_href <chr>, team <chr>, qualified <lgl>
+#> ── nflverse ESPN QBR ───────────────────────────────────────────────────────────
+#> ℹ Data updated: 2026-12-14 20:24:52 UTC
+#> # A tibble: 160 × 24
+#>    season season_type game_week    team_abb player_id gsis_id   name_short  rank
+#>     <int> <chr>       <chr>        <chr>    <chr>     <chr>     <chr>      <dbl>
+#>  1   2020 Regular     Season Total GB       8439      00-00234… A. Rodgers     1
+#>  2   2020 Regular     Season Total KC       3139477   00-00338… P. Mahomes     2
+#>  3   2020 Regular     Season Total BUF      3918298   00-00348… J. Allen       3
+#>  4   2020 Regular     Season Total TEN      14876     00-00297… R. Tanneh…     4
+#>  5   2020 Regular     Season Total MIA      8664      00-00236… R. Fitzpa…     5
+#>  6   2020 Regular     Season Total NO       2580      00-00205… D. Brees       6
+#>  7   2020 Regular     Season Total BAL      3916387   00-00347… L. Jackson     7
+#>  8   2020 Regular     Season Total SEA      14881     00-00292… R. Wilson      8
+#>  9   2020 Regular     Season Total TB       2330      00-00195… T. Brady       9
+#> 10   2020 Regular     Season Total CLE      3052587   00-00348… B. Mayfie…    10
+#> # ℹ 150 more rows
+#> # ℹ 16 more variables: qbr_total <dbl>, pts_added <dbl>, qb_plays <dbl>,
+#> #   epa_total <dbl>, pass <dbl>, run <dbl>, exp_sack <dbl>, penalty <dbl>,
+#> #   qbr_raw <dbl>, sack <dbl>, name_first <chr>, name_last <chr>,
+#> #   name_display <chr>, headshot_href <chr>, team <chr>, qualified <lgl>
 # }
 ```

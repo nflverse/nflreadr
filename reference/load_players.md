@@ -74,8 +74,8 @@ try({ # prevents cran errors
   load_players()
 })
 #> ── nflverse nflverse Players Data ──────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-10 13:22:04 UTC
-#> # A tibble: 26,512 × 39
+#> ℹ Data updated: 2026-12-14 08:04:43 UTC
+#> # A tibble: 26,513 × 39
 #>    gsis_id    display_name     common_first_name first_name last_name short_name
 #>    <chr>      <chr>            <chr>             <chr>      <chr>     <chr>     
 #>  1 00-0028830 Isaako Aaitui    Isaako            Isaako     Aaitui    NA        
@@ -88,7 +88,7 @@ try({ # prevents cran errors
 #>  8 00-0028564 Isa Abdul-Quddus Isa               Isa        Abdul-Qu… NA        
 #>  9 00-0032104 Ameer Abdullah   Ameer             Ameer      Abdullah  A.Abdullah
 #> 10 00-0023663 Hamza Abdullah   Hamza             Hamza      Abdullah  NA        
-#> # ℹ 26,502 more rows
+#> # ℹ 26,503 more rows
 #> # ℹ 33 more variables: football_name <chr>, suffix <chr>, esb_id <chr>,
 #> #   nfl_id <chr>, pfr_id <chr>, pff_id <chr>, otc_id <chr>, espn_id <chr>,
 #> #   smart_id <chr>, birth_date <chr>, position_group <chr>, position <chr>,
