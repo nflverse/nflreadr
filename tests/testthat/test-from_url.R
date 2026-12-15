@@ -26,10 +26,10 @@ test_that("raw_from_url() and parquet_from_url() warn on failure", {
   skip_if_not_installed("arrow")
   dir <- normalizePath(withr::local_tempdir(), winslash = "/")
   writeLines("not parquet", file.path(dir, "broken.parquet"))
-  file_url <- \(file) {
-    paste0("file://", if (!startsWith(dir, "/")) "/", dir, "/", file)
-  }
-  hide_dir <- \(lines) gsub(dir, "<tempdir>", lines, fixed = TRUE)
+  # Windows paths need a third slash: file:///C:/...
+  base_url <- paste0("file://", if (!startsWith(dir, "/")) "/", dir)
+  file_url <- \(file) paste0(base_url, "/", file)
+  hide_dir <- \(lines) gsub(base_url, "file://<tempdir>", lines, fixed = TRUE)
 
   expect_snapshot(
     {
