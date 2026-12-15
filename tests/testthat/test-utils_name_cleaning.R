@@ -1,5 +1,5 @@
 test_that("cleaning team abbreviations", {
-  o <- options(nflreadr.verbose = TRUE)
+  withr::local_options(nflreadr.verbose = TRUE)
 
   expected_warning <- "Abbreviations not found in `nflreadr::team_abbr_mapping`: PIE"
 
@@ -82,7 +82,6 @@ test_that("cleaning team abbreviations", {
       "ARI"
     )
   )
-  options(o)
 })
 
 test_that("cleaning player names", {

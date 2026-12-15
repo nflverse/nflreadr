@@ -3,7 +3,7 @@ test_that("progress updates in raw_from_url work", {
   skip_if_offline("github.com")
 
   # enable progress updates in batch mode for testing the progress updates
-  old <- options(progressr.enable = TRUE)
+  withr::local_options(progressr.enable = TRUE)
 
   urls <- rep(
     "https://github.com/nflverse/nflverse-pbp/raw/master/teams_colors_logos.rds",
@@ -31,5 +31,4 @@ test_that("progress updates in raw_from_url work", {
 
   expect_true(is.list(load))
   expect_true(is.raw(unlist(load)))
-  options(old)
 })

@@ -1,8 +1,7 @@
 test_that("mode works", {
   # I am sure cran will break my seed somehow
   skip_on_cran()
-  # need to set a seed for sampling
-  set.seed(20230928)
+  withr::local_seed(20230928)
 
   # test numerical values
   vector_numeric <- sample(1:5, 15, TRUE)

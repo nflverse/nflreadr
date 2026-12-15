@@ -42,7 +42,8 @@ Suggests:
     progressr (>= 0.8.0),
     rmarkdown (>= 2.6.0),
     stringi,
-    testthat (>= 3.0.0)
+    testthat (>= 3.0.0),
+    withr
 VignetteBuilder:
     knitr
 Config/testthat/edition: 3
