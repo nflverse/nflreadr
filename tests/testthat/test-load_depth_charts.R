@@ -10,6 +10,12 @@ test_that("load_depth_charts", {
   expect_gt(nrow(depth_charts_years), 60000)
 })
 
+test_that("load_depth_charts(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_depth_charts(seasons = TRUE), first = 2001)
+})
+
 test_that("load_depth_charts() requests the given file_type", {
   local_mocked_bindings(load_from_url = \(url, ...) url)
 

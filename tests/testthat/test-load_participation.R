@@ -17,3 +17,9 @@ test_that("load_participation", {
   expect_gt(nrow(participation), 40000)
   expect_gt(nrow(pbp_participation), 40000)
 })
+
+test_that("load_participation(seasons = TRUE) requests every season", {
+  local_mocked_bindings(load_from_url = \(url, ...) url)
+
+  expect_all_seasons(load_participation(seasons = TRUE), first = 2016)
+})
