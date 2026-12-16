@@ -83,12 +83,16 @@ test_that("fetch_url() gives up after the last try or a permanent failure", {
 test_that("download failures warn or error and are not cached", {
   withr::local_options(nflreadr.retry_max_tries = 1)
   url <- paste0("https://example.com/", basename(tempfile()), ".rds")
-  local_fake_downloads(list(fake_response(503)))
+  downloads <- local_fake_downloads(list(function(path) {
+    writeLines("Service Unavailable", path)
+    fake_response(503)
+  }))
   expect_snapshot(
     failed <- rds_from_url(url),
     transform = \(lines) sub(basename(url), "random.rds", lines, fixed = TRUE)
   )
   expect_equal(nrow(failed), 0)
+  expect_equal(file.exists(downloads$path), FALSE)
 
   withr::local_options(nflreadr.download_failure = "error")
   expect_error(rds_from_url(url), class = "nflreadr_download_error")

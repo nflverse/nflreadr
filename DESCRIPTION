@@ -28,7 +28,7 @@ Imports:
     memoise (>= 2.0.0),
     methods,
     rappdirs (>= 0.3.0),
-    rlang (>= 0.4.10),
+    rlang (>= 1.0.0),
     stats,
     tools,
     utils

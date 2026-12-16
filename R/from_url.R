@@ -170,12 +170,14 @@ raw_from_url <- function(url) {
     fetch_raw(url),
     # the response of an HTTP error, or the error like try() returns it
     default = function(cnd) {
-      cnd$response %||%
-        structure(
-          conditionMessage(cnd),
-          class = "try-error",
-          condition = cnd
-        )
+      invisible(
+        cnd$response %||%
+          structure(
+            conditionMessage(cnd),
+            class = "try-error",
+            condition = cnd
+          )
+      )
     }
   )
 }
@@ -320,7 +322,11 @@ fetch_url <- function(url, path = NULL) {
 download_to_tempfile <- function(url) {
   # keep the extension, fread() decompresses .gz files by their name
   path <- tempfile(fileext = url_fileext(url))
-  fetch_url(url, path)
+  # curl writes the body of a failed response to `path` too
+  withCallingHandlers(
+    fetch_url(url, path),
+    error = function(cnd) unlink(path)
+  )
   path
 }
 
