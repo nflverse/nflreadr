@@ -10,8 +10,28 @@
 #' defaults to path specified in `options(nflreadr.download_path)` or "." (the current working directory)
 #' @param file_type one of `c("rds","parquet", "csv")` -
 #' defaults to file type specified in `options(nflreadr.prefer)` or "rds"
-#' @param use_hive whether to create hive-style partition folders for each season, e.g. `"~/pbp/.season=2021/pbp.csv"`
+#' @param use_hive whether to create hive-style partition folders for each
+#'   season, e.g. `"pbp/season=2021/play_by_play_2021.parquet"`, so that a
+#'   dataset can be read with `arrow::open_dataset()`. See Details.
 #' @param .token a GitHub API token, `"default"` uses `gh::gh_token()`
+#'
+#' @details
+#' With `use_hive = TRUE`, files of one season go to a `season=<season>`
+#' folder. Releases that hold more than one dataset, e.g. `pfr_advstats`,
+#' get a folder per dataset, e.g.
+#' `"pfr_advstats/advstats_week_def/season=2021/advstats_week_def_2021.parquet"`.
+#' Each dataset folder can then be read with
+#' `arrow::open_dataset("pfr_advstats/advstats_week_def")`, and a release
+#' with one dataset with `arrow::open_dataset("pbp")`.
+#'
+#' Files that combine all seasons of a dataset are skipped, because
+#' `arrow::open_dataset()` would read their rows twice. Files of datasets
+#' without season files are downloaded to the release folder or, in a release
+#' with more than one dataset, to their dataset folder. Releases without
+#' season files are not partitioned.
+#'
+#' `arrow::open_dataset()` can't read rds files, so use `use_hive = TRUE` with
+#' `file_type = "parquet"` or `"csv"`.
 #'
 #' @examples
 #' \dontshow{.for_cran()}
@@ -48,6 +68,14 @@ nflverse_download <- function(
     length(use_hive) == 1,
     is.logical(use_hive)
   )
+
+  if (use_hive && file_type == "rds") {
+    cli::cli_warn(
+      "{.fn arrow::open_dataset} can't read {.val rds} files, use \\
+      {.code file_type = \"parquet\"} or {.val csv} with \\
+      {.code use_hive = TRUE}."
+    )
+  }
 
   all_releases <- nflverse_pb_releases(
     repo = "nflverse/nflverse-data",
@@ -92,22 +120,7 @@ nflverse_download <- function(
   ]
 
   if (use_hive) {
-    download_list <- download_list[,
-      `:=`(
-        .season = gsub(
-          x = file_name,
-          pattern = ".+([0-9]{4}).+",
-          replacement = "\\1"
-        )
-      )
-    ][, `:=`(
-      path = ifelse(
-        .season == file_name,
-        path,
-        file.path(path, paste0("season=", .season))
-      )
-    )]
-
+    download_list <- nflverse_hive_paths(download_list)
     fs::dir_create(download_list$path)
   }
 
@@ -142,6 +155,49 @@ nflverse_download <- function(
   )
 
   return(invisible(download_list))
+}
+
+# Hive partitions for nflverse_download(use_hive = TRUE). Files named
+# `<dataset>_<season>` (or `<dataset>_<season>_<suffix>`, as in nextgen_stats)
+# go to `season=<season>` folders. A release with more than one dataset gets a
+# folder per dataset, so that each folder can be read with
+# arrow::open_dataset(). Files that combine the seasons of a dataset are
+# skipped, because they would read the same rows twice.
+nflverse_hive_paths <- function(download_list) {
+  tag <- path <- .season <- .dataset <- NULL
+
+  download_list <- data.table::copy(download_list)
+  stem <- sub("\\.[a-z]+$", "", download_list$file_name)
+  has_season <- grepl("_[0-9]{4}(_|$)", stem)
+  download_list[, `:=`(
+    .season = data.table::fifelse(
+      has_season,
+      sub("^.*_([0-9]{4})(_.*)?$", "\\1", stem),
+      NA_character_
+    ),
+    .dataset = sub("_[0-9]{4}(_|$)", "\\1", stem)
+  )]
+
+  keep <- download_list[,
+    .I[!is.na(.season) | !.dataset %in% .dataset[!is.na(.season)]],
+    by = tag
+  ]$V1
+  download_list <- download_list[keep]
+
+  download_list[,
+    path := {
+      by_dataset <- !all(is.na(.season)) && data.table::uniqueN(.dataset) > 1
+      dataset_path <- if (by_dataset) file.path(path, .dataset) else path
+      data.table::fifelse(
+        is.na(.season),
+        dataset_path,
+        file.path(dataset_path, paste0("season=", .season))
+      )
+    },
+    by = tag
+  ]
+
+  download_list[, .dataset := NULL][]
 }
 
 
