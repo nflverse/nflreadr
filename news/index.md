@@ -49,6 +49,9 @@
   and
   [`ffverse_sitrep()`](https://nflreadr.nflverse.com/reference/sitrep.md)
   no longer print empty brackets after packages that aren’t installed.
+- [`parquet_from_url()`](https://nflreadr.nflverse.com/reference/parquet_from_url.md)
+  no longer shows `arrow::read_parquet()()` with doubled brackets in its
+  warning about a file it can’t parse.
 
 ## nflreadr 1.5.1
 

@@ -31,13 +31,13 @@ try( # avoids cran failures, can skip in normal usage
 nflverse_releases()
 )
 #> ── nflverse release listing ────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-16 06:03:54 UTC
+#> ℹ Data updated: 2026-12-16 06:10:31 UTC
 #> # A tibble: 25 × 8
 #>    release_name   release_description timestamp   rds parquet   csv csv_gz   zip
 #>    <chr>          <chr>               <chr>     <int>   <int> <int>  <int> <int>
-#>  1 pfr_advstats   PFR Adv Stats data… 2026-12-…    76      40    39     16     0
-#>  2 ftn_charting   Charting data prov… 2026-12-…     5       5     5      0     0
-#>  3 schedules      NFL game/schedule … 2026-12-…     1       1     1      1     0
+#>  1 schedules      NFL game/schedule … 2026-12-…     1       1     1      1     0
+#>  2 pfr_advstats   PFR Adv Stats data… 2026-12-…    76      40    40     16     0
+#>  3 ftn_charting   Charting data prov… 2026-12-…     5       5     5      0     0
 #>  4 draft_picks    Draft picks dating… 2026-12-…     1       1     1      1     0
 #>  5 rosters        Roster data, acces… 2026-12-…   107     107   107     29     0
 #>  6 weekly_rosters Week-level rosters… 2026-12-…    25      25    25     25     0

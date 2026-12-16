@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9005</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9006</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -64,6 +64,8 @@
 <code><a href="../reference/nflverse_releases.html">nflverse_releases()</a></code> now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.</li>
 <li>
 <code><a href="../reference/sitrep.html">nflverse_sitrep()</a></code> and <code><a href="../reference/sitrep.html">ffverse_sitrep()</a></code> no longer print empty brackets after packages that aren’t installed.</li>
+<li>
+<code><a href="../reference/parquet_from_url.html">parquet_from_url()</a></code> no longer shows <code>arrow::read_parquet()()</code> with doubled brackets in its warning about a file it can’t parse.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.5.1" id="nflreadr-151">nflreadr 1.5.1<a class="anchor" aria-label="anchor" href="#nflreadr-151"></a></h2><p class="text-muted">CRAN release: 2026-04-13</p>
