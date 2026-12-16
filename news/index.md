@@ -13,6 +13,10 @@
   [`load_ftn_charting()`](https://nflreadr.nflverse.com/reference/load_ftn_charting.md)
   data dictionary.
   ([\#216](https://github.com/nflverse/nflreadr/issues/216))
+- [`load_depth_charts()`](https://nflreadr.nflverse.com/reference/load_depth_charts.md)
+  now respects `file_type` and `options(nflreadr.prefer)`. It always
+  downloaded rds files, although the release also has parquet and csv
+  files for every season.
 - [`load_injuries()`](https://nflreadr.nflverse.com/reference/load_injuries.md)
   no longer rejects an upcoming season during the practice week before
   the season opener.
