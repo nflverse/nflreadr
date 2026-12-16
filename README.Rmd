@@ -92,6 +92,10 @@ options(nflreadr.prefer)
 # one of "rds", "parquet", or "csv"
 options(nflreadr.download_path)
 # defaults to current working directory - change to specify where `nflverse_download()` places data.
+options(nflreadr.retry_max_tries)
+# number of tries for a failed download, defaults to 3. 1 turns retries off.
+options(nflreadr.download_failure)
+# "warn" (default) returns an empty data.table with a warning if a download fails, "error" throws an error.
 ```
 
 You can also configure `nflreadr` to display progress messages with the [`progressr` package](https://progressr.futureverse.org), e.g.

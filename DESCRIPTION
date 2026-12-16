@@ -1,6 +1,6 @@
 Package: nflreadr
 Title: Download 'nflverse' Data
-Version: 1.5.1.9006
+Version: 1.5.1.9007
 Authors@R: c(
     person("Tan", "Ho", , "tan@tanho.ca", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0001-8388-5155")),
@@ -29,6 +29,7 @@ Imports:
     methods,
     rappdirs (>= 0.3.0),
     rlang (>= 0.4.10),
+    stats,
     tools,
     utils
 Suggests:

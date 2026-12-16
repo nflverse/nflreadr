@@ -9,12 +9,10 @@
 #' clear_cache()
 clear_cache <- function() {
   functions <- list(
-    raw_from_url,
-    csv_from_url,
-    rds_from_url,
-    # this is hard deprecated but there could still be some stuff in cache
-    # we'll drop it here
-    qs_from_url
+    fetch_raw,
+    fetch_csv,
+    fetch_rds,
+    fetch_parquet
   )
 
   lapply(functions, memoise::forget)
