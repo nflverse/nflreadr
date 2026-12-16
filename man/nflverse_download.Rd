@@ -43,10 +43,14 @@ Each dataset folder can then be read with
 with one dataset with \code{arrow::open_dataset("pbp")}.
 
 Files that combine all seasons of a dataset are skipped, because
-\code{arrow::open_dataset()} would read their rows twice. Files of datasets
-without season files are downloaded to the release folder or, in a release
-with more than one dataset, to their dataset folder. Releases without
-season files are not partitioned.
+\code{arrow::open_dataset()} would read their rows twice. Use \code{use_hive = FALSE}
+to download them. Files of datasets without season files are downloaded to
+the release folder or, in a release with more than one dataset, to their
+dataset folder. Releases without season files are not partitioned.
+
+Downloads don't remove files that are already in \code{folder_path}. Use a new
+or empty \code{folder_path} if it holds files of another layout, e.g. from an
+older version of nflreadr, or \code{arrow::open_dataset()} reads them too.
 
 \code{arrow::open_dataset()} can't read rds files, so use \code{use_hive = TRUE} with
 \code{file_type = "parquet"} or \code{"csv"}.

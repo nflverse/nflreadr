@@ -25,10 +25,14 @@
 #' with one dataset with `arrow::open_dataset("pbp")`.
 #'
 #' Files that combine all seasons of a dataset are skipped, because
-#' `arrow::open_dataset()` would read their rows twice. Files of datasets
-#' without season files are downloaded to the release folder or, in a release
-#' with more than one dataset, to their dataset folder. Releases without
-#' season files are not partitioned.
+#' `arrow::open_dataset()` would read their rows twice. Use `use_hive = FALSE`
+#' to download them. Files of datasets without season files are downloaded to
+#' the release folder or, in a release with more than one dataset, to their
+#' dataset folder. Releases without season files are not partitioned.
+#'
+#' Downloads don't remove files that are already in `folder_path`. Use a new
+#' or empty `folder_path` if it holds files of another layout, e.g. from an
+#' older version of nflreadr, or `arrow::open_dataset()` reads them too.
 #'
 #' `arrow::open_dataset()` can't read rds files, so use `use_hive = TRUE` with
 #' `file_type = "parquet"` or `"csv"`.
