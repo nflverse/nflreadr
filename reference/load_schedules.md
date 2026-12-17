@@ -5,7 +5,10 @@ This returns game/schedule information as maintained by Lee Sharpe.
 ## Usage
 
 ``` r
-load_schedules(seasons = TRUE)
+load_schedules(
+  seasons = TRUE,
+  file_type = getOption("nflreadr.prefer", default = "rds")
+)
 ```
 
 ## Arguments
@@ -14,6 +17,11 @@ load_schedules(seasons = TRUE)
 
   a numeric vector of seasons to return, default `TRUE` returns all
   available data.
+
+- file_type:
+
+  One of `c("rds", "csv", "parquet")`. Can also be set globally with
+  `options(nflreadr.prefer)`
 
 ## Value
 
@@ -38,7 +46,7 @@ try({ # prevents cran errors
  load_schedules(2020)
 })
 #> ── nflverse games and schedules ────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-17 16:41:13 UTC
+#> ℹ Data updated: 2026-12-17 16:46:14 UTC
 #> # A tibble: 269 × 46
 #>    game_id  season game_type  week gameday weekday gametime away_team away_score
 #>    <chr>     <int> <chr>     <int> <chr>   <chr>   <chr>    <chr>          <int>

@@ -5,7 +5,10 @@ This returns a table of historical trades as maintained by Lee Sharpe.
 ## Usage
 
 ``` r
-load_trades(seasons = TRUE)
+load_trades(
+  seasons = TRUE,
+  file_type = getOption("nflreadr.prefer", default = "rds")
+)
 ```
 
 ## Arguments
@@ -14,6 +17,11 @@ load_trades(seasons = TRUE)
 
   a numeric vector of seasons to return, default `TRUE` returns all
   available data.
+
+- file_type:
+
+  One of `c("rds", "csv", "parquet")`. Can also be set globally with
+  `options(nflreadr.prefer)`
 
 ## Value
 
@@ -34,12 +42,14 @@ Issues with this data should be filed here:
 
 ``` r
 # \donttest{
- load_trades(2020)
+try({ # prevents cran errors
+  load_trades(2020)
+})
 #> ── nflverse trades (via PFR / Lee Sharpe) ──────────────────────────────────────
-#> ℹ Data updated: 2026-12-17 16:41:15 UTC
+#> ℹ Data updated: 2026-05-19 15:28:21 UTC
 #> # A tibble: 211 × 11
 #>    trade_id season trade_date gave  received pick_season pick_round pick_number
-#>       <dbl>  <dbl> <date>     <chr> <chr>          <dbl>      <dbl>       <dbl>
+#>       <int>  <int> <IDate>    <chr> <chr>          <int>      <int>       <int>
 #>  1     1465   2020 2020-03-03 DEN   JAX             2020          4         137
 #>  2     1465   2020 2020-03-03 JAX   DEN               NA         NA          NA
 #>  3     1466   2020 2020-03-04 CAR   LAC               NA         NA          NA
@@ -51,6 +61,6 @@ Issues with this data should be filed here:
 #>  9     1468   2020 2020-03-16 BUF   MIN             2020          1          22
 #> 10     1468   2020 2020-03-16 BUF   MIN             2020          5         155
 #> # ℹ 201 more rows
-#> # ℹ 3 more variables: conditional <dbl>, pfr_id <chr>, pfr_name <chr>
+#> # ℹ 3 more variables: conditional <int>, pfr_id <chr>, pfr_name <chr>
 # }
 ```

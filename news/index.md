@@ -42,6 +42,14 @@
   `season_type` is `"REG"` or `"POST"`. Replay officials and video
   operators are included. Added the data dictionary
   `dictionary_officials`.
+- [`load_schedules()`](https://nflreadr.nflverse.com/reference/load_schedules.md)
+  now downloads from the `schedules` release of nflverse-data instead of
+  the nfldata repository, and respects `file_type` and
+  `options(nflreadr.prefer)`. It always downloaded the rds file.
+- [`load_trades()`](https://nflreadr.nflverse.com/reference/load_trades.md)
+  now downloads from the `trades` release of nflverse-data instead of
+  the nfldata repository, and respects `file_type` and
+  `options(nflreadr.prefer)`. It always downloaded the rds file.
 - `nflverse_download(use_hive = TRUE)`, the default for parquet and csv,
   now skips files that combine all seasons of a dataset when the release
   has its season files, because
