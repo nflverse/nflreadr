@@ -2,7 +2,7 @@
 
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
-- Added the missing `n_defense_box` column and expanded the `read_thrown` value definitions in the `load_ftn_charting()` data dictionary. (#216)
+- Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)
 - `load_depth_charts()` now respects `file_type` and `options(nflreadr.prefer)`. It always downloaded rds files, although the release also has parquet and csv files for every season.
 - `load_injuries()` no longer rejects an upcoming season during the practice week before the season opener. (#320)
 - `load_espn_qbr()` data is now built by [nflverse-qbr](https://github.com/nflverse/nflverse-qbr), which replaces espnscrapeR-data. It keeps all rows and columns and adds `nflverse_game_id` (week level) and `gsis_id`. `team_abb`, `team` and `opp_abb` are now the nflverse team of that game (week level) or the team with the most QB plays (season level) instead of ESPN's current team of the player, and the week level includes quarterbacks who didn't qualify (`qualified` is `FALSE`, `rank` is missing). Refreshed the `dictionary_espn_qbr` data dictionary to cover all columns of both levels. Issues with the data now go to nflverse-qbr, and the data prints as "nflverse ESPN QBR".
