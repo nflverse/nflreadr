@@ -4,10 +4,16 @@
 \alias{load_trades}
 \title{Load Trades}
 \usage{
-load_trades(seasons = TRUE)
+load_trades(
+  seasons = TRUE,
+  file_type = getOption("nflreadr.prefer", default = "rds")
+)
 }
 \arguments{
 \item{seasons}{a numeric vector of seasons to return, default \code{TRUE} returns all available data.}
+
+\item{file_type}{One of \code{c("rds", "csv", "parquet")}. Can also be set
+globally with \code{options(nflreadr.prefer)}}
 }
 \value{
 A tibble of game information for past and/or future games.
@@ -18,7 +24,9 @@ This returns a table of historical trades as maintained by Lee Sharpe.
 \examples{
 \dontshow{.for_cran()}
 \donttest{
- load_trades(2020)
+try({ # prevents cran errors
+  load_trades(2020)
+})
 }
 
 }
