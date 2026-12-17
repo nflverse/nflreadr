@@ -81,11 +81,11 @@
     
 <table class="table">
 <colgroup>
-<col width="4%">
-<col width="2%">
+<col width="6%">
 <col width="3%">
+<col width="4%">
 <col width="1%">
-<col width="88%">
+<col width="84%">
 </colgroup>
 <thead><tr class="header">
 <th align="left">field_name</th>
@@ -240,12 +240,10 @@ the snap</td>
 <td align="left">read</td>
 <td align="left">20</td>
 <td align="left">which read in the quarterback’s progression the throw
-was made to, using FTN’s charting key: “0” = first (primary) read, “1” =
-second read, “2” = third read or later, “CHK” = checkdown, “DES” =
-designed read (throws with no progression, e.g. screens and many RPOs),
-“SD” = scramble drill (throw made after the play broke down). The “0”
-code is only used from 2023 onwards; in 2022 primary reads are not coded
-and appear as NA</td>
+was made to, using FTN’s charting key: “1” = first read, “2” = second
+read, “CHK” = checkdown, “DES” = designed read (e.g. screens), “SD” =
+scramble drill (throw made after the play broke down). NA if no read was
+charted, e.g. on runs and sacks</td>
 </tr>
 <tr class="odd">
 <td align="left">is_catchable_ball</td>

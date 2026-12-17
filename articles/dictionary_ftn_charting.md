@@ -21,7 +21,7 @@
 | is_qb_out_of_pocket | logical | oop | 17 | quarterback moved out of pocket |
 | is_interception_worthy | logical | intw | 18 | interception worthy pass |
 | is_throw_away | logical | qbta | 19 | quarterback thrown away |
-| read_thrown | character | read | 20 | which read in the quarterback’s progression the throw was made to, using FTN’s charting key: “0” = first (primary) read, “1” = second read, “2” = third read or later, “CHK” = checkdown, “DES” = designed read (throws with no progression, e.g. screens and many RPOs), “SD” = scramble drill (throw made after the play broke down). The “0” code is only used from 2023 onwards; in 2022 primary reads are not coded and appear as NA |
+| read_thrown | character | read | 20 | which read in the quarterback’s progression the throw was made to, using FTN’s charting key: “1” = first read, “2” = second read, “CHK” = checkdown, “DES” = designed read (e.g. screens), “SD” = scramble drill (throw made after the play broke down). NA if no read was charted, e.g. on runs and sacks |
 | is_catchable_ball | logical | cball | 21 | catchable ball(defined by throws that are generally on target that are not defended away) |
 | is_contested_ball | logical | cnb | 22 | contested ball(defined by whether or not the receiver is facing physical contact at the time of the catch) |
 | is_created_reception | logical | crr | 23 | created reception(defined by a reception that only occurs due to an exceptional play by the receiver) |

@@ -74,10 +74,10 @@ try({ # prevents cran errors
   load_players()
 })
 #> ── nflverse nflverse Players Data ──────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-15 08:05:16 UTC
+#> ℹ Data updated: 2026-12-17 15:33:31 UTC
 #> # A tibble: 26,513 × 39
 #>    gsis_id    display_name     common_first_name first_name last_name short_name
-#>    <chr>      <chr>            <chr>             <chr>      <chr>     <chr>     
+#>  * <chr>      <chr>            <chr>             <chr>      <chr>     <chr>     
 #>  1 00-0028830 Isaako Aaitui    Isaako            Isaako     Aaitui    NA        
 #>  2 00-0033993 Manny Abad       Manny             Manny      Abad      M.Abad    
 #>  3 00-0038389 Israel Abanikan… Israel            Israel     Abanikan… I.Abanika…

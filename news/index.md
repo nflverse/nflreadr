@@ -8,11 +8,12 @@
   [`load_contracts()`](https://nflreadr.nflverse.com/reference/load_contracts.md)
   data dictionary to cover the current columns, including the nested
   `season_history` and `contract_history` data frames.
-- Added the missing `n_defense_box` column and expanded the
-  `read_thrown` value definitions in the
+- Added the missing `n_defense_box` column and described the
+  `read_thrown` codes with FTN’s charting key in the
   [`load_ftn_charting()`](https://nflreadr.nflverse.com/reference/load_ftn_charting.md)
   data dictionary.
-  ([\#216](https://github.com/nflverse/nflreadr/issues/216))
+  ([\#216](https://github.com/nflverse/nflreadr/issues/216),
+  [\#325](https://github.com/nflverse/nflreadr/issues/325))
 - [`load_depth_charts()`](https://nflreadr.nflverse.com/reference/load_depth_charts.md)
   now respects `file_type` and `options(nflreadr.prefer)`. It always
   downloaded rds files, although the release also has parquet and csv

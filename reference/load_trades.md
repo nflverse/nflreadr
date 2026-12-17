@@ -36,7 +36,7 @@ Issues with this data should be filed here:
 # \donttest{
  load_trades(2020)
 #> ── nflverse trades (via PFR / Lee Sharpe) ──────────────────────────────────────
-#> ℹ Data updated: 2026-12-16 06:10:12 UTC
+#> ℹ Data updated: 2026-12-17 16:34:20 UTC
 #> # A tibble: 211 × 11
 #>    trade_id season trade_date gave  received pick_season pick_round pick_number
 #>       <dbl>  <dbl> <date>     <chr> <chr>          <dbl>      <dbl>       <dbl>
