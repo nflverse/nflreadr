@@ -85,3 +85,58 @@ test_that("nflverse_releases() summarises the assets of each release", {
     ignore_attr = TRUE
   )
 })
+
+test_that("nflverse_download() warns that arrow can't read hive rds files", {
+  skip_if_not_installed("piggyback")
+  skip_if_not_installed("gh")
+
+  local_mocked_bindings(
+    nflverse_pb_releases = \(...) data.frame(tag_name = character())
+  )
+
+  expect_snapshot(
+    error = TRUE,
+    nflverse_download(pbp, file_type = "rds", use_hive = TRUE, .token = "")
+  )
+})
+
+test_that("nflverse_hive_paths() partitions each dataset by season", {
+  download_list <- data.table::data.table(
+    file_name = c(
+      "play_by_play_2023.parquet",
+      "play_by_play_2024.parquet",
+      "advstats_week_def_2024.parquet",
+      "advstats_week_pass_2024.parquet",
+      "advstats_week_pass.parquet",
+      "advstats_season_pass.parquet",
+      "ngs_2024_passing.parquet",
+      "ngs_receiving.parquet",
+      "officials.parquet"
+    ),
+    tag = c(
+      "pbp",
+      "pbp",
+      rep("pfr_advstats", 4),
+      rep("nextgen_stats", 2),
+      "officials"
+    )
+  )
+  download_list$path <- file.path("dl", download_list$tag)
+
+  hive <- nflverse_hive_paths(download_list)
+
+  expect_equal(
+    hive$path,
+    c(
+      "dl/pbp/season=2023",
+      "dl/pbp/season=2024",
+      "dl/pfr_advstats/advstats_week_def/season=2024",
+      "dl/pfr_advstats/advstats_week_pass/season=2024",
+      "dl/pfr_advstats/advstats_season_pass",
+      "dl/nextgen_stats/ngs_passing/season=2024",
+      "dl/nextgen_stats/ngs_receiving",
+      "dl/officials"
+    )
+  )
+  expect_equal(hive$file_name, download_list$file_name[-5])
+})
