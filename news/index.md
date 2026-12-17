@@ -42,6 +42,17 @@
   `season_type` is `"REG"` or `"POST"`. Replay officials and video
   operators are included. Added the data dictionary
   `dictionary_officials`.
+- `nflverse_download(use_hive = TRUE)`, the default for parquet and csv,
+  now skips files that combine all seasons of a dataset when the release
+  has its season files, because
+  [`arrow::open_dataset()`](https://arrow.apache.org/docs/r/reference/open_dataset.html)
+  read their rows twice. Use `use_hive = FALSE` to download them.
+  Releases that hold more than one dataset (e.g. `pfr_advstats`) now get
+  a folder per dataset, so that each one can be read with
+  [`arrow::open_dataset()`](https://arrow.apache.org/docs/r/reference/open_dataset.html).
+  Download to a new or empty folder, because files of the old layout
+  stay in place. It also warns that arrow can’t read rds files.
+  ([\#295](https://github.com/nflverse/nflreadr/issues/295))
 - [`nflverse_releases()`](https://nflreadr.nflverse.com/reference/nflverse_releases.md)
   now puts a space where a release description has line breaks instead
   of joining the words around them, and offers to install gh if it is

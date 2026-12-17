@@ -9,7 +9,7 @@ creating subfolders that match the release structure."><meta property="og:image"
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9006</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9007</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -86,13 +86,35 @@ defaults to file type specified in <code>options(nflreadr.prefer)</code> or "rds
 
 
 <dt id="arg-use-hive">use_hive<a class="anchor" aria-label="anchor" href="#arg-use-hive"></a></dt>
-<dd><p>whether to create hive-style partition folders for each season, e.g. <code>"~/pbp/.season=2021/pbp.csv"</code></p></dd>
+<dd><p>whether to create hive-style partition folders for each
+season, e.g. <code>"pbp/season=2021/play_by_play_2021.parquet"</code>, so that a
+dataset can be read with <code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code>. See Details.</p></dd>
 
 
 <dt id="arg--token">.token<a class="anchor" aria-label="anchor" href="#arg--token"></a></dt>
 <dd><p>a GitHub API token, <code>"default"</code> uses <code><a href="https://gh.r-lib.org/reference/gh_token.html" class="external-link">gh::gh_token()</a></code></p></dd>
 
 </dl></div>
+    <div class="section level2">
+    <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
+    <p>With <code>use_hive = TRUE</code>, files of one season go to a <code>season=&lt;season&gt;</code>
+folder. Releases that hold more than one dataset, e.g. <code>pfr_advstats</code>,
+get a folder per dataset, e.g.
+<code>"pfr_advstats/advstats_week_def/season=2021/advstats_week_def_2021.parquet"</code>.
+Each dataset folder can then be read with
+<code>arrow::open_dataset("pfr_advstats/advstats_week_def")</code>, and a release
+with one dataset with <code>arrow::open_dataset("pbp")</code>.</p>
+<p>Files that combine all seasons of a dataset are skipped, because
+<code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code> would read their rows twice. Use <code>use_hive = FALSE</code>
+to download them. Files of datasets without season files are downloaded to
+the release folder or, in a release with more than one dataset, to their
+dataset folder. Releases without season files are not partitioned.</p>
+<p>Downloads don't remove files that are already in <code>folder_path</code>. Use a new
+or empty <code>folder_path</code> if it holds files of another layout, e.g. from an
+older version of nflreadr, or <code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code> reads them too.</p>
+<p><code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code> can't read rds files, so use <code>use_hive = TRUE</code> with
+<code>file_type = "parquet"</code> or <code>"csv"</code>.</p>
+    </div>
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
@@ -106,8 +128,8 @@ defaults to file type specified in <code>options(nflreadr.prefer)</code> or "rds
 <span class="r-in"><span>  <span class="fu"><a href="https://rdrr.io/r/base/list.files.html" class="external-link">list.files</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/tempfile.html" class="external-link">tempdir</a></span><span class="op">(</span><span class="op">)</span>,pattern <span class="op">=</span> <span class="st">".parquet$"</span><span class="op">)</span> <span class="co"># check that files were downloaded!</span></span></span>
 <span class="r-in"><span><span class="op">}</span><span class="op">)</span></span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> ⠙ 25 items, page 1 | 2ms</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Now downloading <span style="color: #0000BB;">2</span> files to <span style="color: #0000BB;">/tmp/RtmptMliAC</span>.</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BB00;">✔</span> Downloaded <span style="color: #0000BB;">2</span> files to <span style="color: #0000BB;">/tmp/RtmptMliAC</span>.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Now downloading <span style="color: #0000BB;">2</span> files to <span style="color: #0000BB;">/tmp/Rtmpk76iT8</span>.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BB00;">✔</span> Downloaded <span style="color: #0000BB;">2</span> files to <span style="color: #0000BB;">/tmp/Rtmpk76iT8</span>.</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> character(0)</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
