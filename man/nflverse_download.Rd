@@ -23,13 +23,37 @@ defaults to path specified in \code{options(nflreadr.download_path)} or "." (the
 \item{file_type}{one of \code{c("rds","parquet", "csv")} -
 defaults to file type specified in \code{options(nflreadr.prefer)} or "rds"}
 
-\item{use_hive}{whether to create hive-style partition folders for each season, e.g. \code{"~/pbp/.season=2021/pbp.csv"}}
+\item{use_hive}{whether to create hive-style partition folders for each
+season, e.g. \code{"pbp/season=2021/play_by_play_2021.parquet"}, so that a
+dataset can be read with \code{arrow::open_dataset()}. See Details.}
 
 \item{.token}{a GitHub API token, \code{"default"} uses \code{gh::gh_token()}}
 }
 \description{
 This function downloads or updates data from the nflverse-data repository releases,
 creating subfolders that match the release structure.
+}
+\details{
+With \code{use_hive = TRUE}, files of one season go to a \verb{season=<season>}
+folder. Releases that hold more than one dataset, e.g. \code{pfr_advstats},
+get a folder per dataset, e.g.
+\code{"pfr_advstats/advstats_week_def/season=2021/advstats_week_def_2021.parquet"}.
+Each dataset folder can then be read with
+\code{arrow::open_dataset("pfr_advstats/advstats_week_def")}, and a release
+with one dataset with \code{arrow::open_dataset("pbp")}.
+
+Files that combine all seasons of a dataset are skipped, because
+\code{arrow::open_dataset()} would read their rows twice. Use \code{use_hive = FALSE}
+to download them. Files of datasets without season files are downloaded to
+the release folder or, in a release with more than one dataset, to their
+dataset folder. Releases without season files are not partitioned.
+
+Downloads don't remove files that are already in \code{folder_path}. Use a new
+or empty \code{folder_path} if it holds files of another layout, e.g. from an
+older version of nflreadr, or \code{arrow::open_dataset()} reads them too.
+
+\code{arrow::open_dataset()} can't read rds files, so use \code{use_hive = TRUE} with
+\code{file_type = "parquet"} or \code{"csv"}.
 }
 \examples{
 \dontshow{.for_cran()}
