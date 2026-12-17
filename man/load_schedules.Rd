@@ -4,10 +4,16 @@
 \alias{load_schedules}
 \title{Load Game/Schedule Data}
 \usage{
-load_schedules(seasons = TRUE)
+load_schedules(
+  seasons = TRUE,
+  file_type = getOption("nflreadr.prefer", default = "rds")
+)
 }
 \arguments{
 \item{seasons}{a numeric vector of seasons to return, default \code{TRUE} returns all available data.}
+
+\item{file_type}{One of \code{c("rds", "csv", "parquet")}. Can also be set
+globally with \code{options(nflreadr.prefer)}}
 }
 \value{
 A tibble of game information for past and/or future games.

@@ -8,7 +8,11 @@ test_that("load_ngs", {
     stat_type = "receiving",
     file_type = "parquet"
   )
-  ngs_rushing <- load_nextgen_stats(seasons = 2020, stat_type = "rushing")
+  ngs_rushing <- load_nextgen_stats(
+    seasons = 2020,
+    stat_type = "rushing",
+    file_type = "csv"
+  )
 
   expect_s3_class(ngs_passing, "nflverse_data")
   expect_s3_class(ngs_receiving, "nflverse_data")

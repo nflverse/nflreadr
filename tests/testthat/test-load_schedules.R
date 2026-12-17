@@ -25,4 +25,8 @@ test_that("load_schedules", {
   expect_s3_class(schedules, "nflverse_data")
 
   expect_lte(nrow(sched_2020), 269)
+
+  sched_parquet <- load_schedules(2020, file_type = "parquet")
+  expect_identical(nrow(sched_parquet), nrow(sched_2020))
+  expect_snapshot(load_schedules(2020, file_type = "qs"), error = TRUE)
 })
