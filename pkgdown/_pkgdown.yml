@@ -87,7 +87,7 @@ navbar:
   type: dark
   structure:
     left:  [home, reference, articles, news]
-    right: [discord, github, more]
+    right: [discord, github, nflverse]
   components:
     discord:
       icon: "fab fa-discord fa-lg"
@@ -98,30 +98,9 @@ navbar:
     articles:
       text: "Articles & Dictionaries"
       href: articles/index.html
-    more:
-      text: "Packages & More"
-      menu:
-        - text: "nflverse Packages"
-        - text: nflfastR
-          href: https://www.nflfastr.com
-        - text: nflplotR
-          href: https://nflplotr.nflverse.com
-        - text: nflseedR
-          href: https://nflseedr.com
-        - text: nfl4th
-          href: https://www.nfl4th.com
-        - text: nflreadpy
-          href: https://nflreadpy.nflverse.com
-        - text: "Open Source Football"
-          href: https://www.opensourcefootball.com
-        - text: "nflverse Data"
-        - text: nflverse GitHub
-          href: https://github.com/nflverse
-        - text: espnscrapeR Package
-          href: https://jthomasmock.github.io/espnscrapeR/
-        - text: ffverse
-        - text: "ffverse.com"
-          href: https://www.ffverse.com
+    nflverse:
+      text: "nflverse"
+      href: https://nflverse.com
 
 articles:
   - title: Dictionaries
