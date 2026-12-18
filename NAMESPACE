@@ -57,4 +57,7 @@ export(stat_mode)
 exportClasses(nflverse_data)
 exportClasses(nflverse_sitrep)
 if (getRversion() < "4.4.0") importFrom(rlang, "%||%")
-importFrom(data.table,`:=`)
+importFrom(data.table,
+  ":=",
+  .I
+)

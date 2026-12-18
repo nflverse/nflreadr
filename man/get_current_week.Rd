@@ -38,7 +38,7 @@ week, e.g. after MNF is completed. Tan and Ben argued for a while about this.
 
 }
 \seealso{
-Other Date utils: 
-\code{\link{most_recent_season}()}
+Other Date utils:
+\code{\link[=most_recent_season]{most_recent_season()}}
 }
 \concept{Date utils}

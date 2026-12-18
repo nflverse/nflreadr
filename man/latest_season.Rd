@@ -32,7 +32,7 @@ to happen in future seasons as well and decided to flip the switch on
 Wednesday going forward.
 }
 \seealso{
-Other Date utils: 
-\code{\link{get_current_week}()}
+Other Date utils:
+\code{\link[=get_current_week]{get_current_week()}}
 }
 \concept{Date utils}
