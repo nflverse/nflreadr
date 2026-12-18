@@ -43,7 +43,7 @@ try({ # prevents cran errors
  load_from_url(urls, nflverse = TRUE, nflverse_type = "rosters for 2020 & 2021")
 })
 #> ── nflverse rosters for 2020 & 2021 ────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-17 16:47:27 UTC
+#> ℹ Data updated: 2026-12-18 16:13:28 UTC
 #> # A tibble: 6,029 × 36
 #>    season team  position depth_chart_position jersey_number status full_name    
 #>     <int> <chr> <chr>    <chr>                        <int> <chr>  <chr>        

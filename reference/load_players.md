@@ -74,7 +74,7 @@ try({ # prevents cran errors
   load_players()
 })
 #> ── nflverse nflverse Players Data ──────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-17 15:33:31 UTC
+#> ℹ Data updated: 2026-12-18 08:05:29 UTC
 #> # A tibble: 26,513 × 39
 #>    gsis_id    display_name     common_first_name first_name last_name short_name
 #>  * <chr>      <chr>            <chr>             <chr>      <chr>     <chr>     

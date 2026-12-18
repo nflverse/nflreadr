@@ -40,7 +40,7 @@ try({ # prevents cran errors
   load_contracts()
 })
 #> ── nflverse Historical Contract Data from OverTheCap.com ───────────────────────
-#> ℹ Data updated: 2026-12-17 07:01:31 UTC
+#> ℹ Data updated: 2026-12-18 07:01:40 UTC
 #> # A tibble: 54,298 × 26
 #>    player      position team  is_active year_signed years value   apy guaranteed
 #>    <chr>       <chr>    <chr> <lgl>           <int> <int> <dbl> <dbl>      <dbl>
