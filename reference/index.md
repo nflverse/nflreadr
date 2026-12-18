@@ -62,7 +62,8 @@
 
 ## Data Dictionaries
 
-You can also access the web versions from the top of this page!
+The web version is the [nflverse data
+dictionary](https://nflverse.github.io/dictionary/).
 
 - [`dictionary_combine`](https://nflreadr.nflverse.com/reference/dictionary_combine.md)
   : Data Dictionary: Combine

@@ -29,8 +29,8 @@ a tibble of season-level injury report data.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_injuries.html> for a
-web version of the dictionary
+<https://nflverse.github.io/dictionary/#injuries> for a web version of
+the dictionary
 
 [`dictionary_injuries`](https://nflreadr.nflverse.com/reference/dictionary_injuries.md)
 for the data dictionary as bundled within the package

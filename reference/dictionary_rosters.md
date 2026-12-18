@@ -15,6 +15,4 @@ An object of class `data.frame` with 37 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Rosters")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_rosters.html>
+<https://nflverse.github.io/dictionary/#rosters>

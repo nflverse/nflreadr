@@ -45,8 +45,8 @@ Regular season summary is given for `week == 0`.
 
 <https://nextgenstats.nfl.com/stats/rushing> for `stat_type = "rushing"`
 
-<https://nflreadr.nflverse.com/articles/dictionary_nextgen_stats.html>
-for a web version of the data dictionary
+<https://nflverse.github.io/dictionary/#ngs_passing> for a web version
+of the data dictionary
 
 [`dictionary_nextgen_stats`](https://nflreadr.nflverse.com/reference/dictionary_nextgen_stats.md)
 for the data dictionary as bundled within the package

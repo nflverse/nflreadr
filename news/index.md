@@ -2,6 +2,10 @@
 
 ## nflreadr (development version)
 
+- The data dictionaries moved to the [nflverse data
+  dictionary](https://nflverse.github.io/dictionary/). The dictionary
+  vignettes are gone and their old web addresses redirect to it. The
+  `dictionary_*` data frames are still part of the package.
 - Downloads now retry network errors and the HTTP status codes 404, 408,
   429, 500, 502, 503 and 504, with up to three tries by default
   (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404

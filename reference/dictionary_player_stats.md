@@ -15,6 +15,4 @@ An object of class `data.frame` with 114 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Player Stats")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_player_stats.html>
+<https://nflverse.github.io/dictionary/#player_stats_week>

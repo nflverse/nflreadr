@@ -41,10 +41,8 @@ Play-level manual charting data from FTN Data
 
 <https://ftnfantasy.com/stats/sports-data>
 
-`vignette("Data Dictionary - FTN Charting")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_ftn_charting.html>
-for the web data dictionary
+<https://nflverse.github.io/dictionary/#ftn_charting> for the web data
+dictionary
 
 Other ftn_charting:
 [`dictionary_ftn_charting`](https://nflreadr.nflverse.com/reference/dictionary_ftn_charting.md)

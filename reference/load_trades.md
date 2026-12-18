@@ -29,8 +29,8 @@ A tibble of game information for past and/or future games.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_trades.html> for a
-web version of the dictionary
+<https://nflverse.github.io/dictionary/#trades> for a web version of the
+dictionary
 
 [`dictionary_trades`](https://nflreadr.nflverse.com/reference/dictionary_trades.md)
 for the data dictionary as bundled within the package

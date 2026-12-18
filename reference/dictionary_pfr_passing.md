@@ -15,6 +15,4 @@ An object of class `data.frame` with 28 rows and 3 columns.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html>
-
-`vignette("Data Dictionary - PFR Passing")`
+<https://nflverse.github.io/dictionary/#pfr_passing>

@@ -43,11 +43,12 @@ data are fixed in the repo that builds them, not here.
 ### Data dictionaries
 
 The dictionaries are CSV/JSON files in `data-raw/` and are served as
-package data, vignettes and website articles. Read `data-raw/readme.md`
+package data. The web version is
+<https://nflverse.github.io/dictionary/>, built from its own source in
+`nflverse/dictionary`: make changes there too. Read `data-raw/readme.md`
 before changing or adding one: after editing a file, rebuild the package
 data with the matching chunk of `data-raw/build_data_dictionaries.R`,
-and a new dictionary also needs a topic in `R/data.R`, a vignette and an
-entry in `pkgdown/_pkgdown.yml`.
+and a new dictionary also needs a topic in `R/data.R`.
 
 `team_abbr_mapping` and `player_name_mapping` are built by
 `data-raw/build_teamplayer_mappings.R` (player names from

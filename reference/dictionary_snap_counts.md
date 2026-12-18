@@ -15,6 +15,4 @@ An object of class `data.frame` with 16 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Snap Counts")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_snap_counts.html>
+<https://nflverse.github.io/dictionary/#snap_counts>

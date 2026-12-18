@@ -15,6 +15,4 @@ An object of class `data.frame` with 25 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - FF Rankings")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_ff_rankings.html>
+<https://nflverse.github.io/dictionary/#ff_rankings>

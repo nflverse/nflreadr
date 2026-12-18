@@ -23,8 +23,8 @@ Reference.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html> for
-the web data dictionary
+<https://nflverse.github.io/dictionary/#pfr_passing> for the web data
+dictionary
 
 [`dictionary_pfr_passing`](https://nflreadr.nflverse.com/reference/dictionary_pfr_passing.md)
 for the data dictionary as bundled within the package

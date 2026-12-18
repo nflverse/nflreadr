@@ -29,8 +29,8 @@ A tibble of game information for past and/or future games.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_schedules.html> for a
-web version of the data dictionary
+<https://nflverse.github.io/dictionary/#schedules> for a web version of
+the data dictionary
 
 [`dictionary_schedules`](https://nflreadr.nflverse.com/reference/dictionary_schedules.md)
 for the data dictionary as a dataframe

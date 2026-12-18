@@ -15,6 +15,4 @@ An object of class `data.frame` with 45 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Schedules")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_schedules.html>
+<https://nflverse.github.io/dictionary/#schedules>

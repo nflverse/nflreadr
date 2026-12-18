@@ -15,6 +15,4 @@ An object of class `data.frame` with 26 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Participation")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_participation.html>
+<https://nflverse.github.io/dictionary/#participation>

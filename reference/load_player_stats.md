@@ -46,8 +46,8 @@ and season summaries
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_player_stats.html>
-for a web version of the data dictionary
+<https://nflverse.github.io/dictionary/#player_stats_week> for a web
+version of the data dictionary
 
 [`dictionary_player_stats`](https://nflreadr.nflverse.com/reference/dictionary_player_stats.md)
 for the data dictionary

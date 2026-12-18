@@ -15,6 +15,4 @@ An object of class `data.frame` with 50 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Contracts")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_contracts.html>
+<https://nflverse.github.io/dictionary/#contracts>

@@ -34,8 +34,8 @@ a tibble of ESPN QBR data, summarized according to `summary_type`
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_espn_qbr.html> for a
-web version of the dictionary
+<https://nflverse.github.io/dictionary/#espn_qbr> for a web version of
+the dictionary
 
 [`dictionary_espn_qbr`](https://nflreadr.nflverse.com/reference/dictionary_espn_qbr.md)
 for the data dictionary as bundled within the package

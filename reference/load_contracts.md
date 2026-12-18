@@ -23,8 +23,8 @@ A tibble of active and non-active NFL player contracts.
 
 <https://overthecap.com/contract-history> for a web version of the data
 
-<https://nflreadr.nflverse.com/articles/dictionary_contracts.html> for a
-web version of the dictionary
+<https://nflverse.github.io/dictionary/#contracts> for a web version of
+the dictionary
 
 [`dictionary_contracts`](https://nflreadr.nflverse.com/reference/dictionary_contracts.md)
 for the data dictionary as bundled within the package

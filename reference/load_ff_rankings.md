@@ -22,8 +22,8 @@ a dataframe of expert consensus rankings
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_ff_rankings.html> for
-the web data dictionary
+<https://nflverse.github.io/dictionary/#ff_rankings> for the web data
+dictionary
 
 <https://www.fantasypros.com> for the source of data
 
@@ -38,7 +38,7 @@ try({ # prevents cran errors
 load_ff_rankings()
 })
 #> ── nflverse FP expert rankings ─────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-18 21:06:53 UTC
+#> ℹ Data updated: 2026-12-18 21:10:59 UTC
 #> # A tibble: 5,871 × 25
 #>    fp_page   page_type ecr_type player id    pos   team    ecr    sd  best worst
 #>    <chr>     <chr>     <chr>    <chr>  <chr> <chr> <chr> <dbl> <dbl> <dbl> <dbl>

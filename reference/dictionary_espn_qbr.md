@@ -11,10 +11,8 @@ dictionary_espn_qbr
 
 ## Format
 
-An object of class `data.frame` with 23 rows and 3 columns.
+An object of class `data.frame` with 32 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - ESPN QBR")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_espn_qbr.html>
+<https://nflverse.github.io/dictionary/#espn_qbr>

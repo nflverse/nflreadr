@@ -31,8 +31,8 @@ A tibble with one row per game per official.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_officials.html> for a
-web version of the dictionary
+<https://nflverse.github.io/dictionary/#officials> for a web version of
+the dictionary
 
 [`dictionary_officials`](https://nflreadr.nflverse.com/reference/dictionary_officials.md)
 for the data dictionary as bundled within the package

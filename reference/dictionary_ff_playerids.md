@@ -15,6 +15,4 @@ An object of class `data.frame` with 35 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - FF Player IDs")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_ff_playerids.html>
+<https://nflverse.github.io/dictionary/#ff_playerids>

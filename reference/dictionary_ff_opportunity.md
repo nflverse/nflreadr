@@ -15,6 +15,4 @@ An object of class `data.frame` with 218 rows and 4 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Expected Fantasy Points")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_ff_opportunity.html>
+<https://nflverse.github.io/dictionary/#ff_opportunity_weekly>

@@ -29,8 +29,8 @@ A tibble of NFL draft picks provided by Pro Football Reference.
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_draft_picks.html> for
-the web data dictionary
+<https://nflverse.github.io/dictionary/#draft_picks> for the web data
+dictionary
 
 [`dictionary_draft_picks`](https://nflreadr.nflverse.com/reference/dictionary_draft_picks.md)
 for the data dictionary as bundled within the package

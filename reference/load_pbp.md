@@ -32,8 +32,8 @@ The complete nflfastR dataset as returned by
 
 ## See also
 
-<https://nflreadr.nflverse.com/articles/dictionary_pbp.html> for a web
-version of the data dictionary
+<https://nflverse.github.io/dictionary/#pbp> for a web version of the
+data dictionary
 
 [`dictionary_pbp`](https://nflreadr.nflverse.com/reference/dictionary_pbp.md)
 for the data dictionary bundled as a package dataframe

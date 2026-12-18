@@ -15,6 +15,4 @@ An object of class `data.frame` with 8 rows and 3 columns.
 
 ## See also
 
-`vignette("Data Dictionary - Officials")`
-
-<https://nflreadr.nflverse.com/articles/dictionary_officials.html>
+<https://nflverse.github.io/dictionary/#officials>
