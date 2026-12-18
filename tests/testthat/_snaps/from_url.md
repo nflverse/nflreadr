@@ -1,20 +1,26 @@
-# raw_from_url() and parquet_from_url() warn on failure
+# fetch_url() gives up after the last try or a permanent failure
 
     Code
-      raw <- raw_from_url(file_url("missing.rds"))
+      fetch_url("https://example.com/missing.rds")
+    Message
+      ! HTTP error 404 while downloading <https://example.com/missing.rds>.
+      i Trying again in 1.3 second (2/3).
+      ! HTTP error 404 while downloading <https://example.com/missing.rds>.
+      i Trying again in 2.1 seconds (3/3).
     Condition
-      Warning:
-      Failed to retrieve data from <file://<tempdir>/missing.rds>
+      Error:
+      ! HTTP error 404 while downloading <https://example.com/missing.rds>.
+      i Tried 3 times.
+
+# download failures warn or error and are not cached
+
     Code
-      missing <- parquet_from_url(file_url("missing.parquet"))
+      failed <- rds_from_url(url)
     Condition
       Warning:
-      Failed to retrieve data from <file://<tempdir>/missing.parquet>
-    Code
-      broken <- parquet_from_url(file_url("broken.parquet"))
-    Condition
-      Warning:
-      Failed to parse file with `arrow::read_parquet()` from <file://<tempdir>/broken.parquet>
+      HTTP error 503 while downloading <https://example.com/random.rds>.
+      i Tried 1 time.
+      i Set `options(nflreadr.download_failure = "error")` to throw an error instead.
 
 # cache_message() informs only if both options allow it
 

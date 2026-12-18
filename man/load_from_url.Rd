@@ -16,7 +16,7 @@ load_from_url(url, ..., seasons = TRUE, nflverse = FALSE)
 \item{nflverse}{TRUE to add nflverse_data classing and attributes.}
 }
 \value{
-a dataframe, possibly of type \code{nflverse_data}
+a \code{data.table}, of class \code{nflverse_data} if \code{nflverse = TRUE}
 }
 \description{
 Load any rds/csv/csv.gz/parquet file from a remote URL
