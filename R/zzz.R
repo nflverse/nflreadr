@@ -17,42 +17,19 @@
   }
 
   if (memoise_option != "off") {
-    assign(
-      x = "rds_from_url",
-      value = memoise::memoise(
-        rds_from_url,
-        ~ memoise::timeout(86400),
-        cache = cache
-      ),
-      envir = rlang::ns_env("nflreadr")
-    )
-    assign(
-      x = "csv_from_url",
-      value = memoise::memoise(
-        csv_from_url,
-        ~ memoise::timeout(86400),
-        cache = cache
-      ),
-      envir = rlang::ns_env("nflreadr")
-    )
-    assign(
-      x = "raw_from_url",
-      value = memoise::memoise(
-        raw_from_url,
-        ~ memoise::timeout(86400),
-        cache = cache
-      ),
-      envir = rlang::ns_env("nflreadr")
-    )
-    assign(
-      x = "parquet_from_url",
-      value = memoise::memoise(
-        parquet_from_url,
-        ~ memoise::timeout(86400),
-        cache = cache
-      ),
-      envir = rlang::ns_env("nflreadr")
-    )
+    # the exported *_from_url() functions call these. They throw errors on
+    # failures, so failures are not cached.
+    for (f in c("fetch_rds", "fetch_csv", "fetch_raw", "fetch_parquet")) {
+      assign(
+        x = f,
+        value = memoise::memoise(
+          get(f, envir = rlang::ns_env("nflreadr")),
+          ~ memoise::timeout(86400),
+          cache = cache
+        ),
+        envir = rlang::ns_env("nflreadr")
+      )
+    }
   }
 
   if (

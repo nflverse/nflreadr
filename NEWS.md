@@ -1,5 +1,6 @@
 # nflreadr (development version)
 
+- Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and `options(nflreadr.download_failure = "error")` turns its warning and empty `data.table` into an error of class `nflreadr_download_error` or `nflreadr_read_error`. This affects `load_from_url()`, all loaders, `rds_from_url()`, `csv_from_url()`, `parquet_from_url()` and `raw_from_url()`. (#332)
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)
@@ -11,6 +12,7 @@
 - `load_trades()` now downloads from the `trades` release of nflverse-data instead of the nfldata repository, and respects `file_type` and `options(nflreadr.prefer)`. It always downloaded the rds file.
 - `nflverse_download(use_hive = TRUE)`, the default for parquet and csv, now skips files that combine all seasons of a dataset when the release has its season files, because `arrow::open_dataset()` read their rows twice. Use `use_hive = FALSE` to download them. Releases that hold more than one dataset (e.g. `pfr_advstats`) now get a folder per dataset, so that each one can be read with `arrow::open_dataset()`. Download to a new or empty folder, because files of the old layout stay in place. It also warns that arrow can't read rds files. (#295)
 - `nflverse_releases()` now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.
+- `clear_cache()` now also clears the cache of `parquet_from_url()`.
 - `nflverse_sitrep()` and `ffverse_sitrep()` no longer print empty brackets after packages that aren't installed.
 - `parquet_from_url()` no longer shows `arrow::read_parquet()()` with doubled brackets in its warning about a file it can't parse.
 

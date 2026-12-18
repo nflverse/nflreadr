@@ -52,11 +52,29 @@ csv_from_url(...)
   }}
 }
 \value{
-a dataframe as created by \code{\link[data.table:fread]{data.table::fread()}}
+a \code{data.table} as created by \code{\link[data.table:fread]{data.table::fread()}} (a data.frame
+with \code{data.table = FALSE})
 }
 \description{
 This is a thin wrapper on data.table::fread, but memoised & cached for twenty four hours.
 }
+\section{Retries and failures}{
+
+A download that fails with a network error or one of the HTTP status codes
+404, 408, 429, 500, 502, 503 or 504 is tried again, up to three tries in
+total, after an exponential backoff (or the time the server asks for in a
+\code{Retry-After} header). GitHub sometimes answers 404 for a release asset for
+a moment, e.g. while it is replaced. Change the number of tries with
+\code{options(nflreadr.retry_max_tries)}, \code{1} turns retries off.
+
+If the download still fails, or the file can't be read, the functions warn
+and return an empty \code{data.table} (\code{raw_from_url()} returns the response or
+the error). Set \code{options(nflreadr.download_failure = "error")} to throw an
+error of class \code{nflreadr_download_error} (failed download) or
+\code{nflreadr_read_error} (unreadable file) instead, e.g. in scheduled jobs.
+\code{csv_from_url()} always throws the error. Failures are not cached.
+}
+
 \examples{
 \dontshow{.for_cran()}
 \donttest{

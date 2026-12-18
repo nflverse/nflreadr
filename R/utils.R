@@ -10,6 +10,10 @@ is_installed <- function(pkg) requireNamespace(pkg, quietly = TRUE)
 #' @importFrom data.table `:=`
 NULL
 
+# base R has %||% since 4.4.0
+#' @rawNamespace if (getRversion() < "4.4.0") importFrom(rlang, "%||%")
+NULL
+
 `%c%` <- function(x, y) {
   data.table::fifelse(!is.na(x), x, y)
 }

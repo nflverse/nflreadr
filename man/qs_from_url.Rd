@@ -10,7 +10,7 @@ qs_from_url(url)
 \item{url}{a character url}
 }
 \value{
-a dataframe
+Nothing, it always throws an error.
 }
 \description{
 \ifelse{html}{\href{https://lifecycle.r-lib.org/articles/stages.html#deprecated}{\figure{lifecycle-deprecated.svg}{options: alt='[Deprecated]'}}}{\strong{[Deprecated]}}
