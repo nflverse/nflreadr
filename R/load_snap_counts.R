@@ -17,7 +17,7 @@
 #'
 #' @return A tibble of game-level snap counts provided by Pro Football Reference.
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_snap_counts.html> for the web data dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#snap_counts> for the web data dictionary
 #' @seealso [`dictionary_snap_counts`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-pfr>
 #'

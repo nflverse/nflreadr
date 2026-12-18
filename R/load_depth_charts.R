@@ -14,7 +14,7 @@
 #' })
 #' }
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_depth_charts.html> for a web version of the dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#depth_charts> for a web version of the dictionary
 #' @seealso [`dictionary_depth_charts`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

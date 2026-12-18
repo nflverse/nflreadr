@@ -24,7 +24,7 @@ load_ff_rankings()
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_ff_rankings.html} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#ff_rankings} for the web data dictionary
 
 \url{https://www.fantasypros.com} for the source of data
 

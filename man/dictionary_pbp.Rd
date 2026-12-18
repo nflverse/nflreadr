@@ -14,8 +14,6 @@ dictionary_pbp
 A dataframe containing the data dictionary for \code{\link[=load_pbp]{load_pbp()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - PBP")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_pbp.html}
+\url{https://nflverse.github.io/dictionary/#pbp}
 }
 \keyword{datasets}

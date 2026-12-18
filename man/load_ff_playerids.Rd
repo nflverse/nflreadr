@@ -22,7 +22,7 @@ load_ff_playerids()
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_ff_playerids.html} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#ff_playerids} for the web data dictionary
 
 Issues with this data should be filed here: \url{https://github.com/dynastyprocess/data}
 }

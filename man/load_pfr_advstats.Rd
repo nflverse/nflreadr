@@ -38,7 +38,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#pfr_passing} for the web data dictionary
 
 \url{https://www.pro-football-reference.com/years/2021/passing_advanced.htm}
 

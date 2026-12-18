@@ -14,8 +14,6 @@ dictionary_depth_charts
 A dataframe containing the data dictionary for \code{\link[=load_depth_charts]{load_depth_charts()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Depth Charts")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_depth_charts.html}
+\url{https://nflverse.github.io/dictionary/#depth_charts}
 }
 \keyword{datasets}

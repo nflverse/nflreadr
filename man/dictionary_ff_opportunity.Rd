@@ -14,8 +14,6 @@ dictionary_ff_opportunity
 A dataframe containing the data dictionary for \code{\link[=load_ff_opportunity]{load_ff_opportunity()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Expected Fantasy Points")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_ff_opportunity.html}
+\url{https://nflverse.github.io/dictionary/#ff_opportunity_weekly}
 }
 \keyword{datasets}

@@ -8,7 +8,7 @@
 #'
 #' @return A tibble of game information for past and/or future games.
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_trades.html> for a web version of the dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#trades> for a web version of the dictionary
 #' @seealso [`dictionary_trades`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nfldata>
 #'

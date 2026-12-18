@@ -2,72 +2,63 @@
 #'
 #' A dataframe containing the data dictionary for [`load_pbp()`]
 #'
-#' @seealso `vignette("Data Dictionary - PBP")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_pbp.html>
+#' @seealso <https://nflverse.github.io/dictionary/#pbp>
 "dictionary_pbp"
 
 #' Data Dictionary: Player Stats
 #'
 #' A dataframe containing the data dictionary for [`load_player_stats()`]
 #'
-#' @seealso `vignette("Data Dictionary - Player Stats")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_player_stats.html>
+#' @seealso <https://nflverse.github.io/dictionary/#player_stats_week>
 "dictionary_player_stats"
 
 #' Data Dictionary: Team Stats
 #'
 #' A dataframe containing the data dictionary for [`load_team_stats()`]
 #'
-#' @seealso `vignette("Data Dictionary - Team Stats")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_team_stats.html>
+#' @seealso <https://nflverse.github.io/dictionary/#team_stats_week>
 "dictionary_team_stats"
 
 #' Data Dictionary: Fantasy Player IDs
 #'
 #' A dataframe containing the data dictionary for [`load_ff_playerids()`]
 #'
-#' @seealso `vignette("Data Dictionary - FF Player IDs")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_ff_playerids.html>
+#' @seealso <https://nflverse.github.io/dictionary/#ff_playerids>
 "dictionary_ff_playerids"
 
 #' Data Dictionary: Fantasy Football Rankings
 #'
 #' A dataframe containing the data dictionary for [`load_ff_rankings()`]
 #'
-#' @seealso `vignette("Data Dictionary - FF Rankings")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_ff_rankings.html>
+#' @seealso <https://nflverse.github.io/dictionary/#ff_rankings>
 "dictionary_ff_rankings"
 
 #' Data Dictionary: Expected Fantasy Points
 #'
 #' A dataframe containing the data dictionary for [`load_ff_opportunity()`]
 #'
-#' @seealso `vignette("Data Dictionary - Expected Fantasy Points")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_ff_opportunity.html>
+#' @seealso <https://nflverse.github.io/dictionary/#ff_opportunity_weekly>
 "dictionary_ff_opportunity"
 
 #' Data Dictionary: Rosters
 #'
 #' A dataframe containing the data dictionary for [`load_rosters()`]
 #'
-#' @seealso `vignette("Data Dictionary - Rosters")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_rosters.html>
+#' @seealso <https://nflverse.github.io/dictionary/#rosters>
 "dictionary_rosters"
 
 #' Data Dictionary: Schedules
 #'
 #' A dataframe containing the data dictionary for [`load_schedules()`]
 #'
-#' @seealso `vignette("Data Dictionary - Schedules")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_schedules.html>
+#' @seealso <https://nflverse.github.io/dictionary/#schedules>
 "dictionary_schedules"
 
 #' Data Dictionary: Next Gen Stats
 #'
 #' A dataframe containing the data dictionary for [`load_nextgen_stats()`]
 #'
-#' @seealso `vignette("Data Dictionary - Next Gen Stats")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_nextgen_stats.html>
+#' @seealso <https://nflverse.github.io/dictionary/#ngs_passing>
 #'
 "dictionary_nextgen_stats"
 
@@ -75,88 +66,77 @@
 #'
 #' A dataframe containing the data dictionary for [`load_pfr_passing()`]
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html>
-#' @seealso `vignette("Data Dictionary - PFR Passing")`
+#' @seealso <https://nflverse.github.io/dictionary/#pfr_passing>
 "dictionary_pfr_passing"
 
 #' Data Dictionary: Draft Picks
 #'
 #' A dataframe containing the data dictionary for [`load_draft_picks()`]
 #'
-#' @seealso `vignette("Data Dictionary - Draft Picks")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_draft_picks.html>
+#' @seealso <https://nflverse.github.io/dictionary/#draft_picks>
 "dictionary_draft_picks"
 
 #' Data Dictionary: Snap Counts
 #'
 #' A dataframe containing the data dictionary for [`load_snap_counts()`]
 #'
-#' @seealso `vignette("Data Dictionary - Snap Counts")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_snap_counts.html>
+#' @seealso <https://nflverse.github.io/dictionary/#snap_counts>
 "dictionary_snap_counts"
 
 #' Data Dictionary: ESPN QBR
 #'
 #' A dataframe containing the data dictionary for [`load_espn_qbr()`]
 #'
-#' @seealso `vignette("Data Dictionary - ESPN QBR")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_espn_qbr.html>
+#' @seealso <https://nflverse.github.io/dictionary/#espn_qbr>
 "dictionary_espn_qbr"
 
 #' Data Dictionary: Combine
 #'
 #' A dataframe containing the data dictionary for [`load_combine()`]
 #'
-#' @seealso `vignette("Data Dictionary - Combine")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_combine.html>
+#' @seealso <https://nflverse.github.io/dictionary/#combine>
 "dictionary_combine"
 
 #' Data Dictionary: Injuries
 #'
 #' A dataframe containing the data dictionary for [`load_injuries()`]
 #'
-#' @seealso `vignette("Data Dictionary - Injuries")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_injuries.html>
+#' @seealso <https://nflverse.github.io/dictionary/#injuries>
 "dictionary_injuries"
 
 #' Data Dictionary: Depth Charts
 #'
 #' A dataframe containing the data dictionary for [`load_depth_charts()`]
 #'
-#' @seealso `vignette("Data Dictionary - Depth Charts")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_depth_charts.html>
+#' @seealso <https://nflverse.github.io/dictionary/#depth_charts>
 "dictionary_depth_charts"
 
 #' Data Dictionary: Trades
 #'
 #' A dataframe containing the data dictionary for [`load_trades()`]
 #'
-#' @seealso `vignette("Data Dictionary - Trades")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_trades.html>
+#' @seealso <https://nflverse.github.io/dictionary/#trades>
 "dictionary_trades"
 
 #' Data Dictionary: Officials
 #'
 #' A dataframe containing the data dictionary for [`load_officials()`]
 #'
-#' @seealso `vignette("Data Dictionary - Officials")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_officials.html>
+#' @seealso <https://nflverse.github.io/dictionary/#officials>
 "dictionary_officials"
 
 #' Data Dictionary: Contracts
 #'
 #' A dataframe containing the data dictionary for [`load_contracts()`]
 #'
-#' @seealso `vignette("Data Dictionary - Contracts")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_contracts.html>
+#' @seealso <https://nflverse.github.io/dictionary/#contracts>
 "dictionary_contracts"
 
 #' Data Dictionary: Participation
 #'
 #' A dataframe containing the data dictionary for [`load_participation()`]
 #'
-#' @seealso `vignette("Data Dictionary - Participation")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_participation.html>
+#' @seealso <https://nflverse.github.io/dictionary/#participation>
 "dictionary_participation"
 
 #' Alternate player name mappings
@@ -224,12 +204,13 @@
 #' dictionary_roster_status
 #'
 #' A dictionary translating the shorthand roster status to more verbose explanations of what each status indicates.
+#'
+#' @seealso <https://nflverse.github.io/dictionary/#rosters.status>
 "dictionary_roster_status"
 
 #' Data Dictionary: Players
 #'
 #' A dataframe containing the data dictionary for [`load_players()`]
 #'
-#' @seealso `vignette("Data Dictionary - Players")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_players.html>
+#' @seealso <https://nflverse.github.io/dictionary/#players>
 "dictionary_players"

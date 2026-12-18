@@ -40,9 +40,7 @@ Creative Commons license and attribution must be made to \strong{FTN Data via nf
 \seealso{
 \url{https://ftnfantasy.com/stats/sports-data}
 
-\code{vignette("Data Dictionary - FTN Charting")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_ftn_charting.html} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#ftn_charting} for the web data dictionary
 
 Other ftn_charting: 
 \code{\link{dictionary_ftn_charting}}

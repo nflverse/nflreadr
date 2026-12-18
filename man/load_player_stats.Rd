@@ -44,7 +44,7 @@ try({
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_player_stats.html}
+\url{https://nflverse.github.io/dictionary/#player_stats_week}
 for a web version of the data dictionary
 
 \code{\link{dictionary_player_stats}} for the data dictionary

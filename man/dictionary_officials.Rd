@@ -14,8 +14,6 @@ dictionary_officials
 A dataframe containing the data dictionary for \code{\link[=load_officials]{load_officials()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Officials")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_officials.html}
+\url{https://nflverse.github.io/dictionary/#officials}
 }
 \keyword{datasets}

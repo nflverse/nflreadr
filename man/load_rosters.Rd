@@ -33,7 +33,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_rosters.html} for a web version of the data dictionary
+\url{https://nflverse.github.io/dictionary/#rosters} for a web version of the data dictionary
 
 \code{\link{dictionary_rosters}} for the data dictionary as a dataframe
 

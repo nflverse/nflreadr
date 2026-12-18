@@ -1,5 +1,6 @@
 # nflreadr (development version)
 
+- The data dictionaries moved to the [nflverse data dictionary](https://nflverse.github.io/dictionary/). The dictionary vignettes are gone and their old web addresses redirect to it. The `dictionary_*` data frames are still part of the package.
 - Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and `options(nflreadr.download_failure = "error")` turns its warning and empty `data.table` into an error of class `nflreadr_download_error` or `nflreadr_read_error`. This affects `load_from_url()`, all loaders, `rds_from_url()`, `csv_from_url()`, `parquet_from_url()` and `raw_from_url()`. (#332)
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.

@@ -32,7 +32,7 @@ starting with the 2012 season.
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_snap_counts.html} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#snap_counts} for the web data dictionary
 
 \code{\link{dictionary_snap_counts}} for the data dictionary as bundled within the package
 
