@@ -36,7 +36,8 @@ reference:
   - "load_ff_opportunity"
   - starts_with("load_ff_")
 - title: Data Dictionaries
-  desc: You can also access the web versions from the top of this page!
+  desc: >
+    The web version is the [nflverse data dictionary](https://nflverse.github.io/dictionary/).
   contents:
   - starts_with("dictionary_")
 - title: Loading raw data
@@ -86,7 +87,7 @@ navbar:
   bg: dark
   type: dark
   structure:
-    left:  [home, reference, articles, news]
+    left:  [home, reference, dictionary, articles, news]
     right: [discord, github, nflverse]
   components:
     discord:
@@ -95,17 +96,18 @@ navbar:
     reference:
       text: "Functions"
       href: reference/index.html
+    dictionary:
+      text: "Dictionary"
+      href: https://nflverse.github.io/dictionary/
     articles:
-      text: "Articles & Dictionaries"
+      text: "Articles"
       href: articles/index.html
     nflverse:
       text: "nflverse"
       href: https://nflverse.com
 
 articles:
-  - title: Dictionaries
-    contents: starts_with("dictionary")
-  - title: Other
+  - title: Articles
     contents:
       - "articles/nflverse_data_schedule"
       - "exporting_nflreadr"

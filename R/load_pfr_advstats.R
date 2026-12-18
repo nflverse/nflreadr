@@ -13,7 +13,7 @@
 #'
 #' @return A tibble of season-level player statistics provided by Pro Football Reference.
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html> for the web data dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#pfr_passing> for the web data dictionary
 #' @seealso [`dictionary_pfr_passing`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-pfr>
 #'
@@ -53,7 +53,7 @@ load_pfr_passing <- function(seasons = TRUE) {
 #'
 #' @return A tibble of player statistics provided by Pro Football Reference that supplements data in nflverse
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_pfr_passing.html> for the web data dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#pfr_passing> for the web data dictionary
 #' @seealso <https://www.pro-football-reference.com/years/2021/passing_advanced.htm>
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

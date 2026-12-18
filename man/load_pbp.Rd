@@ -31,7 +31,7 @@ try({ # prevents cran errors
 }
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_pbp.html} for a web version of the data dictionary
+\url{https://nflverse.github.io/dictionary/#pbp} for a web version of the data dictionary
 
 \code{\link{dictionary_pbp}} for the data dictionary bundled as a package dataframe
 

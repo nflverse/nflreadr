@@ -14,8 +14,6 @@ dictionary_nextgen_stats
 A dataframe containing the data dictionary for \code{\link[=load_nextgen_stats]{load_nextgen_stats()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Next Gen Stats")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_nextgen_stats.html}
+\url{https://nflverse.github.io/dictionary/#ngs_passing}
 }
 \keyword{datasets}

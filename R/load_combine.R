@@ -16,7 +16,7 @@
 #' @return A tibble of NFL combine data provided by Pro Football Reference.
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_combine.html> for a web version of the dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#combine> for a web version of the dictionary
 #' @seealso [`dictionary_combine`] for the data dictionary as bundled within the package
 #'
 #' @export

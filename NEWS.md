@@ -1,5 +1,6 @@
 # nflreadr (development version)
 
+- The data dictionaries moved to the [nflverse data dictionary](https://nflverse.github.io/dictionary/). The dictionary vignettes are gone and their old web addresses redirect to it. The `dictionary_*` data frames are still part of the package.
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)

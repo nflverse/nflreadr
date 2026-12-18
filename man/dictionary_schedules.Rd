@@ -14,8 +14,6 @@ dictionary_schedules
 A dataframe containing the data dictionary for \code{\link[=load_schedules]{load_schedules()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Schedules")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_schedules.html}
+\url{https://nflverse.github.io/dictionary/#schedules}
 }
 \keyword{datasets}

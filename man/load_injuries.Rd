@@ -31,7 +31,7 @@ try({# prevents cran errors
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_injuries.html} for a web version of the dictionary
+\url{https://nflverse.github.io/dictionary/#injuries} for a web version of the dictionary
 
 \code{\link{dictionary_injuries}} for the data dictionary as bundled within the package
 

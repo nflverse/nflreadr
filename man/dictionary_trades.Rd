@@ -14,8 +14,6 @@ dictionary_trades
 A dataframe containing the data dictionary for \code{\link[=load_trades]{load_trades()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Trades")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_trades.html}
+\url{https://nflverse.github.io/dictionary/#trades}
 }
 \keyword{datasets}

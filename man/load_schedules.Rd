@@ -31,7 +31,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflreadr.nflverse.com/articles/dictionary_schedules.html} for a web version of the data dictionary
+\url{https://nflverse.github.io/dictionary/#schedules} for a web version of the data dictionary
 
 \code{\link{dictionary_schedules}} for the data dictionary as a dataframe
 

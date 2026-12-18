@@ -14,8 +14,6 @@ dictionary_contracts
 A dataframe containing the data dictionary for \code{\link[=load_contracts]{load_contracts()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Contracts")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_contracts.html}
+\url{https://nflverse.github.io/dictionary/#contracts}
 }
 \keyword{datasets}

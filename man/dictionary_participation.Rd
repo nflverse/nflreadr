@@ -14,8 +14,6 @@ dictionary_participation
 A dataframe containing the data dictionary for \code{\link[=load_participation]{load_participation()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Participation")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_participation.html}
+\url{https://nflverse.github.io/dictionary/#participation}
 }
 \keyword{datasets}

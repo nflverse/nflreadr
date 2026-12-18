@@ -16,7 +16,7 @@
 #'
 #' @return A tibble with one row per game per official.
 #'
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_officials.html> for a web version of the dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#officials> for a web version of the dictionary
 #' @seealso [`dictionary_officials`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflreadr> and it will be triaged appropriately.
 #'

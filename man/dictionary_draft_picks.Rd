@@ -14,8 +14,6 @@ dictionary_draft_picks
 A dataframe containing the data dictionary for \code{\link[=load_draft_picks]{load_draft_picks()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Draft Picks")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_draft_picks.html}
+\url{https://nflverse.github.io/dictionary/#draft_picks}
 }
 \keyword{datasets}

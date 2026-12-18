@@ -24,8 +24,7 @@
 #' @return Play-level manual charting data from FTN Data
 #'
 #' @seealso <https://ftnfantasy.com/stats/sports-data>
-#' @seealso `vignette("Data Dictionary - FTN Charting")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_ftn_charting.html> for the web data dictionary
+#' @seealso <https://nflverse.github.io/dictionary/#ftn_charting> for the web data dictionary
 #' @family ftn_charting
 #'
 #' @export
@@ -62,6 +61,5 @@ load_ftn_charting <- function(
 #' A dataframe containing the data dictionary for [`load_ftn_charting()`]
 #'
 #' @family ftn_charting
-#' @seealso `vignette("Data Dictionary - FTN Charting")`
-#' @seealso <https://nflreadr.nflverse.com/articles/dictionary_ftn_charting.html>
+#' @seealso <https://nflverse.github.io/dictionary/#ftn_charting>
 "dictionary_ftn_charting"

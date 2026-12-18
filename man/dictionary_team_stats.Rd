@@ -14,8 +14,6 @@ dictionary_team_stats
 A dataframe containing the data dictionary for \code{\link[=load_team_stats]{load_team_stats()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - Team Stats")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_team_stats.html}
+\url{https://nflverse.github.io/dictionary/#team_stats_week}
 }
 \keyword{datasets}

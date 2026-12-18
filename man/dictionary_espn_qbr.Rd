@@ -5,7 +5,7 @@
 \alias{dictionary_espn_qbr}
 \title{Data Dictionary: ESPN QBR}
 \format{
-An object of class \code{data.frame} with 23 rows and 3 columns.
+An object of class \code{data.frame} with 32 rows and 3 columns.
 }
 \usage{
 dictionary_espn_qbr
@@ -14,8 +14,6 @@ dictionary_espn_qbr
 A dataframe containing the data dictionary for \code{\link[=load_espn_qbr]{load_espn_qbr()}}
 }
 \seealso{
-\code{vignette("Data Dictionary - ESPN QBR")}
-
-\url{https://nflreadr.nflverse.com/articles/dictionary_espn_qbr.html}
+\url{https://nflverse.github.io/dictionary/#espn_qbr}
 }
 \keyword{datasets}
