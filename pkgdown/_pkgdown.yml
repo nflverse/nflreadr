@@ -114,6 +114,10 @@ template:
   bootstrap: 5
   params:
     bootswatch: zephyr
+  bslib:
+    base_font: {google: {family: "IBM Plex Sans", wght: [400, 700]}}
+    heading_font: {google: {family: "Bai Jamjuree", wght: [400, 700]}}
+    code_font: {google: {family: "IBM Plex Mono", wght: [400, 700]}}
 #    docsearch:
 #      api_key: 7abddd2aa591d955b365235f35d75a38
 #      index_name: dynastyprocess
