@@ -42,7 +42,7 @@ Creative Commons license and attribution must be made to \strong{FTN Data via nf
 
 \url{https://nflverse.github.io/dictionary/#ftn_charting} for the web data dictionary
 
-Other ftn_charting: 
+Other ftn_charting:
 \code{\link{dictionary_ftn_charting}}
 }
 \author{

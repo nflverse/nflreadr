@@ -7,7 +7,7 @@ is_installed <- function(pkg) requireNamespace(pkg, quietly = TRUE)
 #' @keywords internal
 "_PACKAGE"
 
-#' @importFrom data.table `:=`
+#' @importFrom data.table `:=` .I
 NULL
 
 # base R has %||% since 4.4.0

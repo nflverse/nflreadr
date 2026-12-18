@@ -6,6 +6,8 @@
 \alias{nflreadr-package}
 \title{nflreadr: Download 'nflverse' Data}
 \description{
+\if{html}{\figure{logo.svg}{options: style='float: right' alt='logo' width='120'}}
+
 A minimal package for downloading data from 'GitHub' repositories of the 'nflverse' project.
 }
 \seealso{
@@ -22,6 +24,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Tan Ho \email{tan@tanho.ca} (\href{https://orcid.org/0000-0001-8388-5155}{ORCID}) [copyright holder]
   \item Sebastian Carl \email{mrcaseb@gmail.com}
 }
 

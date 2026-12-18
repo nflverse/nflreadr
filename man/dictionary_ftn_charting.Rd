@@ -16,8 +16,8 @@ A dataframe containing the data dictionary for \code{\link[=load_ftn_charting]{l
 \seealso{
 \url{https://nflverse.github.io/dictionary/#ftn_charting}
 
-Other ftn_charting: 
-\code{\link{load_ftn_charting}()}
+Other ftn_charting:
+\code{\link[=load_ftn_charting]{load_ftn_charting()}}
 }
 \concept{ftn_charting}
 \keyword{datasets}
