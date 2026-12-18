@@ -31,7 +31,7 @@ load_from_url(url, ..., seasons = TRUE, nflverse = FALSE)
 
 ## Value
 
-a dataframe, possibly of type `nflverse_data`
+a `data.table`, of class `nflverse_data` if `nflverse = TRUE`
 
 ## Examples
 
@@ -43,7 +43,7 @@ try({ # prevents cran errors
  load_from_url(urls, nflverse = TRUE, nflverse_type = "rosters for 2020 & 2021")
 })
 #> ── nflverse rosters for 2020 & 2021 ────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-18 16:13:28 UTC
+#> ℹ Data updated: 2026-12-18 21:06:54 UTC
 #> # A tibble: 6,029 × 36
 #>    season team  position depth_chart_position jersey_number status full_name    
 #>     <int> <chr> <chr>    <chr>                        <int> <chr>  <chr>        

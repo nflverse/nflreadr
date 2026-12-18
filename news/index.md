@@ -2,6 +2,22 @@
 
 ## nflreadr (development version)
 
+- Downloads now retry network errors and the HTTP status codes 404, 408,
+  429, 500, 502, 503 and 504, with up to three tries by default
+  (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404
+  for a release asset for a moment. A download or read that still fails
+  is no longer cached, and
+  `options(nflreadr.download_failure = "error")` turns its warning and
+  empty `data.table` into an error of class `nflreadr_download_error` or
+  `nflreadr_read_error`. This affects
+  [`load_from_url()`](https://nflreadr.nflverse.com/reference/load_from_url.md),
+  all loaders,
+  [`rds_from_url()`](https://nflreadr.nflverse.com/reference/rds_from_url.md),
+  [`csv_from_url()`](https://nflreadr.nflverse.com/reference/csv_from_url.md),
+  [`parquet_from_url()`](https://nflreadr.nflverse.com/reference/parquet_from_url.md)
+  and
+  [`raw_from_url()`](https://nflreadr.nflverse.com/reference/raw_from_url.md).
+  ([\#332](https://github.com/nflverse/nflreadr/issues/332))
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`.
   ([\#312](https://github.com/nflverse/nflreadr/issues/312))
 - Refreshed the
@@ -65,6 +81,9 @@
   now puts a space where a release description has line breaks instead
   of joining the words around them, and offers to install gh if it is
   missing instead of failing with an unclear error.
+- [`clear_cache()`](https://nflreadr.nflverse.com/reference/clear_cache.md)
+  now also clears the cache of
+  [`parquet_from_url()`](https://nflreadr.nflverse.com/reference/parquet_from_url.md).
 - [`nflverse_sitrep()`](https://nflreadr.nflverse.com/reference/sitrep.md)
   and
   [`ffverse_sitrep()`](https://nflreadr.nflverse.com/reference/sitrep.md)

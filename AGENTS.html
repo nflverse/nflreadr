@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9008</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9009</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -41,7 +41,7 @@
 <h3 id="loaders-load_">Loaders (<code>load_*()</code>)<a class="anchor" aria-label="anchor" href="#loaders-load_"></a></h3>
 <ul><li>A loader builds the release asset URL, checks <code>seasons</code> (and <code>file_type</code> with <code><a href="https://rlang.r-lib.org/reference/arg_match.html" class="external-link">rlang::arg_match0()</a></code>), and calls <code>load_from_url(url, seasons = seasons, nflverse = TRUE)</code>. Follow the existing loaders (e.g. <code>R/load_officials.R</code>) for a new one.</li>
 <li>
-<code><a href="reference/load_from_url.html">load_from_url()</a></code> reads with <code><a href="reference/rds_from_url.html">rds_from_url()</a></code>, <code><a href="reference/csv_from_url.html">csv_from_url()</a></code>, <code><a href="reference/parquet_from_url.html">parquet_from_url()</a></code> and <code><a href="reference/raw_from_url.html">raw_from_url()</a></code>. <code>.onLoad()</code> in <code>R/zzz.R</code> replaces these with memoised versions (cached for one day, <code>options(nflreadr.cache)</code>), so keep their names and signatures. When you check a change of the data with <code>devtools::load_all()</code>, clear the cache with <code><a href="reference/clear_cache.html">clear_cache()</a></code> (or start a new session) to avoid getting the cached result.</li>
+<code><a href="reference/load_from_url.html">load_from_url()</a></code> reads with <code><a href="reference/rds_from_url.html">rds_from_url()</a></code>, <code><a href="reference/csv_from_url.html">csv_from_url()</a></code>, <code><a href="reference/parquet_from_url.html">parquet_from_url()</a></code> and <code><a href="reference/raw_from_url.html">raw_from_url()</a></code>. They download with <code>fetch_url()</code>, which retries transient failures. Each calls an internal <code>fetch_*()</code> function (<code>fetch_rds()</code> etc.) that throws an error on failure. <code>.onLoad()</code> in <code>R/zzz.R</code> replaces the <code>fetch_*()</code> functions with memoised versions (cached for one day, <code>options(nflreadr.cache)</code>), so keep their names and signatures. Errors are not cached; the exported function turns them into a warning unless <code>options(nflreadr.download_failure = "error")</code>. When you check a change of the data with <code>devtools::load_all()</code>, clear the cache with <code><a href="reference/clear_cache.html">clear_cache()</a></code> (or start a new session) to avoid getting the cached result.</li>
 <li>Loaders return <code>nflverse_data</code> objects (<code>R/utils_nflverse_data_class.R</code>) and keep the data’s attributes (<code>nflverse_timestamp</code>, <code>nflverse_type</code>).</li>
 <li>Examples of loaders start with <code>\dontshow{.for_cran()}</code> and wrap the code in <code>\donttest{try({ ... })}</code>, because they need the network.</li>
 <li>nflreadpy (<code>nflverse/nflreadpy</code>) is the Python port. If you change the user-facing behavior of a loader, tell the user that nflreadpy may need the same change.</li>

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9008</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9009</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -52,7 +52,25 @@
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>a dataframe as created by <code><a href="https://rdrr.io/r/base/readRDS.html" class="external-link">readRDS()</a></code></p>
+    <p>a <code>data.table</code> as created by <code><a href="https://rdrr.io/r/base/readRDS.html" class="external-link">readRDS()</a></code> and
+<code><a href="https://rdrr.io/pkg/data.table/man/setDT.html" class="external-link">data.table::setDT()</a></code></p>
+    </div>
+    <div class="section level2">
+    <h2 id="retries-and-failures">Retries and failures<a class="anchor" aria-label="anchor" href="#retries-and-failures"></a></h2>
+
+
+<p>A download that fails with a network error or one of the HTTP status codes
+404, 408, 429, 500, 502, 503 or 504 is tried again, up to three tries in
+total, after an exponential backoff (or the time the server asks for in a
+<code>Retry-After</code> header). GitHub sometimes answers 404 for a release asset for
+a moment, e.g. while it is replaced. Change the number of tries with
+<code>options(nflreadr.retry_max_tries)</code>, <code>1</code> turns retries off.</p>
+<p>If the download still fails, or the file can't be read, the functions warn
+and return an empty <code>data.table</code> (<code><a href="raw_from_url.html">raw_from_url()</a></code> returns the response or
+the error). Set <code>options(nflreadr.download_failure = "error")</code> to throw an
+error of class <code>nflreadr_download_error</code> (failed download) or
+<code>nflreadr_read_error</code> (unreadable file) instead, e.g. in scheduled jobs.
+<code><a href="csv_from_url.html">csv_from_url()</a></code> always throws the error. Failures are not cached.</p>
     </div>
 
     <div class="section level2">

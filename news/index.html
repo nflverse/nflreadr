@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9008</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9009</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -34,7 +34,8 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="nflreadr-development-version">nflreadr (development version)<a class="anchor" aria-label="anchor" href="#nflreadr-development-version"></a></h2>
-<ul><li>
+<ul><li>Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (<code>options(nflreadr.retry_max_tries)</code>). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and <code>options(nflreadr.download_failure = "error")</code> turns its warning and empty <code>data.table</code> into an error of class <code>nflreadr_download_error</code> or <code>nflreadr_read_error</code>. This affects <code><a href="../reference/load_from_url.html">load_from_url()</a></code>, all loaders, <code><a href="../reference/rds_from_url.html">rds_from_url()</a></code>, <code><a href="../reference/csv_from_url.html">csv_from_url()</a></code>, <code><a href="../reference/parquet_from_url.html">parquet_from_url()</a></code> and <code><a href="../reference/raw_from_url.html">raw_from_url()</a></code>. (<a href="https://github.com/nflverse/nflreadr/issues/332" class="external-link">#332</a>)</li>
+<li>
 <code>clean_team_abbrs</code> now converts <code>"AZ"</code> to <code>"ARI"</code>. (<a href="https://github.com/nflverse/nflreadr/issues/312" class="external-link">#312</a>)</li>
 <li>Refreshed the <code><a href="../reference/load_contracts.html">load_contracts()</a></code> data dictionary to cover the current columns, including the nested <code>season_history</code> and <code>contract_history</code> data frames.</li>
 <li>Added the missing <code>n_defense_box</code> column and described the <code>read_thrown</code> codes with FTN’s charting key in the <code><a href="../reference/load_ftn_charting.html">load_ftn_charting()</a></code> data dictionary. (<a href="https://github.com/nflverse/nflreadr/issues/216" class="external-link">#216</a>, <a href="https://github.com/nflverse/nflreadr/issues/325" class="external-link">#325</a>)</li>
@@ -54,6 +55,8 @@
 <code>nflverse_download(use_hive = TRUE)</code>, the default for parquet and csv, now skips files that combine all seasons of a dataset when the release has its season files, because <code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code> read their rows twice. Use <code>use_hive = FALSE</code> to download them. Releases that hold more than one dataset (e.g. <code>pfr_advstats</code>) now get a folder per dataset, so that each one can be read with <code><a href="https://arrow.apache.org/docs/r/reference/open_dataset.html" class="external-link">arrow::open_dataset()</a></code>. Download to a new or empty folder, because files of the old layout stay in place. It also warns that arrow can’t read rds files. (<a href="https://github.com/nflverse/nflreadr/issues/295" class="external-link">#295</a>)</li>
 <li>
 <code><a href="../reference/nflverse_releases.html">nflverse_releases()</a></code> now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.</li>
+<li>
+<code><a href="../reference/clear_cache.html">clear_cache()</a></code> now also clears the cache of <code><a href="../reference/parquet_from_url.html">parquet_from_url()</a></code>.</li>
 <li>
 <code><a href="../reference/sitrep.html">nflverse_sitrep()</a></code> and <code><a href="../reference/sitrep.html">ffverse_sitrep()</a></code> no longer print empty brackets after packages that aren’t installed.</li>
 <li>

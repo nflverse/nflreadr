@@ -21,10 +21,14 @@ data are fixed in the repo that builds them, not here.
   [`parquet_from_url()`](https://nflreadr.nflverse.com/reference/parquet_from_url.md)
   and
   [`raw_from_url()`](https://nflreadr.nflverse.com/reference/raw_from_url.md).
-  `.onLoad()` in `R/zzz.R` replaces these with memoised versions (cached
-  for one day, `options(nflreadr.cache)`), so keep their names and
-  signatures. When you check a change of the data with
-  `devtools::load_all()`, clear the cache with
+  They download with `fetch_url()`, which retries transient failures.
+  Each calls an internal `fetch_*()` function (`fetch_rds()` etc.) that
+  throws an error on failure. `.onLoad()` in `R/zzz.R` replaces the
+  `fetch_*()` functions with memoised versions (cached for one day,
+  `options(nflreadr.cache)`), so keep their names and signatures. Errors
+  are not cached; the exported function turns them into a warning unless
+  `options(nflreadr.download_failure = "error")`. When you check a
+  change of the data with `devtools::load_all()`, clear the cache with
   [`clear_cache()`](https://nflreadr.nflverse.com/reference/clear_cache.md)
   (or start a new session) to avoid getting the cached result.
 - Loaders return `nflverse_data` objects

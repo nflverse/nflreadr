@@ -19,7 +19,7 @@ qs_from_url(url)
 
 ## Value
 
-a dataframe
+Nothing, it always throws an error.
 
 ## Examples
 
