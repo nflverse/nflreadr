@@ -77,8 +77,9 @@ load_pfr_passing <- function(seasons = TRUE) {
 #' - Some stats are only available here, e.g. pocket time, run-pass options,
 #'   play action and air yards for passing. Not every season has all of them.
 #' - A player with several teams in a season has a row with the total, where
-#'   the team is `"2TM"` or `"3TM"`. From 2024 on, there is also a row for each
-#'   of the teams, so sums over all rows count these players twice.
+#'   the team (column `team` for passing, `tm` for the others) is `"2TM"` or
+#'   `"3TM"`. From 2024 on, there is also a row for each of the teams, so sums
+#'   over all rows count these players twice.
 #' - Percentages in the passing data are on a scale of 0 to 100 (e.g.
 #'   `drop_pct`). The other season data and the weekly data use 0 to 1.
 #'

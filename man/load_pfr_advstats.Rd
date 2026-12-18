@@ -68,8 +68,9 @@ before catch (\code{"rec"}).
 \item Some stats are only available here, e.g. pocket time, run-pass options,
 play action and air yards for passing. Not every season has all of them.
 \item A player with several teams in a season has a row with the total, where
-the team is \code{"2TM"} or \code{"3TM"}. From 2024 on, there is also a row for each
-of the teams, so sums over all rows count these players twice.
+the team (column \code{team} for passing, \code{tm} for the others) is \code{"2TM"} or
+\code{"3TM"}. From 2024 on, there is also a row for each of the teams, so sums
+over all rows count these players twice.
 \item Percentages in the passing data are on a scale of 0 to 100 (e.g.
 \code{drop_pct}). The other season data and the weekly data use 0 to 1.
 }
