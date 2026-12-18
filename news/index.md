@@ -62,6 +62,11 @@
   `season_type` is `"REG"` or `"POST"`. Replay officials and video
   operators are included. Added the data dictionary
   `dictionary_officials`.
+- [`load_pfr_advstats()`](https://nflreadr.nflverse.com/reference/load_pfr_advstats.md)
+  now documents what each combination of `stat_type` and `summary_level`
+  loads, with links to the Pro Football Reference tables, and how the
+  weekly and season data differ.
+  ([\#203](https://github.com/nflverse/nflreadr/issues/203))
 - [`load_schedules()`](https://nflreadr.nflverse.com/reference/load_schedules.md)
   now downloads from the `schedules` release of nflverse-data instead of
   the nfldata repository, and respects `file_type` and
