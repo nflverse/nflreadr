@@ -14,9 +14,12 @@ load_pfr_advstats(
 \arguments{
 \item{seasons}{a numeric vector specifying what seasons to return, if \code{TRUE} returns all available data}
 
-\item{stat_type}{one of "pass", "rush", "rec", "def"}
+\item{stat_type}{one of \code{"pass"} (default), \code{"rush"}, \code{"rec"} or \code{"def"}:
+advanced passing, rushing, receiving or defensive stats}
 
-\item{summary_level}{one of "week" (default) or "season" - some data is only available at the season level}
+\item{summary_level}{one of \code{"week"} (default) for one row per player and
+game, or \code{"season"} for PFR's season stats. They come from different PFR
+tables and have different columns, see the sections below.}
 
 \item{file_type}{One of \code{c("rds", "csv", "parquet")}. Can also be set globally with
 \code{options(nflreadr.prefer)}}
@@ -25,22 +28,73 @@ load_pfr_advstats(
 A tibble of player statistics provided by Pro Football Reference that supplements data in nflverse
 }
 \description{
-Loads player level season stats provided by Pro Football Reference
-starting with the 2018 season, primarily to augment existing nflverse data.
+Loads advanced player stats provided by Pro Football Reference
+(PFR), starting with the 2018 season, primarily to augment existing nflverse
+data. \code{summary_level} chooses between two different datasets with different
+columns: stats per game (the default) or stats per season. The season data
+is not a sum of the weekly data. See the sections below.
 }
+\section{What each combination loads}{
+
+
+The links show the PFR table behind each combination, with the 2025 season
+and its opening game as examples.\tabular{lll}{
+   \code{stat_type} \tab \code{summary_level = "week"} \tab \code{summary_level = "season"} \cr
+   \code{"pass"} \tab \href{https://www.pro-football-reference.com/boxscores/202509040phi.htm#all_passing_advanced}{Advanced passing of a game} \tab \href{https://www.pro-football-reference.com/years/2025/passing_advanced.htm}{Advanced passing of a season} \cr
+   \code{"rush"} \tab \href{https://www.pro-football-reference.com/boxscores/202509040phi.htm#all_rushing_advanced}{Advanced rushing of a game} \tab \href{https://www.pro-football-reference.com/years/2025/rushing_advanced.htm}{Advanced rushing of a season} \cr
+   \code{"rec"} \tab \href{https://www.pro-football-reference.com/boxscores/202509040phi.htm#all_receiving_advanced}{Advanced receiving of a game} \tab \href{https://www.pro-football-reference.com/years/2025/receiving_advanced.htm}{Advanced receiving of a season} \cr
+   \code{"def"} \tab \href{https://www.pro-football-reference.com/boxscores/202509040phi.htm#all_defense_advanced}{Advanced defense of a game} \tab \href{https://www.pro-football-reference.com/years/2025/defense_advanced.htm}{Advanced defense of a season} \cr
+}
+}
+
+\section{Weekly data}{
+
+\itemize{
+\item One row per player and game, including the playoffs (see \code{game_type}).
+\item The player ID is \code{pfr_player_id}.
+\item Passing, rushing and receiving leave out many columns of the PFR table. Use
+\code{\link[=load_player_stats]{load_player_stats()}} for basic stats like pass attempts, rushing yards or
+targets.
+}
+}
+
+\section{Season data}{
+
+\itemize{
+\item Regular season only.
+\item The player ID is \code{pfr_id}. Except for passing, most columns have PFR's
+short names, e.g. \code{ybc} for yards before contact (\code{"rush"}) or yards
+before catch (\code{"rec"}).
+\item Some stats are only available here, e.g. pocket time, run-pass options,
+play action and air yards for passing. Not every season has all of them.
+\item A player with several teams in a season has a row with the total, where
+the team (column \code{team} for passing, \code{tm} for the others) is \code{"2TM"} or
+\code{"3TM"}. From 2024 on, there is also a row for each of the teams, so sums
+over all rows count these players twice.
+\item Percentages in the passing data are on a scale of 0 to 100 (e.g.
+\code{drop_pct}). The other season data and the weekly data use 0 to 1.
+}
+}
+
 \examples{
 \dontshow{.for_cran()}
 \donttest{
 try({ # prevents cran errors
+  # passing stats per game
   load_pfr_advstats()
+  # rushing stats per season
+  load_pfr_advstats(stat_type = "rush", summary_level = "season")
 })
 }
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#pfr_passing} for the web data dictionary
+\url{https://nflverse.github.io/dictionary/#pfr_passing} for the web
+data dictionary of the season level passing data. The other combinations
+don't have a dictionary yet.
 
-\url{https://www.pro-football-reference.com/years/2021/passing_advanced.htm}
+\code{\link{dictionary_pfr_passing}} for the data dictionary of the season
+level passing data as bundled within the package
 
-Issues with this data should be filed here: \url{https://github.com/nflverse/nflverse-data}
+Issues with this data should be filed here: \url{https://github.com/nflverse/nflverse-pfr}
 }
