@@ -89,8 +89,8 @@ try({
   list.files(tempdir(),pattern = ".parquet$") # check that files were downloaded!
 })
 #> ⠙ 25 items, page 1 | 2ms
-#> ℹ Now downloading 2 files to /tmp/RtmpmE0iQ0.
-#> ✔ Downloaded 2 files to /tmp/RtmpmE0iQ0.
+#> ℹ Now downloading 2 files to /tmp/RtmppF7pjU.
+#> ✔ Downloaded 2 files to /tmp/RtmppF7pjU.
 #> character(0)
 # }
 ```

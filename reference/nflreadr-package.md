@@ -20,6 +20,9 @@ Useful links:
 
 Authors:
 
+- Tan Ho <tan@tanho.ca> ([ORCID](https://orcid.org/0000-0001-8388-5155))
+  \[copyright holder\]
+
 - Sebastian Carl <mrcaseb@gmail.com>
 
 Other contributors:
