@@ -29,6 +29,43 @@ test_that("join coalesce function works", {
   expect_equal(nrow(full1), 13) # 13 rows on full join
 })
 
+test_that("join_coalesce() never matches NA in any of several keys", {
+  x <- data.frame(
+    id = c("b", NA, "a", NA),
+    season = c(1, 1, NA, 1),
+    v = c(NA, 2, 3, 4)
+  )
+  y <- data.frame(
+    id = c("a", NA, "b", NA),
+    season = c(NA, 1, 1, 1),
+    v = c(10, 20, 30, 40),
+    w = 1:4
+  )
+  by <- c("id", "season")
+
+  # repeated NA keys can't match, so they are not reported as duplicates
+  expect_snapshot({
+    left <- join_coalesce(x, y, by = by)
+    inner <- join_coalesce(x, y, by = by, type = "inner")
+    full <- join_coalesce(x, y, by = by, type = "full")
+  })
+
+  # sorted by key with NA first
+  expect_equal(left$id, c(NA, NA, "a", "b"))
+  expect_equal(left$v, c(2, 4, 3, 30))
+  expect_equal(left$w, c(NA, NA, NA, 3))
+  expect_equal(inner, data.frame(id = "b", season = 1, v = 30, w = 3L))
+  expect_equal(nrow(full), 7)
+})
+
+test_that("join_coalesce() fills shared columns that are all NA", {
+  x <- data.frame(id = 1:2, v = NA)
+  y <- data.frame(id = 1:2, v = c("a", "b"))
+  expect_equal(join_coalesce(x, y, by = "id"), y)
+  expect_equal(join_coalesce(y, x, by = "id"), y)
+  expect_equal(join_coalesce(y, x[0, ], by = "id"), y)
+})
+
 # join_coalesce converted dates to integers because of the usage
 # of ifelse in %c%. https://github.com/nflverse/nflreadr/issues/213
 test_that("%c% keeps dates as dates", {
