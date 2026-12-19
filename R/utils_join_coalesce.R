@@ -2,19 +2,17 @@
 #'
 #' EXPERIMENTAL! This function joins two dataframes together by key, and then coalesces any
 #' columns that have shared names (i.e. fills in NAs). A utility function primarily
-#' used internally within nflverse to help build player IDs
+#' used internally within nflverse to help build player IDs. Rows with NA in any
+#' join key never match.
 #'
 #' @param x,y dataframes. Will be coerced to data.table
 #' @param by keys to join on, as a plain or named character vector
 #' @param type one of "left" (all rows of x and matching rows of y),
 #' "inner" (matching rows of x and y), "full" (all rows of x and y)
 #' @param by.x,by.y alternate form of keys to join on - if provided, will override `by`.
-#' @param incomparables key values to NOT match on, i.e. NA should not match on
-#' NA. Applies to every key column. Rows with such a key are kept as unmatched
-#' rows. Use `NULL` to match all values, including NA.
 #' @param sort whether to sort output by the join keys. If `FALSE`, rows keep
 #' the order of x. Rows that are only in y come last.
-#' @param ... not used
+#' @param ... these dots are for future extensions and must be empty
 #'
 #' @return a data.frame joining x and y dataframes together, with every column from
 #' both x and y and patching NA values in x with those in y.
@@ -39,11 +37,9 @@ join_coalesce <- function(
   ...,
   by.x = NULL,
   by.y = NULL,
-  sort = TRUE,
-  incomparables = c(NA, NaN)
+  sort = TRUE
 ) {
-  # `...` isn't checked because nflverse-rosters passes `na_matches = "never"`.
-  # Once it no longer does, use rlang::check_dots_empty() here.
+  rlang::check_dots_empty()
   type <- rlang::arg_match0(type, c("left", "inner", "full"))
 
   stopifnot(
@@ -66,18 +62,28 @@ join_coalesce <- function(
   }
   keys_y <- if (!is.null(by.y)) by.y else by
 
-  no_match_x <- has_incomparable_key(x[keys_x], incomparables)
-  no_match_y <- has_incomparable_key(y[keys_y], incomparables)
+  joined_cols <- c(setdiff(names(x), keys_x), setdiff(names(y), keys_y))
+  dupl_cols <- joined_cols[duplicated(joined_cols)]
+
+  # data.table matches NA to NA, and merge(incomparables = NA) drops those rows
+  # even in left and full joins. This extra key is 0 for complete keys and unique
+  # for rows with NA keys, so those rows can't match but are kept.
+  na_x <- !stats::complete.cases(x[keys_x])
+  na_y <- !stats::complete.cases(y[keys_y])
+  x[["..no_match"]] <- na_x * seq_len(nrow(x))
+  y[["..no_match"]] <- na_y * (nrow(x) + seq_len(nrow(y)))
+  keys_x_all <- c(keys_x, "..no_match")
+  keys_y_all <- c(keys_y, "..no_match")
+  x <- data.table::as.data.table(x)
+  y <- data.table::as.data.table(y)
 
   check_keys <- c(
-    "Join `by` keys in x are not unique" = has_duplicates(
-      x[!no_match_x, keys_x, drop = FALSE]
-    ),
-    "Join `by` keys in y are not unique" = has_duplicates(
-      y[!no_match_y, keys_y, drop = FALSE]
-    ),
-    "Join `by` keys in x have NAs" = anyNA(x[keys_x]),
-    "Join `by` keys in y have NAs" = anyNA(y[keys_y])
+    "Join `by` keys in x are not unique" = anyDuplicated(x, by = keys_x_all) >
+      0,
+    "Join `by` keys in y are not unique" = anyDuplicated(y, by = keys_y_all) >
+      0,
+    "Join `by` keys in x have NAs" = any(na_x),
+    "Join `by` keys in y have NAs" = any(na_y)
   )
 
   if (any(check_keys)) {
@@ -86,23 +92,14 @@ join_coalesce <- function(
     )
   }
 
-  joined_cols <- c(setdiff(names(x), keys_x), setdiff(names(y), keys_y))
-  dupl_cols <- joined_cols[duplicated(joined_cols)]
-
-  # merge.data.table(incomparables = ) drops rows with incomparable keys, even in
-  # left and full joins. This extra key is 0 for all other rows and unique for
-  # rows with incomparable keys, so those rows can't match but are kept.
-  x[["..no_match"]] <- no_match_x * seq_len(nrow(x))
-  y[["..no_match"]] <- no_match_y * -seq_len(nrow(y))
-
   merged_df <- merge(
-    x = data.table::as.data.table(x),
-    y = data.table::as.data.table(y),
-    by.x = c(keys_x, "..no_match"),
-    by.y = c(keys_y, "..no_match"),
+    x = x,
+    y = y,
+    by.x = keys_x_all,
+    by.y = keys_y_all,
     all.x = type %in% c("left", "full"),
     all.y = type == "full",
-    sort = FALSE,
+    sort = sort,
     allow.cartesian = TRUE,
     suffixes = c("..x", "..y")
   )
@@ -115,31 +112,7 @@ join_coalesce <- function(
     )
   }
 
-  out <- merged_df[c(keys_x, unique(joined_cols))]
-
-  # data.table sorts in the C locale and puts NA first, order() doesn't
-  if (sort) {
-    out <- out[do.call(order, unname(out[keys_x])), , drop = FALSE]
-    rownames(out) <- NULL
-  }
-
-  return(out)
-}
-
-has_duplicates <- function(keys) {
-  anyDuplicated(data.table::as.data.table(keys)) > 0
-}
-
-has_incomparable_key <- function(keys, incomparables) {
-  # like in merge.data.frame(), FALSE means that all values can match
-  if (isFALSE(incomparables)) {
-    incomparables <- NULL
-  }
-  values <- incomparables[!is.na(incomparables)]
-  is_incomparable <- lapply(keys, function(key) {
-    (anyNA(incomparables) & is.na(key)) | key %in% values
-  })
-  Reduce(`|`, is_incomparable)
+  merged_df[c(keys_x, unique(joined_cols))]
 }
 
 # Columns that are all NA are often logical, no matter what they should hold
