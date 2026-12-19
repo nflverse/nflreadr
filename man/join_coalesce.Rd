@@ -24,13 +24,16 @@ join_coalesce(
 \item{type}{one of "left" (all rows of x and matching rows of y),
 "inner" (matching rows of x and y), "full" (all rows of x and y)}
 
-\item{...}{other args passed to \code{merge.data.frame()}}
+\item{...}{not used}
 
 \item{by.x, by.y}{alternate form of keys to join on - if provided, will override \code{by}.}
 
-\item{sort}{whether to sort output by the join keys}
+\item{sort}{whether to sort output by the join keys. If \code{FALSE}, rows keep
+the order of x. Rows that are only in y come last.}
 
-\item{incomparables}{keys to NOT match on, i.e. NA should not match on NA.}
+\item{incomparables}{key values to NOT match on, i.e. NA should not match on
+NA. Applies to every key column. Rows with such a key are kept as unmatched
+rows. Use \code{NULL} to match all values, including NA.}
 }
 \value{
 a data.frame joining x and y dataframes together, with every column from
