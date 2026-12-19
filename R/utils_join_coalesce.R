@@ -42,11 +42,14 @@ join_coalesce <- function(
   sort = TRUE,
   incomparables = c(NA, NaN)
 ) {
+  # `...` isn't checked because nflverse-rosters passes `na_matches = "never"`.
+  # Once it no longer does, use rlang::check_dots_empty() here.
   type <- rlang::arg_match0(type, c("left", "inner", "full"))
 
   stopifnot(
     is.data.frame(x),
     is.data.frame(y),
+    !"..no_match" %in% c(names(x), names(y)), # used as helper column below
     length(by.x) == length(by.y),
     (is.character(by) && length(by) >= 1) ||
       (is.character(by.x) && is.character(by.y) && length(by.x) >= 1)

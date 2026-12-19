@@ -58,6 +58,19 @@ test_that("join_coalesce() never matches NA in any of several keys", {
   expect_equal(nrow(full), 7)
 })
 
+test_that("join_coalesce() only excludes keys in `incomparables`", {
+  x <- data.frame(id = c("a", "b", NA), v = 1:3)
+  y <- data.frame(id = c("a", "b", NA), w = 4:6)
+
+  suppressWarnings({
+    match_all <- join_coalesce(x, y, by = "id", incomparables = NULL)
+    exclude_a <- join_coalesce(x, y, by = "id", incomparables = "a")
+  })
+
+  expect_equal(match_all$w, 4:6)
+  expect_equal(exclude_a$w, c(NA, 5, 6))
+})
+
 test_that("join_coalesce() fills shared columns that are all NA", {
   x <- data.frame(id = 1:2, v = NA)
   y <- data.frame(id = 1:2, v = c("a", "b"))
