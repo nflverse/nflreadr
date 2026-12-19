@@ -16,7 +16,7 @@ join_coalesce(
 )
 }
 \arguments{
-\item{x, y}{dataframes. Will be coerced to data.table}
+\item{x, y}{dataframes, including tibbles and data.tables}
 
 \item{by}{keys to join on, as a plain or named character vector}
 

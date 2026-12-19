@@ -5,7 +5,7 @@
 #' used internally within nflverse to help build player IDs. Rows with NA in any
 #' join key never match.
 #'
-#' @param x,y dataframes. Will be coerced to data.table
+#' @param x,y dataframes, including tibbles and data.tables
 #' @param by keys to join on, as a plain or named character vector
 #' @param type one of "left" (all rows of x and matching rows of y),
 #' "inner" (matching rows of x and y), "full" (all rows of x and y)
