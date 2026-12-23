@@ -136,6 +136,15 @@ test_that("cleaning player names", {
   )
 })
 
+test_that("cleaning doesn't change the names in player_name_mapping before the lookup", {
+  alt_names <- names(player_name_mapping)
+
+  expect_equal(
+    clean_player_names(alt_names, use_name_database = FALSE),
+    alt_names
+  )
+})
+
 test_that("all caps names with suffix are cleaned correctly", {
   p <- c("LENO JR., CHARLES")
 
