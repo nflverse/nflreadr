@@ -92,6 +92,9 @@ test_that("cleaning player names", {
     "Elijah Moore",
     "A.J. Green",
     "Odell Beckham Jr.   ",
+    "Odell Beckham Jr",
+    "Steve Smith Sr",
+    "Le\u2019Veon Bell",
     "Audric Estimé"
   )
 
@@ -111,8 +114,16 @@ test_that("cleaning player names", {
       "elijah moore",
       "aj green",
       "odell beckham",
+      "odell beckham",
+      "steve smith",
+      "leveon bell",
       "audric estime"
     )
+  )
+
+  expect_equal(
+    clean_player_names("Le\u2019Veon Bell", convert_to_ascii = FALSE),
+    "LeVeon Bell"
   )
 
   otc <- c("Willie Gay, Jr.", "Jerry Rice, Jr.")
@@ -122,6 +133,15 @@ test_that("cleaning player names", {
   expect_equal(
     otc_clean,
     c("Willie Gay", "Jerry Rice")
+  )
+})
+
+test_that("cleaning doesn't change the names in player_name_mapping before the lookup", {
+  alt_names <- names(player_name_mapping)
+
+  expect_equal(
+    clean_player_names(alt_names, use_name_database = FALSE),
+    alt_names
   )
 })
 

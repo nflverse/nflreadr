@@ -2,6 +2,8 @@
 
 - The data dictionaries moved to the [nflverse data dictionary](https://nflverse.github.io/dictionary/). The dictionary vignettes are gone and their old web addresses redirect to it. The `dictionary_*` data frames are still part of the package.
 - Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and `options(nflreadr.download_failure = "error")` turns its warning and empty `data.table` into an error of class `nflreadr_download_error` or `nflreadr_read_error`. This affects `load_from_url()`, all loaders, `rds_from_url()`, `csv_from_url()`, `parquet_from_url()` and `raw_from_url()`. (#332)
+- `clean_player_names()` now also removes the suffixes "Jr" and "Sr" without a period, and curly apostrophes (e.g. in "Le’Veon Bell"). (#351)
+- `clean_player_names()` now converts "Elerson G. Smith" to "Elerson Smith". The period kept the name from matching its entry in `player_name_mapping`.
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)

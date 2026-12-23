@@ -98,6 +98,13 @@ clean_player_names <- function(
 
   n <- player_name
 
+  # transliterate to latin-ascii if stringi is available. This comes
+  # first because it turns curly apostrophes into straight ones
+  if (isTRUE(convert_to_ascii)) {
+    rlang::check_installed("stringi", "to convert text to latin-ascii")
+    n <- stringi::stri_trans_general(n, "latin-ascii")
+  }
+
   # squish internal whitespace
   n <- gsub(pattern = "\\s+", replacement = " ", x = n)
 
@@ -111,17 +118,11 @@ clean_player_names <- function(
 
   # suffix removal
   n <- gsub(
-    pattern = " Jr\\.$| Sr\\.$| III$| II$| IV$| V$|'|\\.|,",
+    pattern = " Jr\\.?$| Sr\\.?$| III$| II$| IV$| V$|'|\u2019|\\.|,",
     replacement = "",
     x = n,
     ignore.case = TRUE
   )
-
-  # transliterate to latin-ascii if stringi is available
-  if (isTRUE(convert_to_ascii)) {
-    rlang::check_installed("stringi", "to convert text to latin-ascii")
-    n <- stringi::stri_trans_general(n, "latin-ascii")
-  }
 
   if (isTRUE(use_name_database)) {
     n <- unname(nflreadr::player_name_mapping[n] %c% n)
