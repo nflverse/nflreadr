@@ -23,12 +23,12 @@ Source:
 [`DESCRIPTION`](https://github.com/nflverse/nflreadr/blob/main/DESCRIPTION)
 
 Ho T, Carl S (2026). *nflreadr: Download 'nflverse' Data*. R package
-version 1.5.1.9012, <https://nflreadr.nflverse.com>.
+version 1.5.1.9013, <https://nflreadr.nflverse.com>.
 
     @Manual{,
       title = {nflreadr: Download 'nflverse' Data},
       author = {Tan Ho and Sebastian Carl},
       year = {2026},
-      note = {R package version 1.5.1.9012},
+      note = {R package version 1.5.1.9013},
       url = {https://nflreadr.nflverse.com},
     }
