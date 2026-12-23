@@ -22,6 +22,10 @@
   and
   [`raw_from_url()`](https://nflreadr.nflverse.com/reference/raw_from_url.md).
   ([\#332](https://github.com/nflverse/nflreadr/issues/332))
+- [`clean_player_names()`](https://nflreadr.nflverse.com/reference/clean_player_names.md)
+  now also removes the suffixes “Jr” and “Sr” without a period, and
+  curly apostrophes (e.g. in “Le’Veon Bell”).
+  ([\#351](https://github.com/nflverse/nflreadr/issues/351))
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`.
   ([\#312](https://github.com/nflverse/nflreadr/issues/312))
 - Refreshed the

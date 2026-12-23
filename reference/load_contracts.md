@@ -40,8 +40,8 @@ try({ # prevents cran errors
   load_contracts()
 })
 #> ── nflverse Historical Contract Data from OverTheCap.com ───────────────────────
-#> ℹ Data updated: 2026-12-18 07:01:40 UTC
-#> # A tibble: 54,298 × 26
+#> ℹ Data updated: 2026-12-23 07:01:42 UTC
+#> # A tibble: 54,325 × 26
 #>    player      position team  is_active year_signed years value   apy guaranteed
 #>    <chr>       <chr>    <chr> <lgl>           <int> <int> <dbl> <dbl>      <dbl>
 #>  1 Joe Burrow  QB       Beng… TRUE             2023     5  275   55        147. 
@@ -54,7 +54,7 @@ try({ # prevents cran errors
 #>  8 Patrick Ma… QB       Chie… FALSE            2020    10  450   45         63.1
 #>  9 Jalen Hurts QB       Eagl… TRUE             2023     5  255   51        110  
 #> 10 Kyler Murr… QB       Card… FALSE            2022     5  230.  46.1      103. 
-#> # ℹ 54,288 more rows
+#> # ℹ 54,315 more rows
 #> # ℹ 17 more variables: apy_cap_pct <dbl>, inflated_value <dbl>,
 #> #   inflated_apy <dbl>, inflated_guaranteed <dbl>, player_page <chr>,
 #> #   otc_id <int>, gsis_id <chr>, height <chr>, weight <chr>, college <chr>,

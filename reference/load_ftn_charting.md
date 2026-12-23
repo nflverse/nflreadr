@@ -59,10 +59,10 @@ FTN Data
   load_ftn_charting()
   })
 #> ── nflverse FTN Charting Data - please attribute to 'ftndata.com via nflverse' ─
-#> ℹ Data updated: 2026-12-17 14:49:38 UTC
-#> # A tibble: 35,170 × 29
+#> ℹ Data updated: 2026-12-23 05:00:51 UTC
+#> # A tibble: 37,857 × 29
 #>    ftn_game_id nflverse_game_id season  week ftn_play_id nflverse_play_id
-#>          <int> <chr>             <int> <int>       <int>            <int>
+#>  *       <int> <chr>             <int> <int>       <int>            <int>
 #>  1        7019 2026_01_NE_SEA     2026     1     1153342               41
 #>  2        7019 2026_01_NE_SEA     2026     1     1153343               64
 #>  3        7019 2026_01_NE_SEA     2026     1     1153344               86
@@ -73,7 +73,7 @@ FTN Data
 #>  8        7019 2026_01_NE_SEA     2026     1     1153349              200
 #>  9        7019 2026_01_NE_SEA     2026     1     1153350              227
 #> 10        7019 2026_01_NE_SEA     2026     1     1153351              249
-#> # ℹ 35,160 more rows
+#> # ℹ 37,847 more rows
 #> # ℹ 23 more variables: starting_hash <chr>, qb_location <chr>,
 #> #   n_offense_backfield <int>, n_defense_box <int>, is_no_huddle <lgl>,
 #> #   is_motion <lgl>, is_play_action <lgl>, is_screen_pass <lgl>, is_rpo <lgl>,

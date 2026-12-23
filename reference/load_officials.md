@@ -49,8 +49,8 @@ try({ # prevents cran errors
   load_officials()
 })
 #> ── nflverse officials ──────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-18 17:01:34 UTC
-#> # A tibble: 55,175 × 8
+#> ℹ Data updated: 2026-12-23 07:01:27 UTC
+#> # A tibble: 55,295 × 8
 #>    game_id   official_name position jersey_number official_id season season_type
 #>    <chr>     <chr>         <chr>            <int> <chr>        <int> <chr>      
 #>  1 2001_01_… Bill Etzler   Referee             NA OFF0001       2001 REG        
@@ -63,7 +63,7 @@ try({ # prevents cran errors
 #>  8 2001_01_… Dick Creed    Replay …            NA OFF0008       2001 REG        
 #>  9 2001_01_… Al Hynes      Referee             45 OFF0009       2001 REG        
 #> 10 2001_01_… Mike Semches… Umpire             122 OFF0010       2001 REG        
-#> # ℹ 55,165 more rows
+#> # ℹ 55,285 more rows
 #> # ℹ 1 more variable: week <int>
 # }
 ```
