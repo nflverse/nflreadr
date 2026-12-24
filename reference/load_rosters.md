@@ -30,8 +30,8 @@ A tibble of season-level roster data.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#rosters> for a web version of
-the data dictionary
+<https://nflverse.com/dictionary/#rosters> for a web version of the data
+dictionary
 
 [`dictionary_rosters`](https://nflreadr.nflverse.com/reference/dictionary_rosters.md)
 for the data dictionary as a dataframe

@@ -29,7 +29,7 @@ A tibble of NFL draft picks provided by Pro Football Reference.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#draft_picks> for the web data
+<https://nflverse.com/dictionary/#draft_picks> for the web data
 dictionary
 
 [`dictionary_draft_picks`](https://nflreadr.nflverse.com/reference/dictionary_draft_picks.md)

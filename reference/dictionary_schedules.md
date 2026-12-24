@@ -15,4 +15,4 @@ An object of class `data.frame` with 45 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#schedules>
+<https://nflverse.com/dictionary/#schedules>

@@ -38,8 +38,8 @@ automated releases.
 <https://ffopportunity.ffverse.com> for more on the package, data, and
 modelling
 
-<https://nflverse.github.io/dictionary/#ff_opportunity_weekly> for the
-web data dictionary
+<https://nflverse.com/dictionary/#ff_opportunity_weekly> for the web
+data dictionary
 
 [`dictionary_ff_opportunity`](https://nflreadr.nflverse.com/reference/dictionary_ff_opportunity.md)
 for the data dictionary bundled as a package data frame

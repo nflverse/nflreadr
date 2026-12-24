@@ -97,10 +97,10 @@ on the status page.
 ## nflverse Roster, Depth Chart and Injury Data
 
 [Rosters](https://nflreadr.nflverse.com/reference/load_rosters.html),
-[Depth Charts](https://nflverse.github.io/dictionary/#depth_charts) and
-[Injuries](https://nflverse.github.io/dictionary/#injuries) are updated
-by the same daily workflow. Rosters and depth charts update throughout
-the year, injuries only during the season.
+[Depth Charts](https://nflverse.com/dictionary/#depth_charts) and
+[Injuries](https://nflverse.com/dictionary/#injuries) are updated by the
+same daily workflow. Rosters and depth charts update throughout the
+year, injuries only during the season.
 
 Please note that the depth chart data source has changed after the 2024
 season. From 2025 onwards, depth charts are not assigned a week.

@@ -15,4 +15,4 @@ An object of class `data.frame` with 19 rows and 2 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#rosters.status>
+<https://nflverse.com/dictionary/#rosters.status>

@@ -22,7 +22,7 @@ players above a minimum number of pass/rush/rec attempts."><meta property="og:im
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto"><li class="active nav-item"><a class="nav-link" href="../reference/index.html">Functions</a></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://nflverse.github.io/dictionary/">Dictionary</a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://nflverse.com/dictionary/">Dictionary</a></li>
 <li class="nav-item"><a class="nav-link" href="../articles/index.html">Articles</a></li>
 <li class="nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><a class="external-link nav-link" href="https://discord.com/invite/5Er2FBnnQa"><span class="fa fab fa-discord fa-lg"></span></a></li>
@@ -83,7 +83,7 @@ Regular season summary is given for <code>week == 0</code>.</p>
     <div class="dont-index"><p><a href="https://nextgenstats.nfl.com/stats/passing" class="external-link">https://nextgenstats.nfl.com/stats/passing</a> for <code>stat_type = "passing"</code></p>
 <p><a href="https://nextgenstats.nfl.com/stats/receiving" class="external-link">https://nextgenstats.nfl.com/stats/receiving</a> for <code>stat_type = "receiving"</code></p>
 <p><a href="https://nextgenstats.nfl.com/stats/rushing" class="external-link">https://nextgenstats.nfl.com/stats/rushing</a> for <code>stat_type = "rushing"</code></p>
-<p><a href="https://nflverse.github.io/dictionary/#ngs_passing" class="external-link">https://nflverse.github.io/dictionary/#ngs_passing</a> for a web version of the data dictionary</p>
+<p><a href="https://nflverse.com/dictionary/#ngs_passing" class="external-link">https://nflverse.com/dictionary/#ngs_passing</a> for a web version of the data dictionary</p>
 <p><code><a href="dictionary_nextgen_stats.html">dictionary_nextgen_stats</a></code> for the data dictionary as bundled within the package</p>
 <p>Issues with this data should be filed here: <a href="https://github.com/nflverse/nflverse-data" class="external-link">https://github.com/nflverse/nflverse-data</a></p></div>
     </div>
@@ -97,8 +97,8 @@ Regular season summary is given for <code>week == 0</code>.</p>
 <span class="r-in"><span>  <span class="fu">load_nextgen_stats</span><span class="op">(</span>stat_type <span class="op">=</span> <span class="st">"rushing"</span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="op">}</span><span class="op">)</span></span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> ── <span style="font-style: italic;">nflverse Next Gen Stats weekly rushing data</span> ─────────────────────────────────</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Data updated: <span style="color: #00BB00;">2026-12-23 07:01:22 UTC</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 6,562 × 22</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Data updated: <span style="color: #00BB00;">2026-12-24 07:01:19 UTC</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 6,561 × 22</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    season season_type  week player_display_name player_position team_abbr</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;int&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>       <span style="color: #949494; font-style: italic;">&lt;int&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>               <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>           <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>    </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span>   <span style="text-decoration: underline;">2</span>016 REG             0 David Johnson       RB              ARI      </span>
@@ -111,7 +111,7 @@ Regular season summary is given for <code>week == 0</code>.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span>   <span style="text-decoration: underline;">2</span>016 REG             0 Tim Hightower       RB              NO       </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span>   <span style="text-decoration: underline;">2</span>016 REG             0 Matt Asiata         RB              MIN      </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span>   <span style="text-decoration: underline;">2</span>016 REG             0 Jay Ajayi           RB              MIA      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 6,552 more rows</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 6,551 more rows</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 16 more variables: efficiency &lt;dbl&gt;,</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;">#   percent_attempts_gte_eight_defenders &lt;dbl&gt;, avg_time_to_los &lt;dbl&gt;,</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;">#   rush_attempts &lt;int&gt;, rush_yards &lt;int&gt;, avg_rush_yards &lt;dbl&gt;,</span></span>

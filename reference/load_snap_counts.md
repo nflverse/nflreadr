@@ -30,7 +30,7 @@ A tibble of game-level snap counts provided by Pro Football Reference.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#snap_counts> for the web data
+<https://nflverse.com/dictionary/#snap_counts> for the web data
 dictionary
 
 [`dictionary_snap_counts`](https://nflreadr.nflverse.com/reference/dictionary_snap_counts.md)

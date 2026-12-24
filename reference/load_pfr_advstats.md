@@ -91,7 +91,7 @@ season and its opening game as examples.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#pfr_passing> for the web data
+<https://nflverse.com/dictionary/#pfr_passing> for the web data
 dictionary of the season level passing data. The other combinations
 don't have a dictionary yet.
 
@@ -113,7 +113,7 @@ try({ # prevents cran errors
   load_pfr_advstats(stat_type = "rush", summary_level = "season")
 })
 #> ── nflverse advanced rushing season stats via PFR ──────────────────────────────
-#> ℹ Data updated: 2026-12-23 06:01:34 UTC
+#> ℹ Data updated: 2026-12-24 06:01:14 UTC
 #> # A tibble: 339 × 19
 #>    season player    pfr_id tm      age pos       g    gs   att   yds    td   x1d
 #>     <int> <chr>     <chr>  <chr> <dbl> <chr> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>

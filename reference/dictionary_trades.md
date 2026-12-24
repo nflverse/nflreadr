@@ -15,4 +15,4 @@ An object of class `data.frame` with 11 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#trades>
+<https://nflverse.com/dictionary/#trades>

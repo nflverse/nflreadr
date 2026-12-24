@@ -15,7 +15,7 @@ An object of class `data.frame` with 29 rows and 5 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#ftn_charting>
+<https://nflverse.com/dictionary/#ftn_charting>
 
 Other ftn_charting:
 [`load_ftn_charting()`](https://nflreadr.nflverse.com/reference/load_ftn_charting.md)

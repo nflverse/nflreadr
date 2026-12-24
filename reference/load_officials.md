@@ -31,8 +31,8 @@ A tibble with one row per game per official.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#officials> for a web version of
-the dictionary
+<https://nflverse.com/dictionary/#officials> for a web version of the
+dictionary
 
 [`dictionary_officials`](https://nflreadr.nflverse.com/reference/dictionary_officials.md)
 for the data dictionary as bundled within the package
@@ -49,7 +49,7 @@ try({ # prevents cran errors
   load_officials()
 })
 #> ── nflverse officials ──────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-23 07:01:27 UTC
+#> ℹ Data updated: 2026-12-24 07:01:39 UTC
 #> # A tibble: 55,295 × 8
 #>    game_id   official_name position jersey_number official_id season season_type
 #>    <chr>     <chr>         <chr>            <int> <chr>        <int> <chr>      

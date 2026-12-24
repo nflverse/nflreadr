@@ -15,4 +15,4 @@ An object of class `data.frame` with 12 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#depth_charts>
+<https://nflverse.com/dictionary/#depth_charts>

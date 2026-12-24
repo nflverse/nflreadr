@@ -29,8 +29,8 @@ A tibble of week-level depth charts for each team.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#depth_charts> for a web version
-of the dictionary
+<https://nflverse.com/dictionary/#depth_charts> for a web version of the
+dictionary
 
 [`dictionary_depth_charts`](https://nflreadr.nflverse.com/reference/dictionary_depth_charts.md)
 for the data dictionary as bundled within the package

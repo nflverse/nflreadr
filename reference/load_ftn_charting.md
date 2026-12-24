@@ -41,7 +41,7 @@ Play-level manual charting data from FTN Data
 
 <https://ftnfantasy.com/stats/sports-data>
 
-<https://nflverse.github.io/dictionary/#ftn_charting> for the web data
+<https://nflverse.com/dictionary/#ftn_charting> for the web data
 dictionary
 
 Other ftn_charting:
@@ -59,7 +59,7 @@ FTN Data
   load_ftn_charting()
   })
 #> ── nflverse FTN Charting Data - please attribute to 'ftndata.com via nflverse' ─
-#> ℹ Data updated: 2026-12-23 05:00:51 UTC
+#> ℹ Data updated: 2026-12-24 01:00:55 UTC
 #> # A tibble: 37,857 × 29
 #>    ftn_game_id nflverse_game_id season  week ftn_play_id nflverse_play_id
 #>  *       <int> <chr>             <int> <int>       <int>            <int>

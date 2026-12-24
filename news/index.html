@@ -16,7 +16,7 @@
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link" href="../reference/index.html">Functions</a></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://nflverse.github.io/dictionary/">Dictionary</a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://nflverse.com/dictionary/">Dictionary</a></li>
 <li class="nav-item"><a class="nav-link" href="../articles/index.html">Articles</a></li>
 <li class="active nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><a class="external-link nav-link" href="https://discord.com/invite/5Er2FBnnQa"><span class="fa fab fa-discord fa-lg"></span></a></li>
@@ -35,7 +35,7 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="nflreadr-development-version">nflreadr (development version)<a class="anchor" aria-label="anchor" href="#nflreadr-development-version"></a></h2>
-<ul><li>The data dictionaries moved to the <a href="https://nflverse.github.io/dictionary/" class="external-link">nflverse data dictionary</a>. The dictionary vignettes are gone and their old web addresses redirect to it. The <code>dictionary_*</code> data frames are still part of the package.</li>
+<ul><li>The data dictionaries moved to the <a href="https://nflverse.com/dictionary/" class="external-link">nflverse data dictionary</a>. The dictionary vignettes are gone and their old web addresses redirect to it. The <code>dictionary_*</code> data frames are still part of the package.</li>
 <li>Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (<code>options(nflreadr.retry_max_tries)</code>). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and <code>options(nflreadr.download_failure = "error")</code> turns its warning and empty <code>data.table</code> into an error of class <code>nflreadr_download_error</code> or <code>nflreadr_read_error</code>. This affects <code><a href="../reference/load_from_url.html">load_from_url()</a></code>, all loaders, <code><a href="../reference/rds_from_url.html">rds_from_url()</a></code>, <code><a href="../reference/csv_from_url.html">csv_from_url()</a></code>, <code><a href="../reference/parquet_from_url.html">parquet_from_url()</a></code> and <code><a href="../reference/raw_from_url.html">raw_from_url()</a></code>. (<a href="https://github.com/nflverse/nflreadr/issues/332" class="external-link">#332</a>)</li>
 <li>
 <code><a href="../reference/clean_player_names.html">clean_player_names()</a></code> now also removes the suffixes “Jr” and “Sr” without a period, and curly apostrophes (e.g. in “Le’Veon Bell”). (<a href="https://github.com/nflverse/nflreadr/issues/351" class="external-link">#351</a>)</li>

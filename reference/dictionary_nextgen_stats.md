@@ -15,4 +15,4 @@ An object of class `data.frame` with 51 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#ngs_passing>
+<https://nflverse.com/dictionary/#ngs_passing>

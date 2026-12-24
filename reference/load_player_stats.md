@@ -46,8 +46,8 @@ and season summaries
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#player_stats_week> for a web
-version of the data dictionary
+<https://nflverse.com/dictionary/#player_stats_week> for a web version
+of the data dictionary
 
 [`dictionary_player_stats`](https://nflreadr.nflverse.com/reference/dictionary_player_stats.md)
 for the data dictionary
@@ -60,7 +60,7 @@ try({
   load_player_stats()
 })
 #> ── nflverse player stats: week level ───────────────────────────────────────────
-#> ℹ Data updated: 2026-12-22 10:02:10 UTC
+#> ℹ Data updated: 2026-12-23 10:03:00 UTC
 #> # A tibble: 15,504 × 150
 #>    player_id  player_name player_display_name position position_group
 #>    <chr>      <chr>       <chr>               <chr>    <chr>         

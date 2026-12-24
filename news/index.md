@@ -3,7 +3,7 @@
 ## nflreadr (development version)
 
 - The data dictionaries moved to the [nflverse data
-  dictionary](https://nflverse.github.io/dictionary/). The dictionary
+  dictionary](https://nflverse.com/dictionary/). The dictionary
   vignettes are gone and their old web addresses redirect to it. The
   `dictionary_*` data frames are still part of the package.
 - Downloads now retry network errors and the HTTP status codes 404, 408,

@@ -15,4 +15,4 @@ An object of class `data.frame` with 39 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#players>
+<https://nflverse.com/dictionary/#players>

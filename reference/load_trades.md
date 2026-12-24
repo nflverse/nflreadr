@@ -29,7 +29,7 @@ A tibble of game information for past and/or future games.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#trades> for a web version of the
+<https://nflverse.com/dictionary/#trades> for a web version of the
 dictionary
 
 [`dictionary_trades`](https://nflreadr.nflverse.com/reference/dictionary_trades.md)

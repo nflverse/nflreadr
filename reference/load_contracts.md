@@ -23,8 +23,8 @@ A tibble of active and non-active NFL player contracts.
 
 <https://overthecap.com/contract-history> for a web version of the data
 
-<https://nflverse.github.io/dictionary/#contracts> for a web version of
-the dictionary
+<https://nflverse.com/dictionary/#contracts> for a web version of the
+dictionary
 
 [`dictionary_contracts`](https://nflreadr.nflverse.com/reference/dictionary_contracts.md)
 for the data dictionary as bundled within the package
@@ -40,7 +40,7 @@ try({ # prevents cran errors
   load_contracts()
 })
 #> ── nflverse Historical Contract Data from OverTheCap.com ───────────────────────
-#> ℹ Data updated: 2026-12-23 07:01:42 UTC
+#> ℹ Data updated: 2026-12-24 07:01:43 UTC
 #> # A tibble: 54,325 × 26
 #>    player      position team  is_active year_signed years value   apy guaranteed
 #>    <chr>       <chr>    <chr> <lgl>           <int> <int> <dbl> <dbl>      <dbl>

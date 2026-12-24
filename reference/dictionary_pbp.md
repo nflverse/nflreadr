@@ -15,4 +15,4 @@ An object of class `data.frame` with 372 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#pbp>
+<https://nflverse.com/dictionary/#pbp>

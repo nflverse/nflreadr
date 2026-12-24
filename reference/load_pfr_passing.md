@@ -23,7 +23,7 @@ Reference.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#pfr_passing> for the web data
+<https://nflverse.com/dictionary/#pfr_passing> for the web data
 dictionary
 
 [`dictionary_pfr_passing`](https://nflreadr.nflverse.com/reference/dictionary_pfr_passing.md)
@@ -40,7 +40,7 @@ Issues with this data should be filed here:
 #> Warning: `load_pfr_passing()` has been deprecated, please use
 #> `load_pfr_advstats(stat_type = 'pass', summary_level = 'season')`
 #> ── nflverse advanced passing season stats via PFR ──────────────────────────────
-#> ℹ Data updated: 2026-12-23 06:02:02 UTC
+#> ℹ Data updated: 2026-12-24 06:01:45 UTC
 #> # A tibble: 949 × 37
 #>    player        team  pass_attempts throwaways spikes drops drop_pct bad_throws
 #>    <chr>         <chr>         <dbl>      <dbl>  <dbl> <dbl>    <dbl>      <dbl>

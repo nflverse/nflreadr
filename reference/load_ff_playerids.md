@@ -15,7 +15,7 @@ a dataframe of player IDs
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#ff_playerids> for the web data
+<https://nflverse.com/dictionary/#ff_playerids> for the web data
 dictionary
 
 Issues with this data should be filed here:
@@ -29,7 +29,7 @@ try({ # prevents cran errors
 load_ff_playerids()
 })
 #> ── nflverse (ffverse) player IDs ───────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-23 09:07:09 UTC
+#> ℹ Data updated: 2026-12-24 07:29:50 UTC
 #> # A tibble: 12,552 × 35
 #>    mfl_id sportradar_id  fantasypros_id gsis_id pff_id sleeper_id nfl_id espn_id
 #>    <chr>  <chr>          <chr>          <chr>   <chr>  <chr>      <chr>  <chr>  

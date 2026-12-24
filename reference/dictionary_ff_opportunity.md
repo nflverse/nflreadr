@@ -15,4 +15,4 @@ An object of class `data.frame` with 218 rows and 4 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#ff_opportunity_weekly>
+<https://nflverse.com/dictionary/#ff_opportunity_weekly>

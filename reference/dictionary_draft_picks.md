@@ -15,4 +15,4 @@ An object of class `data.frame` with 36 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#draft_picks>
+<https://nflverse.com/dictionary/#draft_picks>

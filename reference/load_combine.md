@@ -32,8 +32,8 @@ A tibble of NFL combine data provided by Pro Football Reference.
 Issues with this data should be filed here:
 <https://github.com/nflverse/nflverse-data>
 
-<https://nflverse.github.io/dictionary/#combine> for a web version of
-the dictionary
+<https://nflverse.com/dictionary/#combine> for a web version of the
+dictionary
 
 [`dictionary_combine`](https://nflreadr.nflverse.com/reference/dictionary_combine.md)
 for the data dictionary as bundled within the package

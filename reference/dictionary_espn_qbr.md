@@ -15,4 +15,4 @@ An object of class `data.frame` with 32 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#espn_qbr>
+<https://nflverse.com/dictionary/#espn_qbr>

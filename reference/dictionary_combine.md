@@ -15,4 +15,4 @@ An object of class `data.frame` with 18 rows and 3 columns.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#combine>
+<https://nflverse.com/dictionary/#combine>

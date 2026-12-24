@@ -29,8 +29,8 @@ A tibble of game information for past and/or future games.
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#schedules> for a web version of
-the data dictionary
+<https://nflverse.com/dictionary/#schedules> for a web version of the
+data dictionary
 
 [`dictionary_schedules`](https://nflreadr.nflverse.com/reference/dictionary_schedules.md)
 for the data dictionary as a dataframe
@@ -46,7 +46,7 @@ try({ # prevents cran errors
  load_schedules(2020)
 })
 #> ── nflverse games and schedules ────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-23 09:06:12 UTC
+#> ℹ Data updated: 2026-12-24 07:15:57 UTC
 #> # A tibble: 269 × 46
 #>    game_id  season game_type  week gameday weekday gametime away_team away_score
 #>    <chr>     <int> <chr>     <int> <chr>   <chr>   <chr>    <chr>          <int>

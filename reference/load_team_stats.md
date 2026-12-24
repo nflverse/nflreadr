@@ -41,8 +41,8 @@ and season summaries
 
 ## See also
 
-<https://nflverse.github.io/dictionary/#team_stats_week> for a web
-version of the data dictionary
+<https://nflverse.com/dictionary/#team_stats_week> for a web version of
+the data dictionary
 
 [`dictionary_team_stats`](https://nflreadr.nflverse.com/reference/dictionary_team_stats.md)
 for the data dictionary
@@ -55,7 +55,7 @@ try({
   load_team_stats()
 })
 #> ── nflverse team stats: week level ─────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-22 10:02:13 UTC
+#> ℹ Data updated: 2026-12-23 10:03:03 UTC
 #> # A tibble: 448 × 138
 #>    season  week team  season_type game_id     opponent_team completions attempts
 #>     <int> <int> <chr> <chr>       <chr>       <chr>               <int>    <int>
