@@ -16,7 +16,7 @@
 #'
 #' @return A tibble of NFL draft picks provided by Pro Football Reference.
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#draft_picks> for the web data dictionary
+#' @seealso <https://nflverse.com/dictionary/#draft_picks> for the web data dictionary
 #' @seealso [`dictionary_draft_picks`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

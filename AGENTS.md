@@ -14,7 +14,7 @@ nflreadr downloads nflverse data. It builds no data itself: nearly all data are 
 
 ### Data dictionaries
 
-The dictionaries are CSV/JSON files in `data-raw/` and are served as package data. The web version is <https://nflverse.github.io/dictionary/>, built from its own source in `nflverse/dictionary`: make changes there too. Read `data-raw/readme.md` before changing or adding one: after editing a file, rebuild the package data with the matching chunk of `data-raw/build_data_dictionaries.R`, and a new dictionary also needs a topic in `R/data.R`.
+The dictionaries are CSV/JSON files in `data-raw/` and are served as package data. The web version is <https://nflverse.com/dictionary/>, built from its own source in `nflverse/dictionary`: make changes there too. Read `data-raw/readme.md` before changing or adding one: after editing a file, rebuild the package data with the matching chunk of `data-raw/build_data_dictionaries.R`, and a new dictionary also needs a topic in `R/data.R`.
 
 `team_abbr_mapping` and `player_name_mapping` are built by `data-raw/build_teamplayer_mappings.R` (player names from `data-raw/clean_player_names.csv`). nflreadpy uses them too: after a change, tell the user to export them with `data-raw/data_export_for_nflreadpy.R`.
 

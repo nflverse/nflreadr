@@ -13,7 +13,7 @@
 #'
 #' @return a tibble of ESPN QBR data, summarized according to `summary_type`
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#espn_qbr> for a web version of the dictionary
+#' @seealso <https://nflverse.com/dictionary/#espn_qbr> for a web version of the dictionary
 #' @seealso [`dictionary_espn_qbr`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-qbr>
 #'

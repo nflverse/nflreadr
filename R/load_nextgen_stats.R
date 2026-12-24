@@ -28,7 +28,7 @@
 #' @seealso <https://nextgenstats.nfl.com/stats/receiving> for `stat_type = "receiving"`
 #' @seealso <https://nextgenstats.nfl.com/stats/rushing> for `stat_type = "rushing"`
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#ngs_passing> for a web version of the data dictionary
+#' @seealso <https://nflverse.com/dictionary/#ngs_passing> for a web version of the data dictionary
 #' @seealso [`dictionary_nextgen_stats`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

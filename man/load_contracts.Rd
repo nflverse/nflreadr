@@ -28,7 +28,7 @@ try({ # prevents cran errors
 \seealso{
 \url{https://overthecap.com/contract-history} for a web version of the data
 
-\url{https://nflverse.github.io/dictionary/#contracts} for a web version of the dictionary
+\url{https://nflverse.com/dictionary/#contracts} for a web version of the dictionary
 
 \code{\link{dictionary_contracts}} for the data dictionary as bundled within the package
 

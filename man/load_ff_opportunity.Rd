@@ -35,7 +35,7 @@ This function downloads precomputed expected points data from \href{https://ffop
 \seealso{
 \url{https://ffopportunity.ffverse.com} for more on the package, data, and modelling
 
-\url{https://nflverse.github.io/dictionary/#ff_opportunity_weekly} for the web data dictionary
+\url{https://nflverse.com/dictionary/#ff_opportunity_weekly} for the web data dictionary
 
 \code{\link{dictionary_ff_opportunity}} for the data dictionary bundled as a package data frame
 

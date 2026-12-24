@@ -8,7 +8,7 @@
 #'
 #' @return A tibble of game information for past and/or future games.
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#schedules> for a web version of the data dictionary
+#' @seealso <https://nflverse.com/dictionary/#schedules> for a web version of the data dictionary
 #' @seealso [`dictionary_schedules`] for the data dictionary as a dataframe
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nfldata>
 #'

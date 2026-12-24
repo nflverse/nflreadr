@@ -14,6 +14,6 @@ dictionary_rosters
 A dataframe containing the data dictionary for \code{\link[=load_rosters]{load_rosters()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#rosters}
+\url{https://nflverse.com/dictionary/#rosters}
 }
 \keyword{datasets}

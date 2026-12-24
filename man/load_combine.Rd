@@ -33,7 +33,7 @@ try({ # prevents cran errors
 \seealso{
 Issues with this data should be filed here: \url{https://github.com/nflverse/nflverse-data}
 
-\url{https://nflverse.github.io/dictionary/#combine} for a web version of the dictionary
+\url{https://nflverse.com/dictionary/#combine} for a web version of the dictionary
 
 \code{\link{dictionary_combine}} for the data dictionary as bundled within the package
 }

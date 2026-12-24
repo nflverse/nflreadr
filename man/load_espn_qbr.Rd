@@ -32,7 +32,7 @@ Load ESPN's QBR
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#espn_qbr} for a web version of the dictionary
+\url{https://nflverse.com/dictionary/#espn_qbr} for a web version of the dictionary
 
 \code{\link{dictionary_espn_qbr}} for the data dictionary as bundled within the package
 

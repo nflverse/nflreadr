@@ -14,6 +14,6 @@ dictionary_combine
 A dataframe containing the data dictionary for \code{\link[=load_combine]{load_combine()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#combine}
+\url{https://nflverse.com/dictionary/#combine}
 }
 \keyword{datasets}

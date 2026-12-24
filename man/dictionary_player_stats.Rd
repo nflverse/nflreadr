@@ -14,6 +14,6 @@ dictionary_player_stats
 A dataframe containing the data dictionary for \code{\link[=load_player_stats]{load_player_stats()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#player_stats_week}
+\url{https://nflverse.com/dictionary/#player_stats_week}
 }
 \keyword{datasets}

@@ -24,7 +24,7 @@ starting with the 2019 season.
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#pfr_passing} for the web data dictionary
+\url{https://nflverse.com/dictionary/#pfr_passing} for the web data dictionary
 
 \code{\link{dictionary_pfr_passing}} for the data dictionary as bundled within the package
 

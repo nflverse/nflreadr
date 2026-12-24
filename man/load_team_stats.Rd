@@ -40,7 +40,7 @@ try({
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#team_stats_week}
+\url{https://nflverse.com/dictionary/#team_stats_week}
 for a web version of the data dictionary
 
 \code{\link{dictionary_team_stats}} for the data dictionary

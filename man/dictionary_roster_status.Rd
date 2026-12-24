@@ -14,6 +14,6 @@ dictionary_roster_status
 A dictionary translating the shorthand roster status to more verbose explanations of what each status indicates.
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#rosters.status}
+\url{https://nflverse.com/dictionary/#rosters.status}
 }
 \keyword{datasets}

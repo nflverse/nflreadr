@@ -16,7 +16,7 @@
 #'
 #' @return a tibble of season-level injury report data.
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#injuries> for a web version of the dictionary
+#' @seealso <https://nflverse.com/dictionary/#injuries> for a web version of the dictionary
 #' @seealso [`dictionary_injuries`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

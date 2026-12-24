@@ -37,7 +37,7 @@ reference:
   - starts_with("load_ff_")
 - title: Data Dictionaries
   desc: >
-    The web version is the [nflverse data dictionary](https://nflverse.github.io/dictionary/).
+    The web version is the [nflverse data dictionary](https://nflverse.com/dictionary/).
   contents:
   - starts_with("dictionary_")
 - title: Loading raw data
@@ -98,7 +98,7 @@ navbar:
       href: reference/index.html
     dictionary:
       text: "Dictionary"
-      href: https://nflverse.github.io/dictionary/
+      href: https://nflverse.com/dictionary/
     articles:
       text: "Articles"
       href: articles/index.html

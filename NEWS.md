@@ -1,6 +1,6 @@
 # nflreadr (development version)
 
-- The data dictionaries moved to the [nflverse data dictionary](https://nflverse.github.io/dictionary/). The dictionary vignettes are gone and their old web addresses redirect to it. The `dictionary_*` data frames are still part of the package.
+- The data dictionaries moved to the [nflverse data dictionary](https://nflverse.com/dictionary/). The dictionary vignettes are gone and their old web addresses redirect to it. The `dictionary_*` data frames are still part of the package.
 - Downloads now retry network errors and the HTTP status codes 404, 408, 429, 500, 502, 503 and 504, with up to three tries by default (`options(nflreadr.retry_max_tries)`). GitHub sometimes answers 404 for a release asset for a moment. A download or read that still fails is no longer cached, and `options(nflreadr.download_failure = "error")` turns its warning and empty `data.table` into an error of class `nflreadr_download_error` or `nflreadr_read_error`. This affects `load_from_url()`, all loaders, `rds_from_url()`, `csv_from_url()`, `parquet_from_url()` and `raw_from_url()`. (#332)
 - `clean_player_names()` now also removes the suffixes "Jr" and "Sr" without a period, and curly apostrophes (e.g. in "Le’Veon Bell"). (#351)
 - `clean_player_names()` now converts "Elerson G. Smith" to "Elerson Smith". The period kept the name from matching its entry in `player_name_mapping`.

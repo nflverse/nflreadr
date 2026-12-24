@@ -12,7 +12,7 @@
 #' })
 #' }
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#ff_playerids> for the web data dictionary
+#' @seealso <https://nflverse.com/dictionary/#ff_playerids> for the web data dictionary
 #' @seealso Issues with this data should be filed here: <https://github.com/dynastyprocess/data>
 #'
 #' @export
@@ -40,7 +40,7 @@ load_ff_playerids <- function() {
 #' })
 #' }
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#ff_rankings> for the web data dictionary
+#' @seealso <https://nflverse.com/dictionary/#ff_rankings> for the web data dictionary
 #' @seealso <https://www.fantasypros.com> for the source of data
 #' @seealso Issues with this data should be filed here: <https://github.com/dynastyprocess/data>
 #'
@@ -82,7 +82,7 @@ load_ff_rankings <- function(type = c("draft", "week", "all")) {
 #' @return Precomputed expected fantasy points data from the ffopportunity automated releases.
 #'
 #' @seealso <https://ffopportunity.ffverse.com> for more on the package, data, and modelling
-#' @seealso <https://nflverse.github.io/dictionary/#ff_opportunity_weekly> for the web data dictionary
+#' @seealso <https://nflverse.com/dictionary/#ff_opportunity_weekly> for the web data dictionary
 #' @seealso [`dictionary_ff_opportunity`] for the data dictionary bundled as a package data frame
 #' @seealso Issues with this data should be filed here: <https://github.com/ffverse/ffopportunity>
 #'

@@ -14,6 +14,6 @@ dictionary_pfr_passing
 A dataframe containing the data dictionary for \code{\link[=load_pfr_passing]{load_pfr_passing()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#pfr_passing}
+\url{https://nflverse.com/dictionary/#pfr_passing}
 }
 \keyword{datasets}
