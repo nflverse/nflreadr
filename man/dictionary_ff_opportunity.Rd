@@ -14,6 +14,6 @@ dictionary_ff_opportunity
 A dataframe containing the data dictionary for \code{\link[=load_ff_opportunity]{load_ff_opportunity()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#ff_opportunity_weekly}
+\url{https://nflverse.com/dictionary/#ff_opportunity_weekly}
 }
 \keyword{datasets}

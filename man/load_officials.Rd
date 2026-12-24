@@ -31,7 +31,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#officials} for a web version of the dictionary
+\url{https://nflverse.com/dictionary/#officials} for a web version of the dictionary
 
 \code{\link{dictionary_officials}} for the data dictionary as bundled within the package
 

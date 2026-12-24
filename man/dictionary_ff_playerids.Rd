@@ -14,6 +14,6 @@ dictionary_ff_playerids
 A dataframe containing the data dictionary for \code{\link[=load_ff_playerids]{load_ff_playerids()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#ff_playerids}
+\url{https://nflverse.com/dictionary/#ff_playerids}
 }
 \keyword{datasets}

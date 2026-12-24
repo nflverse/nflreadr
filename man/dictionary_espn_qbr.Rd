@@ -14,6 +14,6 @@ dictionary_espn_qbr
 A dataframe containing the data dictionary for \code{\link[=load_espn_qbr]{load_espn_qbr()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#espn_qbr}
+\url{https://nflverse.com/dictionary/#espn_qbr}
 }
 \keyword{datasets}

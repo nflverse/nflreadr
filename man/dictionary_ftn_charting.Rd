@@ -14,7 +14,7 @@ dictionary_ftn_charting
 A dataframe containing the data dictionary for \code{\link[=load_ftn_charting]{load_ftn_charting()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#ftn_charting}
+\url{https://nflverse.com/dictionary/#ftn_charting}
 
 Other ftn_charting:
 \code{\link[=load_ftn_charting]{load_ftn_charting()}}

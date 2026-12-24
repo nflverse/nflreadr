@@ -14,6 +14,6 @@ dictionary_injuries
 A dataframe containing the data dictionary for \code{\link[=load_injuries]{load_injuries()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#injuries}
+\url{https://nflverse.com/dictionary/#injuries}
 }
 \keyword{datasets}

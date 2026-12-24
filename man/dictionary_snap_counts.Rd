@@ -14,6 +14,6 @@ dictionary_snap_counts
 A dataframe containing the data dictionary for \code{\link[=load_snap_counts]{load_snap_counts()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#snap_counts}
+\url{https://nflverse.com/dictionary/#snap_counts}
 }
 \keyword{datasets}

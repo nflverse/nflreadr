@@ -2,7 +2,7 @@
 
 This section of the repository hosts data dictionary CSVs for nflverse data. These get served as package data to nflreadr users (i.e. running `nflreadr::dictionary_pbp` returns a dataframe).
 
-The web version is the [nflverse data dictionary](https://nflverse.github.io/dictionary/). It is built from its own source in [nflverse/dictionary](https://github.com/nflverse/dictionary), not from these CSVs, so corrections should be made there too.
+The web version is the [nflverse data dictionary](https://nflverse.com/dictionary/). It is built from its own source in [nflverse/dictionary](https://github.com/nflverse/dictionary), not from these CSVs, so corrections should be made there too.
 
 ## Updating a dictionary
 

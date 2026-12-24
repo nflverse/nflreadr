@@ -89,7 +89,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#pfr_passing} for the web
+\url{https://nflverse.com/dictionary/#pfr_passing} for the web
 data dictionary of the season level passing data. The other combinations
 don't have a dictionary yet.
 

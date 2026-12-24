@@ -16,7 +16,7 @@
 #'
 #' @return A tibble of season-level roster data.
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#rosters> for a web version of the data dictionary
+#' @seealso <https://nflverse.com/dictionary/#rosters> for a web version of the data dictionary
 #' @seealso [`dictionary_rosters`] for the data dictionary as a dataframe
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'

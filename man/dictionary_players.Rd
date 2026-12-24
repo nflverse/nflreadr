@@ -14,6 +14,6 @@ dictionary_players
 A dataframe containing the data dictionary for \code{\link[=load_players]{load_players()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#players}
+\url{https://nflverse.com/dictionary/#players}
 }
 \keyword{datasets}

@@ -46,7 +46,7 @@ try({ # prevents cran errors
 
 \url{https://nextgenstats.nfl.com/stats/rushing} for \code{stat_type = "rushing"}
 
-\url{https://nflverse.github.io/dictionary/#ngs_passing} for a web version of the data dictionary
+\url{https://nflverse.com/dictionary/#ngs_passing} for a web version of the data dictionary
 
 \code{\link{dictionary_nextgen_stats}} for the data dictionary as bundled within the package
 

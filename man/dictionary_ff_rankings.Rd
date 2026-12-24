@@ -14,6 +14,6 @@ dictionary_ff_rankings
 A dataframe containing the data dictionary for \code{\link[=load_ff_rankings]{load_ff_rankings()}}
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#ff_rankings}
+\url{https://nflverse.com/dictionary/#ff_rankings}
 }
 \keyword{datasets}

@@ -21,7 +21,7 @@
 #' @return A tibble of player statistics that aims to match NFL official box
 #' scores and season summaries
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#player_stats_week>
+#' @seealso <https://nflverse.com/dictionary/#player_stats_week>
 #' for a web version of the data dictionary
 #' @seealso [`dictionary_player_stats`] for the data dictionary
 #'
@@ -72,7 +72,7 @@ load_player_stats <- function(
 #' @return A tibble of team statistics that aims to match NFL official box scores
 #' and season summaries
 #'
-#' @seealso <https://nflverse.github.io/dictionary/#team_stats_week>
+#' @seealso <https://nflverse.com/dictionary/#team_stats_week>
 #' for a web version of the data dictionary
 #' @seealso [`dictionary_team_stats`] for the data dictionary
 #'

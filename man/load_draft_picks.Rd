@@ -31,7 +31,7 @@ try({ # prevents cran errors
 
 }
 \seealso{
-\url{https://nflverse.github.io/dictionary/#draft_picks} for the web data dictionary
+\url{https://nflverse.com/dictionary/#draft_picks} for the web data dictionary
 
 \code{\link{dictionary_draft_picks}} for the data dictionary as bundled within the package
 

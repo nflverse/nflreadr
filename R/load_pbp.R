@@ -16,7 +16,7 @@
 #'   load_pbp(2019:2020)
 #' })
 #' }
-#' @seealso <https://nflverse.github.io/dictionary/#pbp> for a web version of the data dictionary
+#' @seealso <https://nflverse.com/dictionary/#pbp> for a web version of the data dictionary
 #' @seealso [`dictionary_pbp`] for the data dictionary bundled as a package dataframe
 #' @seealso <https://nflfastr.com/reference/build_nflfastR_pbp.html> for the nflfastR function `nflfastR::build_nflfastR_pbp()`
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-pbp>
