@@ -11,7 +11,8 @@
 #' @param seasons a numeric vector of seasons to return, data available since
 #' 1990. Defaults to latest season available. If `TRUE`, returns all available
 #' data. A season is the league year, which starts in March, so transactions in
-#' January and February usually belong to the previous season.
+#' January and February usually belong to the previous season. A new season is
+#' available from March 15, even if the league year starts a few days earlier.
 #' @param file_type One of `c("rds", "csv", "parquet")`. Can also be set globally with
 #' `options(nflreadr.prefer)`
 #'
