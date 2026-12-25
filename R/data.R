@@ -118,6 +118,13 @@
 #' @seealso <https://nflverse.com/dictionary/#trades>
 "dictionary_trades"
 
+#' Data Dictionary: Transactions
+#'
+#' A dataframe containing the data dictionary for [`load_transactions()`]
+#'
+#' @seealso <https://nflverse.com/dictionary/#transactions>
+"dictionary_transactions"
+
 #' Data Dictionary: Officials
 #'
 #' A dataframe containing the data dictionary for [`load_officials()`]
