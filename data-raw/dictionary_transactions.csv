@@ -1,0 +1,13 @@
+field,data_type,description
+season,integer,"4 digit number indicating the league year of the transaction. It starts in March, before 2010 often in February, and in 2011 only at the end of July because of the lockout. Transactions before the start belong to the previous season."
+date,Date,"Date of the transaction."
+transaction_type,character,"Group of the transaction: signings, trades, waivers, reserve-list, terminations (veterans released without waivers) or other (suspension lifted or roster exemption)."
+transaction_code,character,"Code of the transaction, one for each description, e.g. WA02. The codes are explained at https://nflverse.com/dictionary/#transactions."
+description,character,"Description of the transaction as in the source, one for each transaction_code, e.g. Waived, No Recall."
+gsis_id,character,"Game Stats and Info Service ID: the primary ID for play-by-play data. Missing for some players, mostly before 2007. Use esb_id for them."
+esb_id,character,"Player ID for Elias Sports Bureau. Always available."
+full_name,character,"Full name of player"
+first_name,character,"First name of player"
+last_name,character,"Last name of player"
+from_team,character,"Team that the player was with. NA if he had no team, e.g. for free agents. The same as to_team if he doesn't change teams, e.g. when he is waived or moves to a reserve list. Always the current abbreviation of the franchise, also in old seasons."
+to_team,character,"Team that the player is with after the transaction. NA if he has none, e.g. after he cleared waivers. See from_team."
