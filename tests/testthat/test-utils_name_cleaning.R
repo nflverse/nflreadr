@@ -145,6 +145,14 @@ test_that("cleaning doesn't change the names in player_name_mapping before the l
   )
 })
 
+test_that("cleaning repeated player names preserves order and missing values", {
+  names <- c("Mitch Trubisky", NA, "A.J. Green", "Mitch Trubisky", NA)
+  expect_identical(
+    clean_player_names(names, lowercase = TRUE),
+    c("mitchell trubisky", NA, "aj green", "mitchell trubisky", NA)
+  )
+})
+
 test_that("all caps names with suffix are cleaned correctly", {
   p <- c("LENO JR., CHARLES")
 
