@@ -5,6 +5,7 @@
 - `clean_player_names()` now also removes the suffixes "Jr" and "Sr" without a period, and curly apostrophes (e.g. in "Le’Veon Bell"). (#351)
 - `clean_player_names()` now converts "Elerson G. Smith" to "Elerson Smith". The period kept the name from matching its entry in `player_name_mapping`.
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
+- `load_contracts()` no longer accepts `"csv"` through `file_type` or `options(nflreadr.prefer)`. The CSV export omits nested columns. Previously, requesting CSV resulted in a 404 error. (#356)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)
 - `load_depth_charts()` now respects `file_type` and `options(nflreadr.prefer)`. It always downloaded rds files, although the release also has parquet and csv files for every season.
