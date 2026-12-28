@@ -1,8 +1,9 @@
 #' Load Depth Charts
 #'
-#' @description Loads NFL team depth charts back to 2001. Through 2024,
-#' depth charts use `week`. Starting in 2025, each update has a timestamp
-#' in `dt` instead of a week number.
+#' @description Loads NFL team depth charts back to 2001. The data source
+#' changed after the 2024 season, so the columns differ: through 2024, depth
+#' charts are assigned to a `week`. Starting in 2025, each update has a
+#' timestamp in `dt` instead, and most other columns have different names.
 #'
 #' @param seasons a numeric vector specifying what seasons to return, if `TRUE` returns all available data. Defaults to latest season with available rosters.
 #' @param file_type One of `c("rds", "csv", "parquet")`. Can also be set globally with
