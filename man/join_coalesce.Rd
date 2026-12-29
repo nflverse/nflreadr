@@ -12,25 +12,23 @@ join_coalesce(
   ...,
   by.x = NULL,
   by.y = NULL,
-  sort = TRUE,
-  incomparables = c(NA, NaN)
+  sort = TRUE
 )
 }
 \arguments{
-\item{x, y}{dataframes. Will be coerced to data.table}
+\item{x, y}{dataframes, including tibbles and data.tables}
 
 \item{by}{keys to join on, as a plain or named character vector}
 
 \item{type}{one of "left" (all rows of x and matching rows of y),
 "inner" (matching rows of x and y), "full" (all rows of x and y)}
 
-\item{...}{other args passed to \code{merge.data.frame()}}
+\item{...}{these dots are for future extensions and must be empty}
 
 \item{by.x, by.y}{alternate form of keys to join on - if provided, will override \code{by}.}
 
-\item{sort}{whether to sort output by the join keys}
-
-\item{incomparables}{keys to NOT match on, i.e. NA should not match on NA.}
+\item{sort}{whether to sort output by the join keys. If \code{FALSE}, rows keep
+the order of x. Rows that are only in y come last.}
 }
 \value{
 a data.frame joining x and y dataframes together, with every column from
@@ -39,7 +37,8 @@ both x and y and patching NA values in x with those in y.
 \description{
 EXPERIMENTAL! This function joins two dataframes together by key, and then coalesces any
 columns that have shared names (i.e. fills in NAs). A utility function primarily
-used internally within nflverse to help build player IDs
+used internally within nflverse to help build player IDs. Rows with NA in any
+join key never match.
 }
 \examples{
 \dontshow{.for_cran()}
