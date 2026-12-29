@@ -82,6 +82,11 @@
   now downloads from the `trades` release of nflverse-data instead of
   the nfldata repository, and respects `file_type` and
   `options(nflreadr.prefer)`. It always downloaded the rds file.
+- [`load_transactions()`](https://nflreadr.nflverse.com/reference/load_transactions.md)
+  is new. It loads player transactions since 1990: signings, trades,
+  waivers, reserve list moves, terminations and others. Added the data
+  dictionary `dictionary_transactions`.
+  ([\#355](https://github.com/nflverse/nflreadr/issues/355))
 - `nflverse_download(use_hive = TRUE)`, the default for parquet and csv,
   now skips files that combine all seasons of a dataset when the release
   has its season files, because

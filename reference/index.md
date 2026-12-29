@@ -24,6 +24,8 @@
   : Load Officials
 - [`load_trades()`](https://nflreadr.nflverse.com/reference/load_trades.md)
   : Load Trades
+- [`load_transactions()`](https://nflreadr.nflverse.com/reference/load_transactions.md)
+  : Load Transactions
 - [`load_draft_picks()`](https://nflreadr.nflverse.com/reference/load_draft_picks.md)
   : Load Draft Picks from PFR
 - [`load_combine()`](https://nflreadr.nflverse.com/reference/load_combine.md)
@@ -111,6 +113,8 @@ dictionary](https://nflverse.com/dictionary/).
   : Data Dictionary: Team Stats
 - [`dictionary_trades`](https://nflreadr.nflverse.com/reference/dictionary_trades.md)
   : Data Dictionary: Trades
+- [`dictionary_transactions`](https://nflreadr.nflverse.com/reference/dictionary_transactions.md)
+  : Data Dictionary: Transactions
 
 ## Loading raw data
 

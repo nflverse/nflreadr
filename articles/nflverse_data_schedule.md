@@ -102,6 +102,10 @@ on the status page.
 same daily workflow. Rosters and depth charts update throughout the
 year, injuries only during the season.
 
+[Transactions](https://nflreadr.nflverse.com/reference/load_transactions.html)
+are updated in the same runs. Every run rebuilds the whole current
+season, so late corrections of the source are included.
+
 Please note that the depth chart data source has changed after the 2024
 season. From 2025 onwards, depth charts are not assigned a week.
 Instead, each update provides a new ISO8601-formatted timestamp that

@@ -38,21 +38,21 @@ try({ # prevents cran errors
 load_ff_rankings()
 })
 #> ── nflverse FP expert rankings ─────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-24 07:29:51 UTC
-#> # A tibble: 5,871 × 25
+#> ℹ Data updated: 2026-12-29 14:13:13 UTC
+#> # A tibble: 5,830 × 25
 #>    fp_page   page_type ecr_type player id    pos   team    ecr    sd  best worst
 #>    <chr>     <chr>     <chr>    <chr>  <chr> <chr> <chr> <dbl> <dbl> <dbl> <dbl>
-#>  1 /nfl/ran… dynasty-… dp       Kyle … 23494 DB    BAL    1.67  1.49     1     5
-#>  2 /nfl/ran… dynasty-… dp       Nick … 27053 DB    SEA    2.17  0.69     1     3
-#>  3 /nfl/ran… dynasty-… dp       Derwi… 17310 DB    LAC    4.83  1.34     3     7
-#>  4 /nfl/ran… dynasty-… dp       Budda… 16733 DB    ARI    6.5   1.61     5     9
-#>  5 /nfl/ran… dynasty-… dp       Tykee… 23751 DB    TB     8.5   4.46     3    17
-#>  6 /nfl/ran… dynasty-… dp       Nick … 24198 DB    WAS    9.5   6.97     2    21
-#>  7 /nfl/ran… dynasty-… dp       Jessi… 17544 DB    JAC   12.3   5.19     7    23
-#>  8 /nfl/ran… dynasty-… dp       Kam C… 19459 DB    LAR   12.7   9.25     3    25
-#>  9 /nfl/ran… dynasty-… dp       Talan… 22817 DB    DEN   13.2   2.85    10    19
-#> 10 /nfl/ran… dynasty-… dp       Antoi… 19266 DB    TB    13.8  11.0      6    37
-#> # ℹ 5,861 more rows
+#>  1 /nfl/ran… dynasty-… dp       Kyle … 23494 DB    BAL     2.5   1.5     1     4
+#>  2 /nfl/ran… dynasty-… dp       Nick … 24198 DB    WAS     3.5   0.5     3     4
+#>  3 /nfl/ran… dynasty-… dp       Nick … 27053 DB    SEA     7     5       2    12
+#>  4 /nfl/ran… dynasty-… dp       Budda… 16733 DB    ARI     7.5   0.5     7     8
+#>  5 /nfl/ran… dynasty-… dp       Tykee… 23751 DB    TB      8     2       6    10
+#>  6 /nfl/ran… dynasty-… dp       Brian… 25235 DB    DET    12    10       2    22
+#>  7 /nfl/ran… dynasty-… dp       Quent… 24302 DB    LAR    12.5   3.5     9    16
+#>  8 /nfl/ran… dynasty-… dp       Dillo… 27967 DB    CHI    14    13       1    27
+#>  9 /nfl/ran… dynasty-… dp       Jessi… 17544 DB    JAC    14     7       7    21
+#> 10 /nfl/ran… dynasty-… dp       Jerem… 19429 DB    LV     14.5   1.5    13    16
+#> # ℹ 5,820 more rows
 #> # ℹ 14 more variables: sportsdata_id <chr>, player_filename <chr>,
 #> #   yahoo_id <chr>, cbs_id <chr>, player_owned_avg <dbl>,
 #> #   player_owned_espn <dbl>, player_owned_yahoo <dbl>, player_image_url <chr>,

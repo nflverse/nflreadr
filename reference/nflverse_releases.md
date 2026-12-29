@@ -31,20 +31,20 @@ try( # avoids cran failures, can skip in normal usage
 nflverse_releases()
 )
 #> ── nflverse release listing ────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-24 07:30:22 UTC
-#> # A tibble: 25 × 8
+#> ℹ Data updated: 2026-12-29 14:13:44 UTC
+#> # A tibble: 26 × 8
 #>    release_name   release_description timestamp   rds parquet   csv csv_gz   zip
 #>    <chr>          <chr>               <chr>     <int>   <int> <int>  <int> <int>
 #>  1 schedules      NFL game/schedule … 2026-12-…     1       1     1      1     0
-#>  2 rosters        Roster data, acces… 2026-12-…   107     107   107     29     0
-#>  3 weekly_rosters Week-level rosters… 2026-12-…    25      25    25     25     0
-#>  4 contracts      OverTheCap contrac… 2026-12-…     2       1     0      0     0
-#>  5 depth_charts   Depth chart data, … 2026-12-…    26      26    26      3     0
-#>  6 officials      Officials assigned… 2026-12-…     1       1     1      1     0
-#>  7 injuries       Injuries data, acc… 2026-12-…    18      18    18      4     0
-#>  8 nextgen_stats  NFL Next Gen Stats… 2026-12-…     3       3     3      3     0
-#>  9 players_compo… Component files fo… 2026-12-…     2       2     2      2     0
-#> 10 pfr_advstats   PFR Adv Stats data… 2026-12-…    76      40    40     16     0
-#> # ℹ 15 more rows
+#>  2 pfr_advstats   PFR Adv Stats data… 2026-12-…    76      40    40     16     0
+#>  3 espn_data      ESPN Stats          2026-12-…     2       2     2      2     0
+#>  4 snap_counts    Snap counts data, … 2026-12-…    30      30    31     30     0
+#>  5 stats_team     Team stats in diff… 2026-12-…   111     111   111    111     0
+#>  6 stats_player   Player stats in di… 2026-12-…   111     111   111    111     0
+#>  7 pbp            Play by play data,… 2026-12-…    28      28    28     28    23
+#>  8 players        Player information… 2026-12-…     1       1     1      1     0
+#>  9 rosters        Roster data, acces… 2026-12-…   107     107   107     29     0
+#> 10 weekly_rosters Week-level rosters… 2026-12-…    25      25    25     25     0
+#> # ℹ 16 more rows
 # }
 ```

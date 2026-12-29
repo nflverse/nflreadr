@@ -62,6 +62,7 @@
 <url><loc>https://nflreadr.nflverse.com/reference/dictionary_snap_counts.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/dictionary_team_stats.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/dictionary_trades.html</loc></url>
+<url><loc>https://nflreadr.nflverse.com/reference/dictionary_transactions.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/dot-for_cran.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/dot-sitrep_pkg_deps.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/dot-sitrep_pkg_opts.html</loc></url>
@@ -95,6 +96,7 @@
 <url><loc>https://nflreadr.nflverse.com/reference/load_team_stats.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/load_teams.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/load_trades.html</loc></url>
+<url><loc>https://nflreadr.nflverse.com/reference/load_transactions.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/nflreadr-package.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/nflverse_data-class.html</loc></url>
 <url><loc>https://nflreadr.nflverse.com/reference/nflverse_data_timezone.html</loc></url>

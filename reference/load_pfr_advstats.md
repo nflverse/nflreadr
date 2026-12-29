@@ -113,21 +113,21 @@ try({ # prevents cran errors
   load_pfr_advstats(stat_type = "rush", summary_level = "season")
 })
 #> ── nflverse advanced rushing season stats via PFR ──────────────────────────────
-#> ℹ Data updated: 2026-12-24 06:01:14 UTC
-#> # A tibble: 339 × 19
+#> ℹ Data updated: 2026-12-29 12:02:16 UTC
+#> # A tibble: 351 × 19
 #>    season player    pfr_id tm      age pos       g    gs   att   yds    td   x1d
 #>     <int> <chr>     <chr>  <chr> <dbl> <chr> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>
-#>  1   2026 James Co… CookJ… BUF      27 RB       14    14   290  1441    NA    79
-#>  2   2026 Jahmyr G… GibbJ… DET      24 RB       13    13   286  1470    NA    86
-#>  3   2026 Chuba Hu… HubbC… CAR      27 RB       14    14   274  1354    NA    81
-#>  4   2026 Tony Pol… PollT… TEN      29 RB       14    14   263  1123    NA    61
-#>  5   2026 Bijan Ro… RobiB… ATL      24 RB       14    14   258  1219    NA    63
-#>  6   2026 Jonathan… TaylJ… IND      27 RB       14    14   251  1016    NA    53
-#>  7   2026 Bucky Ir… IrviB… TB       24 RB       13    13   247  1170    NA    60
-#>  8   2026 Javonte … WillJ… DAL      26 RB       14    14   246   957    NA    51
-#>  9   2026 Derrick … HenrD… BAL      32 RB       14    14   243   942    NA    48
-#> 10   2026 Kenneth … WalkK… KC       26 RB       11    11   223  1104    NA    63
-#> # ℹ 329 more rows
+#>  1   2026 Jahmyr G… GibbJ… DET      24 RB       14    14   311  1564    NA    91
+#>  2   2026 James Co… CookJ… BUF      27 RB       15    15   306  1497    NA    82
+#>  3   2026 Chuba Hu… HubbC… CAR      27 RB       15    15   301  1478    NA    85
+#>  4   2026 Tony Pol… PollT… TEN      29 RB       15    15   282  1174    NA    64
+#>  5   2026 Jonathan… TaylJ… IND      27 RB       15    15   264  1078    NA    56
+#>  6   2026 Derrick … HenrD… BAL      32 RB       15    15   260   966    NA    49
+#>  7   2026 Bijan Ro… RobiB… ATL      24 RB       14    14   258  1219    NA    63
+#>  8   2026 Javonte … WillJ… DAL      26 RB       15    15   257   999    NA    54
+#>  9   2026 Bucky Ir… IrviB… TB       24 RB       13    13   247  1170    NA    60
+#> 10   2026 Kenneth … WalkK… KC       26 RB       12    12   243  1169    NA    69
+#> # ℹ 341 more rows
 #> # ℹ 7 more variables: ybc <dbl>, ybc_att <dbl>, yac <dbl>, yac_att <dbl>,
 #> #   brk_tkl <dbl>, att_br <dbl>, loaded <date>
 # }
