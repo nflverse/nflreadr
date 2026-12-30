@@ -46,12 +46,13 @@ There are three ways to obtain nflverse pbp data.
     on the same schedule (i.e. within 15 minutes after a game has
     ended).
 
-In all cases, it is recommended to update the data again during the
-night from Wednesday to Thursday in order to also receive the stat
-corrections that the NFL will incorporate from Monday to Wednesday at
-the latest. -\> Thursday’s
+In all cases, we recommend updating the data again on Thursday, after
+the morning update (it starts at 5 AM New York time). By then, it
+includes the stat corrections that the NFL usually makes from Monday to
+Wednesday, so Thursday’s
 [`load_pbp()`](https://nflreadr.nflverse.com/reference/load_pbp.md) is
-the cleanest data we have.
+the cleanest data we have. Later corrections follow with the update a
+week later.
 
 ## nflverse Player and Team Stats
 
