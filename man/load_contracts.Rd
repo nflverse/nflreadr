@@ -7,8 +7,9 @@
 load_contracts(file_type = getOption("nflreadr.prefer", default = "rds"))
 }
 \arguments{
-\item{file_type}{One of \code{"rds"}, \code{"csv"}, or \code{"parquet"}.
-Can also be set globally with options(nflreadr.prefer)}
+\item{file_type}{One of \code{"rds"} or \code{"parquet"}. CSV is unsupported because
+the CSV export omits nested columns. Can also be set globally with
+\code{options(nflreadr.prefer)}.}
 }
 \value{
 A tibble of active and non-active NFL player contracts.
