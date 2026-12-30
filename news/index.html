@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9015</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9016</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -41,6 +41,8 @@
 <code><a href="../reference/clean_player_names.html">clean_player_names()</a></code> now also removes the suffixes “Jr” and “Sr” without a period, and curly apostrophes (e.g. in “Le’Veon Bell”). (<a href="https://github.com/nflverse/nflreadr/issues/351" class="external-link">#351</a>)</li>
 <li>
 <code><a href="../reference/clean_player_names.html">clean_player_names()</a></code> now converts “Elerson G. Smith” to “Elerson Smith”. The period kept the name from matching its entry in <code>player_name_mapping</code>.</li>
+<li>
+<code><a href="../reference/clean_player_names.html">clean_player_names()</a></code> is now much faster for vectors with many repeated names, such as weekly rosters. (<a href="https://github.com/nflverse/nflreadr/issues/357" class="external-link">#357</a>)</li>
 <li>
 <code>clean_team_abbrs</code> now converts <code>"AZ"</code> to <code>"ARI"</code>. (<a href="https://github.com/nflverse/nflreadr/issues/312" class="external-link">#312</a>)</li>
 <li>

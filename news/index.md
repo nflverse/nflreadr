@@ -29,6 +29,10 @@
 - [`clean_player_names()`](https://nflreadr.nflverse.com/reference/clean_player_names.md)
   now converts “Elerson G. Smith” to “Elerson Smith”. The period kept
   the name from matching its entry in `player_name_mapping`.
+- [`clean_player_names()`](https://nflreadr.nflverse.com/reference/clean_player_names.md)
+  is now much faster for vectors with many repeated names, such as
+  weekly rosters.
+  ([\#357](https://github.com/nflverse/nflreadr/issues/357))
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`.
   ([\#312](https://github.com/nflverse/nflreadr/issues/312))
 - [`load_contracts()`](https://nflreadr.nflverse.com/reference/load_contracts.md)

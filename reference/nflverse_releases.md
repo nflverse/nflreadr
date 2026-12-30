@@ -31,7 +31,7 @@ try( # avoids cran failures, can skip in normal usage
 nflverse_releases()
 )
 #> ── nflverse release listing ────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-30 10:16:45 UTC
+#> ℹ Data updated: 2026-12-30 10:24:42 UTC
 #> # A tibble: 26 × 8
 #>    release_name   release_description timestamp   rds parquet   csv csv_gz   zip
 #>    <chr>          <chr>               <chr>     <int>   <int> <int>  <int> <int>

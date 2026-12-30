@@ -55,7 +55,7 @@ progressr::with_progress(read_rosters())
 #> ✔ Loading... [6ms]
 #> 
 #> ℹ Loading...
-#> ✔ Loading... [6ms]
+#> ✔ Loading... [5ms]
 #> 
 #> ℹ Loading...
 #> ✔ Loading... [6ms]
