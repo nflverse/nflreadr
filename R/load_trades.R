@@ -6,7 +6,8 @@
 #' @param file_type One of `c("rds", "csv", "parquet")`. Can also be set
 #' globally with `options(nflreadr.prefer)`
 #'
-#' @return A tibble of game information for past and/or future games.
+#' @return A tibble of historical trades. Multiple rows can share the
+#'   same `trade_id`.
 #'
 #' @seealso <https://nflverse.com/dictionary/#trades> for a web version of the dictionary
 #' @seealso [`dictionary_trades`] for the data dictionary as bundled within the package

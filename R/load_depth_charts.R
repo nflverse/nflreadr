@@ -1,6 +1,9 @@
-#' Load Weekly Depth Charts
+#' Load Depth Charts
 #'
-#' @description Loads depth charts for each NFL team for each week back to 2001.
+#' @description Loads NFL team depth charts back to 2001. The data source
+#' changed after the 2024 season, so the columns differ: through 2024, depth
+#' charts are assigned to a `week`. Starting in 2025, each update has a
+#' timestamp in `dt` instead, and most other columns have different names.
 #'
 #' @param seasons a numeric vector specifying what seasons to return, if `TRUE` returns all available data. Defaults to latest season with available rosters.
 #' @param file_type One of `c("rds", "csv", "parquet")`. Can also be set globally with
@@ -18,7 +21,7 @@
 #' @seealso [`dictionary_depth_charts`] for the data dictionary as bundled within the package
 #' @seealso Issues with this data should be filed here: <https://github.com/nflverse/nflverse-data>
 #'
-#' @return A tibble of week-level depth charts for each team.
+#' @return A tibble of depth charts for each team.
 #' @export
 load_depth_charts <- function(
   seasons = most_recent_season(roster = TRUE),

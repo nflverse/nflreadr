@@ -16,7 +16,8 @@ load_trades(
 globally with \code{options(nflreadr.prefer)}}
 }
 \value{
-A tibble of game information for past and/or future games.
+A tibble of historical trades. Multiple rows can share the
+same \code{trade_id}.
 }
 \description{
 This returns a table of historical trades as maintained by Lee Sharpe.

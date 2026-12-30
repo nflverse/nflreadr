@@ -2,7 +2,7 @@
 % Please edit documentation in R/load_depth_charts.R
 \name{load_depth_charts}
 \alias{load_depth_charts}
-\title{Load Weekly Depth Charts}
+\title{Load Depth Charts}
 \usage{
 load_depth_charts(
   seasons = most_recent_season(roster = TRUE),
@@ -16,10 +16,13 @@ load_depth_charts(
 \code{options(nflreadr.prefer)}}
 }
 \value{
-A tibble of week-level depth charts for each team.
+A tibble of depth charts for each team.
 }
 \description{
-Loads depth charts for each NFL team for each week back to 2001.
+Loads NFL team depth charts back to 2001. The data source
+changed after the 2024 season, so the columns differ: through 2024, depth
+charts are assigned to a \code{week}. Starting in 2025, each update has a
+timestamp in \code{dt} instead, and most other columns have different names.
 }
 \examples{
 \dontshow{.for_cran()}
