@@ -97,6 +97,11 @@ clean_player_names <- function(
   )
 
   n <- player_name
+  rows <- NULL
+  if (is.null(attributes(n)) && anyDuplicated(n) > 0L) {
+    n <- unique(n)
+    rows <- match(player_name, n)
+  }
 
   # transliterate to latin-ascii if stringi is available. This comes
   # first because it turns curly apostrophes into straight ones
@@ -132,7 +137,7 @@ clean_player_names <- function(
     n <- tolower(n)
   }
 
-  n
+  if (is.null(rows)) n else n[rows]
 }
 
 #' Clean Home/Away in dataframes into Team/Opponent dataframes
