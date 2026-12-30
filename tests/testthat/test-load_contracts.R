@@ -9,7 +9,7 @@ test_that("load_contracts", {
 })
 
 test_that("load_contracts() doesn't accept csv", {
-  expect_error(load_contracts("csv"), "must be one of")
+  expect_snapshot(load_contracts("csv"), error = TRUE)
   withr::local_options(nflreadr.prefer = "csv")
-  expect_error(load_contracts(), "must be one of")
+  expect_snapshot(load_contracts(), error = TRUE)
 })
