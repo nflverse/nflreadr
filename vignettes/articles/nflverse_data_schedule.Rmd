@@ -24,7 +24,7 @@ There are three ways to obtain nflverse pbp data.
 2. If this is not quick enough, `nflfastR::build_nflfastR_pbp()` parses raw pbp json files we save, **usually available within 15 minutes after a game has ended**.
 3. If you have a SQL database, `nflfastR::update_db()` helps maintain a pbp database. It uses `nflfastR::build_nflfastR_pbp()` so can be run on the same schedule (i.e. within 15 minutes after a game has ended).
 
-In all cases, it is recommended to update the data again during the night from Wednesday to Thursday in order to also receive the stat corrections that the NFL will incorporate from Monday to Wednesday at the latest. -> Thursday's `load_pbp()` is the cleanest data we have.
+In all cases, we recommend updating the data again on Thursday, after the morning update (it starts at 5 AM New York time). By then, it includes the stat corrections that the NFL usually makes from Monday to Wednesday, so Thursday's `load_pbp()` is the cleanest data we have. Later corrections follow with the update a week later.
 
 ## nflverse Player and Team Stats
 
