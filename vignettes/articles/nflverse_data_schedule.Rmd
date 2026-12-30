@@ -50,6 +50,8 @@ Participation data from 2023 onwards is courtesy of FTN and is provided **after 
 
 [Rosters](https://nflreadr.nflverse.com/reference/load_rosters.html), [Depth Charts](https://nflverse.com/dictionary/#depth_charts) and [Injuries](https://nflverse.com/dictionary/#injuries) are updated by the same daily workflow. Rosters and depth charts update throughout the year, injuries only during the season.
 
+[Transactions](https://nflreadr.nflverse.com/reference/load_transactions.html) are updated in the same runs. Every run rebuilds the whole current season, so late corrections of the source are included.
+
 Please note that the depth chart data source has changed after the 2024 season. From 2025 onwards, depth charts are not assigned a week. Instead, each update provides a new ISO8601-formatted timestamp that users can assign to any point in time during the season. Each update is appended to the existing data with a new timestamp.
 
 ## Player Level Weekly NFL Next Gen Stats

@@ -6,6 +6,7 @@
 - `clean_player_names()` now converts "Elerson G. Smith" to "Elerson Smith". The period kept the name from matching its entry in `player_name_mapping`.
 - `clean_player_names()` is now much faster for vectors with many repeated names, such as weekly rosters. (#357)
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`. (#312)
+- `load_contracts()` no longer accepts `"csv"` through `file_type` or `options(nflreadr.prefer)`. The CSV export omits nested columns. Previously, requesting CSV resulted in a 404 error. (#356)
 - Refreshed the `load_contracts()` data dictionary to cover the current columns, including the nested `season_history` and `contract_history` data frames.
 - Added the missing `n_defense_box` column and described the `read_thrown` codes with FTN's charting key in the `load_ftn_charting()` data dictionary. (#216, #325)
 - `load_depth_charts()` now respects `file_type` and `options(nflreadr.prefer)`. It always downloaded rds files, although the release also has parquet and csv files for every season.
@@ -15,6 +16,7 @@
 - `load_pfr_advstats()` now documents what each combination of `stat_type` and `summary_level` loads, with links to the Pro Football Reference tables, and how the weekly and season data differ. (#203)
 - `load_schedules()` now downloads from the `schedules` release of nflverse-data instead of the nfldata repository, and respects `file_type` and `options(nflreadr.prefer)`. It always downloaded the rds file.
 - `load_trades()` now downloads from the `trades` release of nflverse-data instead of the nfldata repository, and respects `file_type` and `options(nflreadr.prefer)`. It always downloaded the rds file.
+- `load_transactions()` is new. It loads player transactions since 1990: signings, trades, waivers, reserve list moves, terminations and others. Added the data dictionary `dictionary_transactions`. (#355)
 - `nflverse_download(use_hive = TRUE)`, the default for parquet and csv, now skips files that combine all seasons of a dataset when the release has its season files, because `arrow::open_dataset()` read their rows twice. Use `use_hive = FALSE` to download them. Releases that hold more than one dataset (e.g. `pfr_advstats`) now get a folder per dataset, so that each one can be read with `arrow::open_dataset()`. Download to a new or empty folder, because files of the old layout stay in place. It also warns that arrow can't read rds files. (#295)
 - `nflverse_releases()` now puts a space where a release description has line breaks instead of joining the words around them, and offers to install gh if it is missing instead of failing with an unclear error.
 - `clear_cache()` now also clears the cache of `parquet_from_url()`.
