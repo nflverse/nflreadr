@@ -113,7 +113,7 @@ try({ # prevents cran errors
   load_pfr_advstats(stat_type = "rush", summary_level = "season")
 })
 #> ── nflverse advanced rushing season stats via PFR ──────────────────────────────
-#> ℹ Data updated: 2026-12-29 12:02:16 UTC
+#> ℹ Data updated: 2026-12-30 06:01:37 UTC
 #> # A tibble: 351 × 19
 #>    season player    pfr_id tm      age pos       g    gs   att   yds    td   x1d
 #>     <int> <chr>     <chr>  <chr> <dbl> <chr> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>

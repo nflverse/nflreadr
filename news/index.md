@@ -31,6 +31,11 @@
   the name from matching its entry in `player_name_mapping`.
 - `clean_team_abbrs` now converts `"AZ"` to `"ARI"`.
   ([\#312](https://github.com/nflverse/nflreadr/issues/312))
+- [`load_contracts()`](https://nflreadr.nflverse.com/reference/load_contracts.md)
+  no longer accepts `"csv"` through `file_type` or
+  `options(nflreadr.prefer)`. The CSV export omits nested columns.
+  Previously, requesting CSV resulted in a 404 error.
+  ([\#356](https://github.com/nflverse/nflreadr/issues/356))
 - Refreshed the
   [`load_contracts()`](https://nflreadr.nflverse.com/reference/load_contracts.md)
   data dictionary to cover the current columns, including the nested

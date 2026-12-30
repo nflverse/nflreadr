@@ -59,7 +59,7 @@ FTN Data
   load_ftn_charting()
   })
 #> ── nflverse FTN Charting Data - please attribute to 'ftndata.com via nflverse' ─
-#> ℹ Data updated: 2026-12-29 06:00:55 UTC
+#> ℹ Data updated: 2026-12-29 19:01:00 UTC
 #> # A tibble: 40,381 × 29
 #>    ftn_game_id nflverse_game_id season  week ftn_play_id nflverse_play_id
 #>  *       <int> <chr>             <int> <int>       <int>            <int>

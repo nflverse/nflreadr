@@ -12,8 +12,9 @@ load_contracts(file_type = getOption("nflreadr.prefer", default = "rds"))
 
 - file_type:
 
-  One of `"rds"`, `"csv"`, or `"parquet"`. Can also be set globally with
-  options(nflreadr.prefer)
+  One of `"rds"` or `"parquet"`. CSV is unsupported because the CSV
+  export omits nested columns. Can also be set globally with
+  `options(nflreadr.prefer)`.
 
 ## Value
 
@@ -40,7 +41,7 @@ try({ # prevents cran errors
   load_contracts()
 })
 #> ── nflverse Historical Contract Data from OverTheCap.com ───────────────────────
-#> ℹ Data updated: 2026-12-29 07:02:03 UTC
+#> ℹ Data updated: 2026-12-30 07:01:35 UTC
 #> # A tibble: 54,330 × 26
 #>    player      position team  is_active year_signed years value   apy guaranteed
 #>    <chr>       <chr>    <chr> <lgl>           <int> <int> <dbl> <dbl>      <dbl>

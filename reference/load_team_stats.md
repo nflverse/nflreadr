@@ -55,7 +55,7 @@ try({
   load_team_stats()
 })
 #> ── nflverse team stats: week level ─────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-29 10:02:31 UTC
+#> ℹ Data updated: 2026-12-30 10:03:11 UTC
 #> # A tibble: 480 × 138
 #>    season  week team  season_type game_id     opponent_team completions attempts
 #>     <int> <int> <chr> <chr>       <chr>       <chr>               <int>    <int>

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">nflreadr</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9014</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.5.1.9015</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -43,6 +43,8 @@
 <code><a href="../reference/clean_player_names.html">clean_player_names()</a></code> now converts “Elerson G. Smith” to “Elerson Smith”. The period kept the name from matching its entry in <code>player_name_mapping</code>.</li>
 <li>
 <code>clean_team_abbrs</code> now converts <code>"AZ"</code> to <code>"ARI"</code>. (<a href="https://github.com/nflverse/nflreadr/issues/312" class="external-link">#312</a>)</li>
+<li>
+<code><a href="../reference/load_contracts.html">load_contracts()</a></code> no longer accepts <code>"csv"</code> through <code>file_type</code> or <code>options(nflreadr.prefer)</code>. The CSV export omits nested columns. Previously, requesting CSV resulted in a 404 error. (<a href="https://github.com/nflverse/nflreadr/issues/356" class="external-link">#356</a>)</li>
 <li>Refreshed the <code><a href="../reference/load_contracts.html">load_contracts()</a></code> data dictionary to cover the current columns, including the nested <code>season_history</code> and <code>contract_history</code> data frames.</li>
 <li>Added the missing <code>n_defense_box</code> column and described the <code>read_thrown</code> codes with FTN’s charting key in the <code><a href="../reference/load_ftn_charting.html">load_ftn_charting()</a></code> data dictionary. (<a href="https://github.com/nflverse/nflreadr/issues/216" class="external-link">#216</a>, <a href="https://github.com/nflverse/nflreadr/issues/325" class="external-link">#325</a>)</li>
 <li>

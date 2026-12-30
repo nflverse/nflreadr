@@ -49,7 +49,7 @@ try({ # prevents cran errors
   load_officials()
 })
 #> ── nflverse officials ──────────────────────────────────────────────────────────
-#> ℹ Data updated: 2026-12-29 07:01:39 UTC
+#> ℹ Data updated: 2026-12-30 07:01:28 UTC
 #> # A tibble: 55,423 × 8
 #>    game_id   official_name position jersey_number official_id season season_type
 #>    <chr>     <chr>         <chr>            <int> <chr>        <int> <chr>      

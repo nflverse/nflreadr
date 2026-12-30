@@ -60,7 +60,7 @@ try({
   load_player_stats()
 })
 #> ── nflverse player stats: week level ───────────────────────────────────────────
-#> ℹ Data updated: 2026-12-29 10:02:26 UTC
+#> ℹ Data updated: 2026-12-30 10:03:07 UTC
 #> # A tibble: 16,606 × 150
 #>    player_id  player_name player_display_name position position_group
 #>    <chr>      <chr>       <chr>               <chr>    <chr>         

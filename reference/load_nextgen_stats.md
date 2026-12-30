@@ -64,7 +64,7 @@ try({ # prevents cran errors
   load_nextgen_stats(stat_type = "rushing")
 })
 #> ── nflverse Next Gen Stats weekly rushing data ─────────────────────────────────
-#> ℹ Data updated: 2026-12-29 07:01:22 UTC
+#> ℹ Data updated: 2026-12-30 07:01:18 UTC
 #> # A tibble: 6,600 × 22
 #>    season season_type  week player_display_name player_position team_abbr
 #>     <int> <chr>       <int> <chr>               <chr>           <chr>    
