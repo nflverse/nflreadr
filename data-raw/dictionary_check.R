@@ -72,6 +72,9 @@ load_depth_charts() |>
 load_trades() |>
   dict_check(dictionary_trades)
 
+load_transactions() |>
+  dict_check(dictionary_transactions)
+
 load_officials() |>
   dict_check(dictionary_officials)
 
